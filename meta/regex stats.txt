@@ -1,478 +1,1251 @@
-Anakin Skywalker / Darth Vader: (?<![a-zA-Z])((Anakin)|(Vader))(?![a-zA-Z])
-Padmé Amidala: (?<![a-zA-Z])((Padmé)|(Amidala))(?![a-zA-Z]) - (?<![a-zA-Z])(Padmé Amidala)(?![a-zA-Z])
-Luke Skywalker: (?<![a-zA-Z])(Luke)(?![a-zA-Z])
-Leia Organa: (?<![a-zA-Z])(Leia)(?![a-zA-Z])
-R2-D2 / R2 / Artoo: (?<![a-zA-Z])((R2)|(Artoo))(?![a-zA-Z])
-C-3PO / Threepio: (?<![a-zA-Z])((C-3PO)|(Threepio))(?![a-zA-Z])
-Obi-Wan Kenobi: (?<![a-zA-Z])((Obi-Wan)|(Kenobi))(?![a-zA-Z]) - (?<![a-zA-Z])(Obi-Wan Kenobi)(?![a-zA-Z])
-Satine Kryze: (?<![a-zA-Z])(Satine)(?![a-zA-Z])
-Qui-Gon Jinn: (?<![a-zA-Z])((Qui-Gon)|(Jinn))(?![a-zA-Z]) - (?<![a-zA-Z])(Qui-Gon Jinn)(?![a-zA-Z])
-Yoda: (?<![a-zA-Z])(Yoda)(?![a-zA-Z])
-Mace Windu: (?<![a-zA-Z])((Mace)|(Windu))(?![a-zA-Z]) - (?<![a-zA-Z])(Mace Windu)(?![a-zA-Z])
-Plo Koon: (?<![a-zA-Z])((Plo)|(Koon))(?![a-zA-Z]) - (?<![a-zA-Z])(Plo Koon)(?![a-zA-Z])
-Ki-Adi-Mundi: (?<![a-zA-Z])((Ki-Adi)|(Mundi))(?![a-zA-Z]) - (?<![a-zA-Z])(Ki-Adi-Mundi)(?![a-zA-Z])
-Kit Fisto: (?<![a-zA-Z])((Kit)|(Fisto))(?![a-zA-Z]) - (?<![a-zA-Z])(Kit Fisto)(?![a-zA-Z])
-Saesee Tiin: (?<![a-zA-Z])((Saesee)|(Tiin))(?![a-zA-Z]) - (?<![a-zA-Z])(Saesee Tiin)(?![a-zA-Z])
-Agen Kolar: (?<![a-zA-Z])((Agen)|(Kolar))(?![a-zA-Z]) - (?<![a-zA-Z])(Agen Kolar)(?![a-zA-Z])
-Bail Organa: (?<![a-zA-Z])(Bail)(?![a-zA-Z])
-Breha Organa: (?<![a-zA-Z])(Breha)(?![a-zA-Z])
-Mon Mothma: (?<![a-zA-Z])((Mon)|(Mothma))(?![a-zA-Z]) - (?<![a-zA-Z])(Mon Mothma)(?![a-zA-Z])
-Ahsoka Tano: (?<![a-zA-Z])((Ahsoka)|(Tano))(?![a-zA-Z]) - (?<![a-zA-Z])(Ahsoka Tano)(?![a-zA-Z])
-Lux Bonteri: (?<![a-zA-Z])(Lux)(?![a-zA-Z])
-Mina Bonteri: (?<![a-zA-Z])(Mina)(?![a-zA-Z])
-Jar Jar Binks: (?<![a-zA-Z])((Jar Jar)|(Binks))(?![a-zA-Z]) - (?<![a-zA-Z])(Jar Jar Binks)(?![a-zA-Z])
-Rex: (?<![a-zA-Z])(Rex)(?![a-zA-Z])
-Cody: (?<![a-zA-Z])(Cody)(?![a-zA-Z])
-Appo: (?<![a-zA-Z])(Appo)(?![a-zA-Z])
-Fives / CT-5555: (?<![a-zA-Z])((Fives)|(CT-5555))(?![a-zA-Z])
-Shaak Ti: (?<![a-zA-Z])((Shaak)|(Ti))(?![a-zA-Z]) - (?<![a-zA-Z])(Shaak Ti)(?![a-zA-Z])
-Rush Clovis: (?<![a-zA-Z])((Rush)|(Clovis))(?![a-zA-Z]) - (?<![a-zA-Z])(Rush Clovis)(?![a-zA-Z])
-Sheev Palpatine / Darth Sidious: (?<![a-zA-Z])((Sheev)|(Palpatine)|(Sidious))(?![a-zA-Z]) - (?<![a-zA-Z])(Sheev Palpatine)(?![a-zA-Z])
-Dooku / Darth Tyranus: (?<![a-zA-Z])((Dooku)|(Tyranus))(?![a-zA-Z])
-Darth Maul: (?<![a-zA-Z])(Maul)(?![a-zA-Z])
-Savage Opress: (?<![a-zA-Z])((Savage)|(Opress))(?![a-zA-Z]) - (?<![a-zA-Z])(Savage Opress)(?![a-zA-Z])
-Grievous: (?<![a-zA-Z])(Grievous)(?![a-zA-Z])
-Asajj Ventress: (?<![a-zA-Z])((Asajj)|(Ventress))(?![a-zA-Z]) - (?<![a-zA-Z])(Asajj Ventress)(?![a-zA-Z])
-Bo-Katan Kryze: (?<![a-zA-Z])(Bo)(?![a-zA-Z])
-Korkie Kryze: (?<![a-zA-Z])(Korkie)(?![a-zA-Z])
-Pre Vizsla: (?<![a-zA-Z])((Pre)|(Vizsla))(?![a-zA-Z]) - (?<![a-zA-Z])(Pre Vizsla)(?![a-zA-Z])
-Nute Gunray: (?<![a-zA-Z])((Nute)|(Gunray))(?![a-zA-Z]) - (?<![a-zA-Z])(Nute Gunray)(?![a-zA-Z])
-San Hill: (?<![a-zA-Z])((San)|(Hill))(?![a-zA-Z]) - (?<![a-zA-Z])(San Hill)(?![a-zA-Z])
-Shmi Skywalker: (?<![a-zA-Z])(Shmi)(?![a-zA-Z])
-Cliegg Lars: (?<![a-zA-Z])(Cliegg)(?![a-zA-Z])
-Owen Lars: (?<![a-zA-Z])(Owen)(?![a-zA-Z])
-Beru Lars: (?<![a-zA-Z])(Beru)(?![a-zA-Z])
-Sola Naberrie: (?<![a-zA-Z])(Sola)(?![a-zA-Z])
-Ruwee Naberrie: (?<![a-zA-Z])(Ruwee)(?![a-zA-Z])
-Jobal Naberrie: (?<![a-zA-Z])(Jobal)(?![a-zA-Z])
-Ryoo Naberrie: (?<![a-zA-Z])(Ryoo)(?![a-zA-Z])
-Pooja Naberrie: (?<![a-zA-Z])(Pooja)(?![a-zA-Z])
-Han Solo: (?<![a-zA-Z])(Han)(?![a-zA-Z])
-Lando Calrissian: (?<![a-zA-Z])((Lando)|(Calrissian))(?![a-zA-Z]) - (?<![a-zA-Z])(Lando Calrissian)(?![a-zA-Z])
-Chewbacca / Chewie: (?<![a-zA-Z])((Chewbacca)|(Chewie))(?![a-zA-Z])
-Gial Ackbar: (?<![a-zA-Z])((Gial)|(Ackbar))(?![a-zA-Z]) - (?<![a-zA-Z])(Gial Ackbar)(?![a-zA-Z])
-Wilhuff Tarkin: (?<![a-zA-Z])((Wilhuff)|(Tarkin))(?![a-zA-Z]) - (?<![a-zA-Z])(Wilhuff Tarkin)(?![a-zA-Z])
-Mas Amedda: (?<![a-zA-Z])((Mas)|(Amedda))(?![a-zA-Z]) - (?<![a-zA-Z])(Mas Amedda)(?![a-zA-Z])
-Sate Pestage: (?<![a-zA-Z])((Sate)|(Pestage))(?![a-zA-Z]) - (?<![a-zA-Z])(Sate Pestage)(?![a-zA-Z])
-Jango Fett: (?<![a-zA-Z])(Jango)(?![a-zA-Z])
-Boba Fett: (?<![a-zA-Z])(Boba)(?![a-zA-Z])
-Jabba: (?<![a-zA-Z])(Jabba)(?![a-zA-Z])
-Gardulla: (?<![a-zA-Z])(Gardulla)(?![a-zA-Z])
-Rey: (?<![a-zA-Z])(Rey)(?![a-zA-Z])
-Snoke: (?<![a-zA-Z])(Snoke)(?![a-zA-Z])
-Ben Solo / Kylo Ren: (?<![a-zA-Z])((Ben)|(Kylo)|(Ren))(?![a-zA-Z]) - (?<![a-zA-Z])(Kylo Ren)(?![a-zA-Z])
-Grogu: (?<![a-zA-Z])(Grogu)(?![a-zA-Z])
-Maz Kanata: (?<![a-zA-Z])((Maz)|(Kanata))(?![a-zA-Z]) - (?<![a-zA-Z])(Maz Kanata)(?![a-zA-Z])
+last updated 2026/12/20
 
 ---
 
-Coruscant: (?<![a-zA-Z])(Coruscant)(?![a-zA-Z])
-Naboo: (?<![a-zA-Z])(Naboo)(?![a-zA-Z])
-Mandalore: (?<![a-zA-Z])(Mandalore)(?![a-zA-Z])
-Tatooine: (?<![a-zA-Z])(Tatooine)(?![a-zA-Z])
-Dagobah: (?<![a-zA-Z])(Dagobah)(?![a-zA-Z])
-Alderaan: (?<![a-zA-Z])(Alderaan)(?![a-zA-Z])
-Mustafar: (?<![a-zA-Z])(Mustafar)(?![a-zA-Z])
-Geonosis: (?<![a-zA-Z])(Geonosis)(?![a-zA-Z])
-Kamino: (?<![a-zA-Z])(Kamino)(?![a-zA-Z])
-Endor: (?<![a-zA-Z])(Endor)(?![a-zA-Z])
-Serenno: (?<![a-zA-Z])(Serenno)(?![a-zA-Z])
-Ossus: (?<![a-zA-Z])(Ossus)(?![a-zA-Z])
-Ilum: (?<![a-zA-Z])(Ilum)(?![a-zA-Z])
-Chandrila: (?<![a-zA-Z])(Chandrila)(?![a-zA-Z])
-Raxus: (?<![a-zA-Z])(Raxus)(?![a-zA-Z])
-Utapau: (?<![a-zA-Z])(Utapau)(?![a-zA-Z])
-Kashyyyk: (?<![a-zA-Z])(Kashyyyk)(?![a-zA-Z])
-Corellia: (?<![a-zA-Z])(Corellia)(?![a-zA-Z])
-Exegol: (?<![a-zA-Z])(Exegol)(?![a-zA-Z])
-Kuat: (?<![a-zA-Z])(Kuat)(?![a-zA-Z])
-Cato Neimoidia: (?<![a-zA-Z])(Cato Neimoidia)(?![a-zA-Z])
-Ahch-To: (?<![a-zA-Z])(Ahch-To)(?![a-zA-Z])
-Malastare: (?<![a-zA-Z])(Malastare)(?![a-zA-Z])
-Polis Massa: (?<![a-zA-Z])(Polis Massa)(?![a-zA-Z])
-Jakku: (?<![a-zA-Z])(Jakku)(?![a-zA-Z])
-Bespin: (?<![a-zA-Z])(Bespin)(?![a-zA-Z])
-Dathomir: (?<![a-zA-Z])(Dathomir)(?![a-zA-Z])
-Yavin: (?<![a-zA-Z])(Yavin)(?![a-zA-Z])
-Nar Shaddaa: (?<![a-zA-Z])(Nar Shaddaa)(?![a-zA-Z])
-Mon Cala: (?<![a-zA-Z])(Mon Cala)(?![a-zA-Z])
-Hosnian Prime: (?<![a-zA-Z])(Hosnian Prime)(?![a-zA-Z])
-Hoth: (?<![a-zA-Z])(Hoth)(?![a-zA-Z])
-Pasaana: (?<![a-zA-Z])(Pasaana)(?![a-zA-Z])
-Cantonica: (?<![a-zA-Z])(Cantonica)(?![a-zA-Z])
-Shili: (?<![a-zA-Z])(Shili)(?![a-zA-Z])
-Kessel: (?<![a-zA-Z])(Kessel)(?![a-zA-Z])
-Iridonia: (?<![a-zA-Z])(Iridonia)(?![a-zA-Z])
-Ord Mantell: (?<![a-zA-Z])(Ord Mantell)(?![a-zA-Z])
-Ajan Kloss: (?<![a-zA-Z])(Ajan Kloss)(?![a-zA-Z])
-Moraband: (?<![a-zA-Z])(Moraband)(?![a-zA-Z])
-Kalevala: (?<![a-zA-Z])(Kalevala)(?![a-zA-Z])
-Kef Bir: (?<![a-zA-Z])(Kef Bir)(?![a-zA-Z])
-Kijimi: (?<![a-zA-Z])(Kijimi)(?![a-zA-Z])
-Lotho Minor: (?<![a-zA-Z])(Lotho Minor)(?![a-zA-Z])
-D'Qar: (?<![a-zA-Z])(D'Qar)(?![a-zA-Z])
-Mortis: (?<![a-zA-Z])(Mortis)(?![a-zA-Z])
-Zygerria: (?<![a-zA-Z])(Zygerria)(?![a-zA-Z])
-Takodana: (?<![a-zA-Z])(Takodana)(?![a-zA-Z])
-Peridea: (?<![a-zA-Z])(Peridea)(?![a-zA-Z])
-Malachor: (?<![a-zA-Z])(Malachor)(?![a-zA-Z])
-Iego: (?<![a-zA-Z])(Iego)(?![a-zA-Z])
-Crait: (?<![a-zA-Z])(Crait)(?![a-zA-Z])
-The Maw: (?<![a-zA-Z])(The Maw)(?![a-zA-Z])
-Nal Hutta: (?<![a-zA-Z])(Nal Hutta)(?![a-zA-Z])
-Scarif: (?<![a-zA-Z])(Scarif)(?![a-zA-Z])
-Jedha: (?<![a-zA-Z])(Jedha)(?![a-zA-Z])
-Ryloth: (?<![a-zA-Z])(Ryloth)(?![a-zA-Z])
-Tython: (?<![a-zA-Z])(Tython)(?![a-zA-Z])
-Lothal: (?<![a-zA-Z])(Lothal)(?![a-zA-Z])
-Taris: (?<![a-zA-Z])(Taris)(?![a-zA-Z])
-Onderon: (?<![a-zA-Z])(Onderon)(?![a-zA-Z])
+character counts:
+
+Anakin Skywalker / Darth Vader: 7731 (45/49)
+Padmé Amidala: 4456 (42/49)
+Obi-Wan Kenobi: 3366 (43/49)
+Luke Skywalker: 2348 (38/49)
+Leia Organa: 2002 (38/49)
+Sheev Palpatine / Darth Sidious: 1914 (41/49)
+Yoda: 1353 (41/49)
+Han Solo: 1161 (16/49)
+Ahsoka Tano: 1018 (26/49)
+Mace Windu: 912 (31/49)
+Satine Kryze: 862 (9/49)
+Dooku / Darth Tyranus: 728 (29/49)
+C-3PO / Threepio: 682 (35/49)
+R2-D2 / R2 / Artoo: 674 (35/49)
+Darth Maul: 576 (23/49)
+Bail Organa: 490 (36/49)
+Qui-Gon Jinn: 414 (15/49)
+Ben Solo / Kylo Ren: 359 (9/49)
+Rex: 292 (14/49)
+Chewbacca / Chewie: 262 (10/49)
+Grievous: 255 (24/49)
+Rey: 248 (3/49)
+Rush Clovis: 243 (1/49)
+Bo-Katan Kryze: 202 (10/49)
+Shmi Skywalker: 182 (10/49)
+Lando Calrissian: 182 (9/49)
+Sola Naberrie: 165 (11/49)
+Owen Lars: 149 (9/49)
+Shaak Ti: 146 (12/49)
+Jabba: 140 (7/49)
+Plo Koon: 126 (21/49)
+Kit Fisto: 121 (18/49)
+Ruwee Naberrie: 119 (9/49)
+Pooja Naberrie: 108 (12/49)
+Beru Lars: 104 (9/49)
+Jobal Naberrie: 102 (9/49)
+Mon Mothma: 94 (18/49)
+Lux Bonteri: 93 (3/49)
+Cliegg Lars: 92 (5/49)
+Ki-Adi-Mundi: 89 (21/49)
+Saesee Tiin: 89 (18/49)
+Agen Kolar: 88 (17/49)
+Ryoo Naberrie: 84 (12/49)
+Maz Kanata: 83 (1/49)
+Wilhuff Tarkin: 82 (11/49)
+Breha Organa: 66 (13/49)
+Snoke: 60 (2/49)
+Nute Gunray: 58 (7/49)
+Korkie Kryze: 51 (2/49)
+Jar Jar Binks: 50 (8/49)
+Mas Amedda: 49 (10/49)
+Coleman Kcaj: 45 (9/49)
+Quinlan Vos: 42 (4/49)
+Aayla Secura: 40 (2/49)
+San Hill: 36 (4/49)
+Gial Ackbar: 32 (4/49)
+Stass Allie: 31 (8/49)
+Grogu: 31 (1/49)
+Oppo Rancisis: 30 (5/49)
+Cody: 29 (8/49)
+Darth Plagueis: 24 (11/49)
+Boba Fett: 24 (5/49)
+Depa Billaba: 24 (4/49)
+Lott Dod: 24 (1/49)
+Luminara Unduli: 21 (5/49)
+Captain Panaka: 21 (4/49)
+Pre Vizsla: 18 (3/49)
+Jango Fett: 17 (4/49)
+Queen Apailana: 16 (4/49)
+Sabé: 16 (4/49)
+Poggle the Lesser: 16 (4/49)
+Appo: 15 (3/49)
+Barriss Offee: 15 (2/49)
+Fives / CT-5555: 14 (3/49)
+Poe Dameron: 14 (2/49)
+Mina Bonteri: 13 (1/49)
+Raymus Antilles: 11 (7/49)
+Watto: 11 (5/49)
+Eeth Koth: 9 (2/49)
+Boss Lyonie: 9 (2/49)
+BB-8: 9 (1/49)
+Dormé: 8 (2/49)
+Finis Valorum: 8 (2/49)
+Finn / FN-2187: 8 (2/49)
+Sate Pestage: 6 (5/49)
+Boss Nass: 5 (3/49)
+Wat Tambor: 5 (2/49)
+Asajj Ventress: 5 (1/49)
+Moff Gideon: 5 (1/49)
+Gardulla: 4 (2/49)
+Sebulba: 4 (2/49)
+Ric Olié: 4 (2/49)
+Passel Argente: 4 (2/49)
+Jaro Tapal: 4 (2/49)
+D-O: 4 (1/49)
+Rune Haako: 3 (2/49)
+Bib Fortuna: 3 (2/49)
+Savage Opress: 3 (1/49)
+Queen Neeyutnee: 3 (1/49)
+Jocasta Nu: 3 (1/49)
+Jan Dodonna: 3 (1/49)
+Carlist Rieekan: 3 (1/49)
+Cere Junda: 3 (1/49)
+Hunter: 2 (2/49)
+Shu Mai: 2 (2/49)
+Mother Talzin: 2 (1/49)
+Jannah: 2 (1/49)
+Fang Zar: 1 (1/49)
+Zam Wesell: 1 (1/49)
+Taun We: 1 (1/49)
+Cad Bane: 1 (1/49)
+Almec: 1 (1/49)
+Wedge Antilles: 1 (1/49)
+General Madine: 1 (1/49)
+Nien Nunb: 1 (1/49)
+Rose Tico: 1 (1/49)
 
 ---
 
-jedi: (?<![a-zA-Z])(jedi)(?![a-zA-Z])
-sith: (?<![a-zA-Z])(sith)(?![a-zA-Z])
-dabi: (?<![a-zA-Z])(dabi)(?![a-zA-Z])
-republic: (?<![a-zA-Z])(republic)(?![a-zA-Z])
-empire: (?<![a-zA-Z])(empire)(?![a-zA-Z])
-confederacy / separatist: (?<![a-zA-Z])(confederacy|separatists?)(?![a-zA-Z])
-new republic: (?<![a-zA-Z])(new republic)(?![a-zA-Z])
-first order: (?<![a-zA-Z])(first order)(?![a-zA-Z])
-rebel: (?<![a-zA-Z])(rebels?)(?![a-zA-Z])
-senate: (?<![a-zA-Z])(senate)(?![a-zA-Z])
-council: (?<![a-zA-Z])(council)(?![a-zA-Z])
-committee: (?<![a-zA-Z])(committee)(?![a-zA-Z])
-temple: (?<![a-zA-Z])(temple)(?![a-zA-Z])
-apartment: (?<![a-zA-Z])(apartment)(?![a-zA-Z])
-theed: (?<![a-zA-Z])(theed)(?![a-zA-Z])
-varykino / villa: (?<![a-zA-Z])(varykino|villa)(?![a-zA-Z])
-sundari: (?<![a-zA-Z])(sundari)(?![a-zA-Z])
-mos espa: (?<![a-zA-Z])(mos espa)(?![a-zA-Z])
-mos eisley: (?<![a-zA-Z])(mos eisley)(?![a-zA-Z])
-homestead / moisture farm: (?<![a-zA-Z])(homestead|moisture farm\w*)(?![a-zA-Z])
-lightsaber: (?<![a-zA-Z])(lightsaber\w*)(?![a-zA-Z])
-duel: (?<![a-zA-Z])(duel\w*)(?![a-zA-Z])
-the force: (?<![a-zA-Z])(force)(?![a-zA-Z])
-force push: (?<![a-zA-Z])(force push\w*)(?![a-zA-Z])
-force choke: (?<![a-zA-Z])(force chok\w*)(?![a-zA-Z])
-telekinesis: (?<![a-zA-Z])(telekinesis)(?![a-zA-Z])
-levitate: (?<![a-zA-Z])(levitat\w*)(?![a-zA-Z])
-lightning: (?<![a-zA-Z])(lightning)(?![a-zA-Z])
-mind trick: (?<![a-zA-Z])(mind trick\w*)(?![a-zA-Z])
-ship: (?<![a-zA-Z])(ships?)(?![a-zA-Z])
-starfighter: (?<![a-zA-Z])((star)?fighters?)(?![a-zA-Z])
-star destroyer: (?<![a-zA-Z])(star destroyers?)(?![a-zA-Z])
-gunship: (?<![a-zA-Z])(gunships?)(?![a-zA-Z])
-shuttle: (?<![a-zA-Z])(shuttles?)(?![a-zA-Z])
-skiff: (?<![a-zA-Z])(skiffs?)(?![a-zA-Z])
-droid: (?<![a-zA-Z])(droids?)(?![a-zA-Z])
-clone: (?<![a-zA-Z])(clones?)(?![a-zA-Z])
-GAR / army: (?<![a-zA-Z])(GAR|army)(?![a-zA-Z])
-youngling: (?<![a-zA-Z])(younglings?)(?![a-zA-Z])
-padawan: (?<![a-zA-Z])(padawans?)(?![a-zA-Z])
-knight: (?<![a-zA-Z])(knights?)(?![a-zA-Z])
-master: (?<![a-zA-Z])(masters?)(?![a-zA-Z])
-apprentice: (?<![a-zA-Z])(apprentices?)(?![a-zA-Z])
-parent: (?<![a-zA-Z])(parents?)(?![a-zA-Z])
-mother / mom / mommy: (?<![a-zA-Z])(mother|mom|mommy)(?![a-zA-Z])
-father / dad / daddy: (?<![a-zA-Z])(father|dad|daddy)(?![a-zA-Z])
-spouse / partner: (?<![a-zA-Z])(spouse|partner)(?![a-zA-Z])
-husband: (?<![a-zA-Z])(husband)(?![a-zA-Z])
-wife: (?<![a-zA-Z])(wife)(?![a-zA-Z])
-sibling: (?<![a-zA-Z])(siblings?)(?![a-zA-Z])
-brother: (?<![a-zA-Z])(brothers?)(?![a-zA-Z])
-sister: (?<![a-zA-Z])(sisters?)(?![a-zA-Z])
-child / kid: (?<![a-zA-Z])(child(ren)?|kids?)(?![a-zA-Z])
-son: (?<![a-zA-Z])(sons?)(?![a-zA-Z])
-daughter: (?<![a-zA-Z])(daughters?)(?![a-zA-Z])
-baby / infant: (?<![a-zA-Z])(bab(y|ies)|infants?)(?![a-zA-Z])
-toddler: (?<![a-zA-Z])(toddlers?)(?![a-zA-Z])
-twin: (?<![a-zA-Z])(twins?)(?![a-zA-Z])
-pregnant: (?<![a-zA-Z])(pregnan\w*)(?![a-zA-Z])
-marry: (?<![a-zA-Z])(marry|marri\w+)(?![a-zA-Z])
-birth / born: (?<![a-zA-Z])((child)?birth\w*|born)(?![a-zA-Z])
-moff: (?<![a-zA-Z])(moffs?)(?![a-zA-Z])
-vizier: (?<![a-zA-Z])(viziers?)(?![a-zA-Z])
-admiral: (?<![a-zA-Z])(admirals?)(?![a-zA-Z])
-general: (?<![a-zA-Z])(generals?)(?![a-zA-Z])
-commander: (?<![a-zA-Z])(commanders?)(?![a-zA-Z])
-captain: (?<![a-zA-Z])(captains?)(?![a-zA-Z])
-death star: (?<![a-zA-Z])(death stars?)(?![a-zA-Z])
-order 66: (?<![a-zA-Z])(Order[^\w]+(66|sixty-six))(?![a-zA-Z])
-other contingency orders: (?<![a-zA-Z])(Order[^\w]+(?!66|sixty-six)(\d+|six[\w-]+))(?![a-zA-Z])
-attachment: (?<![a-zA-Z])(attachments?)(?![a-zA-Z])
-vision / prophecy / nightmare: (?<![a-zA-Z])(visions?|prophec(y|ies)|nightmares?)(?![a-zA-Z])
-secret / truth / lie: (?<![a-zA-Z])(secrets?|truths?|lies?)(?![a-zA-Z])
-family / home: (?<![a-zA-Z])(famil(y|ies)|homes?)(?![a-zA-Z])
-chip: (?<![a-zA-Z])(chips?)(?![a-zA-Z])
-light side: (?<![a-zA-Z])(light( |-)side)(?![a-zA-Z])
-dark side: (?<![a-zA-Z])(dark( |-)side)(?![a-zA-Z])
-chosen one: (?<![a-zA-Z])(chosen one)(?![a-zA-Z])
-recording / hologram / footage: (?<![a-zA-Z])(recordings?|holograms?|footages?)(?![a-zA-Z])
-arrest: (?<![a-zA-Z])(arrest\w*)(?![a-zA-Z])
-trial: (?<![a-zA-Z])(trials?)(?![a-zA-Z])
-elect / vote: (?<![a-zA-Z])(elect\w*|vote\w*|voting)(?![a-zA-Z])
-democracy: (?<![a-zA-Z])(democra\w+)(?![a-zA-Z])
-chancellor: (?<![a-zA-Z])(chancellor)(?![a-zA-Z])
-emperor: (?<![a-zA-Z])(emperor)(?![a-zA-Z])
-empress: (?<![a-zA-Z])(empress)(?![a-zA-Z])
-emergency power: (?<![a-zA-Z])(emergency powers?)(?![a-zA-Z])
-treaty: (?<![a-zA-Z])(treaty)(?![a-zA-Z])
-rule of two: (?<![a-zA-Z])(rule of two)(?![a-zA-Z])
-jedi code: (?<![a-zA-Z])(jedi code)(?![a-zA-Z])
-darksaber: (?<![a-zA-Z])(darksaber)(?![a-zA-Z])
-jar'kai: (?<![a-zA-Z])(jar'kai)(?![a-zA-Z])
-siege of mandalore: (?<![a-zA-Z])((siege|liberation) of mandalore)(?![a-zA-Z])
-clone wars: (?<![a-zA-Z])(clone wars?)(?![a-zA-Z])
-battle of coruscant: (?<![a-zA-Z])(battle of coruscant)(?![a-zA-Z])
-sleep: (?<![a-zA-Z])(sleep\w*|slept)(?![a-zA-Z])
-kiss: (?<![a-zA-Z])(kiss\w*)(?![a-zA-Z])
-hug / embrace: (?<![a-zA-Z])(hug|hugs|hugged|hugging|embrac\w+)(?![a-zA-Z])
-love: (?<![a-zA-Z])(love\w*|loving)(?![a-zA-Z])
-wedding: (?<![a-zA-Z])(weddings?)(?![a-zA-Z])
-lake country: (?<![a-zA-Z])(lake country)(?![a-zA-Z])
-palace: (?<![a-zA-Z])(palaces?)(?![a-zA-Z])
-invisible hand: (?<![a-zA-Z])(invisible hand)(?![a-zA-Z])
-tantive III: (?<![a-zA-Z])(tantive III)(?![a-zA-Z])
-tantive IV: (?<![a-zA-Z])(tantive IV)(?![a-zA-Z])
-cloud city: (?<![a-zA-Z])(cloud city)(?![a-zA-Z])
-lightsaber forms: (?<![a-zA-Z])(form I|shii-cho|form II|makashi|form III|soresu|form IV|ataru|form V|shien|djem so|form VI|niman|form VII|juyo|vaapad)(?![a-zA-Z])
-form I / shii-cho: (?<![a-zA-Z])(form I|shii-cho)(?![a-zA-Z])
-form II / makashi: (?<![a-zA-Z])(form II|makashi)(?![a-zA-Z])
-form III / soresu: (?<![a-zA-Z])(form III|soresu)(?![a-zA-Z])
-form IV / ataru: (?<![a-zA-Z])(form IV|ataru)(?![a-zA-Z])
-form V / shien / djem so: (?<![a-zA-Z])(form V|shien|djem so)(?![a-zA-Z])
-form VI / niman: (?<![a-zA-Z])(form VI|niman)(?![a-zA-Z])
-form VII / juyo / vaapad: (?<![a-zA-Z])(form VII|juyo|vaapad)(?![a-zA-Z])
+celestial body counts:
+
+Coruscant: 716 (40/49)
+Naboo: 638 (38/49)
+Mandalore: 410 (21/49)
+Tatooine: 266 (28/49)
+Alderaan: 124 (20/49)
+Dagobah: 123 (16/49)
+Ossus: 98 (4/49)
+Mustafar: 97 (12/49)
+Geonosis: 64 (16/49)
+Endor: 62 (9/49)
+Kamino: 50 (17/49)
+Chandrila: 49 (7/49)
+Hapes: 49 (4/49)
+Takodana: 43 (2/49)
+Polis Massa: 42 (6/49)
+Ilum: 42 (4/49)
+Kashyyyk: 34 (16/49)
+Dathomir: 34 (6/49)
+Serenno: 32 (5/49)
+Utapau: 28 (16/49)
+Raxus: 26 (11/49)
+Yavin: 26 (6/49)
+Corellia: 25 (5/49)
+Exegol: 20 (3/49)
+Ahch-To: 20 (2/49)
+Kuat: 19 (3/49)
+Cato Neimoidia: 18 (4/49)
+Bespin: 16 (7/49)
+Scipio: 16 (1/49)
+Malastare: 15 (5/49)
+Hoth: 13 (3/49)
+Christophsis: 13 (2/49)
+Jakku: 11 (4/49)
+Csilla: 7 (1/49)
+Nar Shaddaa: 6 (3/49)
+Mon Cala: 6 (2/49)
+Hosnian Prime: 6 (2/49)
+Pasaana: 4 (1/49)
+Cantonica: 4 (1/49)
+Kessel: 3 (3/49)
+Mygeeto: 3 (3/49)
+Saleucami: 3 (3/49)
+Shili: 3 (1/49)
+Felucia: 2 (2/49)
+Iridonia: 2 (1/49)
+Scarif: 2 (1/49)
+Ord Mantell: 1 (1/49)
+Ajan Kloss: 1 (1/49)
+Boz Pity: 1 (1/49)
+Lola Sayu: 1 (1/49)
+Vanqor: 1 (1/49)
+Bracca: 1 (1/49)
+Mimban: 1 (1/49)
+Bothawui: 1 (1/49)
 
 ---
 
-character counts (last updated 2026/9/4):
+other counts:
 
-Anakin Skywalker / Darth Vader: 6487
-Padmé Amidala: 3737
-Obi-Wan Kenobi: 2774
-Sheev Palpatine / Darth Sidious: 1592
-Luke Skywalker: 1349
-Leia Organa: 1258
-Yoda: 1179
-Ahsoka Tano: 932
-Mace Windu: 899
-Dooku / Darth Tyranus: 727
-Han Solo: 659
-Satine Kryze: 636
-R2-D2 / R2 / Artoo: 504
-Darth Maul: 498
-C-3PO / Threepio: 492
-Qui-Gon Jinn: 406
-Bail Organa: 397
-Ben Solo / Kylo Ren: 299
-Rey: 248
-Rush Clovis: 243
-Grievous: 241
-Rex: 236
-Shmi Skywalker: 179
-Shaak Ti: 143
-Chewbacca / Chewie: 141
-Lando Calrissian: 136
-Owen Lars: 128
-Sola Naberrie: 127
-Plo Koon: 125
-Kit Fisto: 118
-Bo-Katan Kryze: 111
-Ruwee Naberrie: 108
-Lux Bonteri: 93
-Cliegg Lars: 92
-Beru Lars: 92
-Jabba: 92
-Jobal Naberrie: 91
-Ki-Adi-Mundi: 87
-Saesee Tiin: 86
-Agen Kolar: 85
-Mon Mothma: 78
-Pooja Naberrie: 75
-Wilhuff Tarkin: 70
-Ryoo Naberrie: 68
-Snoke: 60
-Breha Organa: 57
-Nute Gunray: 54
-Jar Jar Binks: 48
-Mas Amedda: 48
-Korkie Kryze: 44
-Pre Vizsla: 41
-San Hill: 34
-Grogu: 31
-Cody: 28
-Jango Fett: 17
-Mina Bonteri: 13
-Fives / CT-5555: 10
-Boba Fett: 9
-Appo: 6
-Gial Ackbar: 6
-Asajj Ventress: 5
-Sate Pestage: 5
-Savage Opress: 3
-Gardulla: 2
+jedi: 2618 (48/49)
+sith: 569 (44/49)
+dabi: 130 (3/49)
+republic: 1467 (44/49)
+empire: 381 (24/49)
+confederacy / separatist: 607 (34/49)
+new republic: 114 (12/49)
+first order: 25 (2/49)
+rebel: 270 (19/49)
+senate: 821 (42/49)
+council: 655 (39/49)
+committee: 44 (21/49)
+temple: 696 (44/49)
+apartment: 213 (25/49)
+theed: 138 (23/49)
+varykino / villa: 257 (25/49)
+sundari: 128 (10/49)
+mos espa: 28 (8/49)
+mos eisley: 19 (6/49)
+homestead / moisture farm: 115 (11/49)
+lightsaber: 883 (47/49)
+duel: 288 (46/49)
+the force: 997 (48/49)
+force push: 16 (11/49)
+force choke: 2 (2/49)
+telekinesis: 35 (12/49)
+levitate: 2 (2/49)
+lightning: 125 (33/49)
+mind trick: 12 (9/49)
+ship: 479 (45/49)
+starfighter: 144 (32/49)
+star destroyer: 27 (11/49)
+gunship: 43 (15/49)
+shuttle: 95 (22/49)
+skiff: 121 (13/49)
+droid: 649 (47/49)
+clone: 1081 (39/49)
+GAR / army: 175 (33/49)
+youngling: 67 (20/49)
+padawan: 122 (27/49)
+knight: 129 (32/49)
+master: 1198 (47/49)
+apprentice: 101 (35/49)
+parent: 119 (33/49)
+mother / mom / mommy: 232 (32/49)
+father / dad / daddy: 220 (30/49)
+spouse / partner: 22 (12/49)
+husband: 42 (28/49)
+wife: 65 (30/49)
+sibling: 12 (7/49)
+brother: 36 (18/49)
+sister: 82 (23/49)
+child / kid: 481 (46/49)
+son: 77 (23/49)
+daughter: 94 (28/49)
+baby / infant: 106 (27/49)
+toddler: 13 (9/49)
+twin: 316 (40/49)
+pregnant: 59 (21/49)
+marry: 238 (37/49)
+birth / born: 166 (44/49)
+moff: 20 (8/49)
+vizier: 3 (2/49)
+admiral: 20 (9/49)
+general: 273 (32/49)
+commander: 169 (34/49)
+captain: 111 (26/49)
+death star: 176 (10/49)
+order 66: 138 (23/49)
+other contingency orders: 47 (2/49)
+attachment: 106 (24/49)
+vision / prophecy / nightmare: 247 (36/49)
+secret / truth / lie: 296 (47/49)
+family / home: 822 (48/49)
+chip: 120 (17/49)
+light side: 30 (12/49)
+dark side: 118 (30/49)
+chosen one: 27 (15/49)
+recording / hologram / footage: 313 (39/49)
+arrest: 105 (27/49)
+trial: 62 (24/49)
+elect / vote: 173 (37/49)
+democracy: 51 (23/49)
+chancellor: 729 (39/49)
+emperor: 220 (20/49)
+empress: 4 (2/49)
+emergency power: 41 (21/49)
+treaty: 43 (17/49)
+rule of two: 6 (5/49)
+jedi code: 11 (6/49)
+darksaber: 126 (6/49)
+jar'kai: 6 (4/49)
+siege of mandalore: 5 (4/49)
+clone wars: 217 (38/49)
+battle of coruscant: 7 (4/49)
+sleep: 216 (42/49)
+kiss: 52 (26/49)
+hug / embrace: 176 (37/49)
+love: 194 (39/49)
+wedding: 65 (19/49)
+lake country: 21 (9/49)
+palace: 327 (25/49)
+invisible hand: 36 (9/49)
+tantive III: 10 (3/49)
+tantive IV: 7 (3/49)
+cloud city: 56 (9/49)
+lightsaber forms: 84 (17/49)
+form I / shii-cho: 5 (4/49)
+form II / makashi: 10 (6/49)
+form III / soresu: 26 (11/49)
+form IV / ataru: 7 (3/49)
+form V / shien / djem so: 21 (5/49)
+form VI / niman: 0 (0/49)
+form VII / juyo / vaapad: 15 (10/49)
 
 ---
 
-celestial body counts (last updated 2026/9/6):
+legends only:
 
-Coruscant: 675
-Naboo: 600
-Mandalore: 340
-Tatooine: 214
-Dagobah: 103
-Alderaan: 68
-Mustafar: 65
-Geonosis: 64
-Kamino: 49
-Endor: 40
-Serenno: 32
-Ossus: 29
-Ilum: 29
-Chandrila: 28
-Raxus: 26
-Utapau: 24
-Kashyyyk: 24
-Corellia: 21
-Exegol: 20
-Kuat: 18
-Cato Neimoidia: 17
-Ahch-To: 16
-Malastare: 15
-Polis Massa: 13
-Jakku: 10
-Bespin: 10
-Dathomir: 8
-Yavin: 6
-Nar Shaddaa: 6
-Mon Cala: 6
-Hosnian Prime: 6
-Hoth: 5
-Pasaana: 4
-Cantonica: 4
-Shili: 3
-Kessel: 2
-Iridonia: 2
-Ord Mantell: 1
-Ajan Kloss: 1
+Tenel Ka Djo: 257 (4/49)
+Allana Djo Solo / Amelia: 214 (3/49)
+Jaina Solo / Jaina Solo Fel: 209 (4/49)
+Jacen Solo / Darth Caedus: 188 (2/49)
+Jagged Fel / Jag: 163 (4/49)
+Isolder: 131 (2/49)
+Teneniel Djo: 98 (2/49)
+Ta'a Chume: 37 (2/49)
+Killik / Killiks: 35 (3/49)
+Raynar Thul / UnuThul: 30 (1/49)
+Lumiya / Shira Brie: 22 (1/49)
+Hapan Queen Mother: 18 (3/49)
+Saba Sebatyne: 18 (1/49)
+Fountain Palace: 14 (3/49)
+Gun of Command: 13 (1/49)
+Vergere: 11 (1/49)
+Mara Jade Skywalker: 10 (2/49)
+Swarm War: 9 (3/49)
+Yuuzhan Vong: 9 (2/49)
+Tekli: 7 (1/49)
+Killik nest: 6 (3/49)
+Warlord Zsinj: 6 (1/49)
+Hapan Battle Dragon: 6 (1/49)
+Yuuzhan Vong War: 5 (2/49)
+The Courtship of Princess Leia: 5 (1/49)
+Embrace of Pain: 5 (1/49)
+Sakuub: 4 (1/49)
+Myrkr: 3 (1/49)
+Galactic Alliance: 3 (1/49)
+Dark Nest: 2 (2/49)
+Jedi Praxeum on Yavin 4: 2 (2/49)
+Kesh: 2 (1/49)
+Iron Fist: 2 (1/49)
+Joiner / Joiner King: 2 (1/49)
+Ben Skywalker: 1 (1/49)
+Unu: 1 (1/49)
+Voxyn: 1 (1/49)
+Corellian Insurrection: 1 (1/49)
+Eternal Fleet: 1 (1/49)
+New Jedi Order (NJO): 1 (1/49)
 
 ---
 
-other counts (last updated 2026/9/6):
+character counts:
 
-jedi: 2186
-sith: 527
-dabi: 130
-republic: 1278
-empire: 220
-confederacy / separatist: 554
-new republic: 43
-first order: 25
-rebel: 84
-senate: 747
-council: 621
-committee: 30
-temple: 621
-apartment: 202
-theed: 131
-varykino / villa: 354
-sundari: 126
-mos espa: 15
-mos eisley: 12
-homestead / moisture farm: 107
-lightsaber: 730
-duel: 244
-the force: 753
-force push: 12
-force choke: 2
-telekinesis: 11
-levitate: 2
-lightning: 104
-mind trick: 8
-ship: 333
-starfighter: 150
-star destroyer: 14
-gunship: 43
-shuttle: 59
-skiff: 76
-droid: 551
-clone: 964
-GAR / army: 107
-youngling: 62
-padawan: 110
-knight: 100
-master: 1076
-apprentice: 88
-parent: 72
-mother / mom / mommy: 144
-father / dad / daddy: 122
-spouse / partner: 14
-husband: 31
-wife: 42
-sibling: 11
-brother: 30
-sister: 52
-child / kid: 389
-son: 51
-daughter: 42
-baby / infant: 90
-toddler: 8
-twin: 255
-pregnant: 53
-marry: 182
-birth / born: 146
-moff: 15
-vizier: 3
-admiral: 10
-general: 312
-commander: 151
-captain: 100
-death star: 67
-order 66: 132
-other contingency orders: 47
-attachment: 95
-vision / prophecy / nightmare: 222
-secret / truth / lie: 245
-family / home: 654
-chip: 116
-light side: 16
-dark side: 81
-chosen one: 22
-recording / hologram / footage: 203
-arrest: 100
-trial: 62
-elect / vote: 192
-democracy: 34
-chancellor: 669
-emperor: 178
-empress: 4
-emergency power: 36
-treaty: 40
-rule of two: 6
-jedi code: 11
-darksaber: 94
-jar'kai: 1
-siege of mandalore: 5
-clone wars: 177
-battle of coruscant: 7
-sleep: 140
-kiss: 49
-hug / embrace: 149
-love: 170
-wedding: 55
-lake country: 19
-palace: 269
-invisible hand: 36
-tantive III: 6
-tantive IV: 1
-cloud city: 24
-lightsaber forms: 79
-form I / shii-cho: 5
-form II / makashi: 10
-form III / soresu: 22
-form IV / ataru: 7
-form V / shien / djem so: 21
-form VI / niman: 0
-form VII / juyo / vaapad: 14
+@OPTIONS case-sensitive remove-0
+Anakin Skywalker / Darth Vader: \b(?:Anakin|Vader|(?-i:Ani|Annie))\b
+Padmé Amidala: \b(?:Padm[ée]|Amidala)\b - \bPadm[ée]\u0301?\s+Amidala\b
+Luke Skywalker: \bLuke\b
+Leia Organa: \bLeia\b
+R2-D2 / R2 / Artoo: \b(?:R2(?:[-‐‑– ]?D2)?|Artoo(?:[-‐‑– ]?Detoo)?)\b
+C-3PO / Threepio: \b(?:C[-‐‑– ]?3P[O0]|3P[O0]|Threepio|See[-‐‑– ]?Threepio)\b
+Obi-Wan Kenobi: \b(?:Obi[-‐‑– ]?Wan|Kenobi|[Oo]ld\s+Ben|Ben\s+Kenobi)\b - \b(?:Obi[-‐‑– ]?Wan|[Oo]ld\s+Ben)\s+Kenobi\b
+Satine Kryze: \bSatine\b
+Qui-Gon Jinn: \b(?:Qui[-‐‑– ]?Gon|Jinn)\b - \bQui[-‐‑– ]?Gon\s+Jinn\b
+Yoda: \bYoda\b
+Mace Windu: \b(?:Mace|Windu)\b - \bMace\s+Windu\b
+Plo Koon: \b(?:Plo|Koon)\b - \bPlo\s+Koon\b
+Ki-Adi-Mundi: \b(?:Ki[-‐‑– ]?Adi|Mundi|KiAdiMundi)\b - \bKi[-‐‑– ]?Adi[-‐‑– ]Mundi\b
+Kit Fisto: \b(?:Kit|Fisto)\b - \bKit\s+Fisto\b
+Saesee Tiin: \b(?:Saesee|Tiin)\b - \bSaesee\s+Tiin\b
+Agen Kolar: \b(?:Agen|Kolar)\b - \bAgen\s+Kolar\b
+Bail Organa: \bBail\b - \bBail\s+Antilles\b
+Breha Organa: \bBreha\b
+Mon Mothma: \b(?:(?:Senator|Chancellor|President|Chief\s+of\s+State)\s+Mon(?:\s+Mothma)?|Mothma)\b
+Ahsoka Tano: \b(?:Ahsoka|Tano|Snips)\b - \bAhsoka\s+Tano\b
+Lux Bonteri: \bLux\b
+Mina Bonteri: \bMina\b
+Jar Jar Binks: \b(?:Jar[-‐‑–\s]+Jar|Binks)\b - \bJar[-‐‑–\s]+Jar\s+Binks\b
+Rex: \b(?:Rex|(?:CT|CC)[-‐‑– ]?7567)\b
+Cody: \b(?:Cody|CC[-‐‑– ]?2224)\b
+Appo: \b(?:Appo|CC[-‐‑– ]?1119)\b
+Fives / CT-5555: \b(?:Fives|(?:CT|ARC)[-‐‑– ]?5555)\b
+Shaak Ti: \b(?:Shaak|Ti)\b - \bShaak\s+Ti\b
+Rush Clovis: \b(?:Rush|Clovis)\b - \bRush\s+Clovis\b
+Sheev Palpatine / Darth Sidious: \b(?:Sheev|Palpatine|Sidious)\b - \bSheev\s+Palpatine\b
+Dooku / Darth Tyranus: \b(?:Dooku|Tyranus)\b
+Darth Maul: \bMaul\b
+Savage Opress: \b(?:Savage|Opress)\b - \bSavage\s+Opress\b
+Grievous: \bGrievous\b
+Asajj Ventress: \b(?:Asajj|Ventress)\b - \bAsajj\s+Ventress\b
+Bo-Katan Kryze: \bBo(?:[-‐‑– ]?Katan)?\b
+Korkie Kryze: \bKorkie\b
+Pre Vizsla: \b(?:Pre\s+Vizsla|(?:Governor|Commander)\s+Vizsla)\b
+Nute Gunray: \b(?:Nute|Gunray)\b - \bNute\s+Gunray\b
+San Hill: \b(?:San\s+Hill|Hill)\b
+Shmi Skywalker: \bShmi\b
+Cliegg Lars: \bCliegg\b
+Owen Lars: \bOwen\b
+Beru Lars: \bBeru\b
+Sola Naberrie: \bSola\b
+Ruwee Naberrie: \bRuwee\b
+Jobal Naberrie: \bJobal\b
+Ryoo Naberrie: \bRyoo\b
+Pooja Naberrie: \bPooja\b
+Han Solo: \bHan\b
+Lando Calrissian: \b(?:Lando|Calrissian)\b - \bLando\s+Calrissian\b
+Chewbacca / Chewie: \b(?:Chewbacca|Chewie)\b
+Gial Ackbar: \b(?:Gial|Ackbar)\b - \bGial\s+Ackbar\b
+Wilhuff Tarkin: \b(?:Wilhuff|Tarkin)\b - \bWilhuff\s+Tarkin\b
+Mas Amedda: \b(?:Mas|Amedda)\b - \bMas\s+Amedda\b
+Sate Pestage: \b(?:Sate|Pestage)\b - \bSate\s+Pestage\b
+Jango Fett: \bJango\b
+Boba Fett: \bBoba\b
+Jabba: \bJabba\b
+Gardulla: \bGardulla\b
+Rey: \bRey\b
+Snoke: \bSnoke\b
+Ben Solo / Kylo Ren: \b(?:Ben|Kylo|Ren)\b - \bKylo\s+Ren\b - \b(?:Old|old)\s+Ben\b - \bBen\s+Skywalker\b - \bKnights?\s+of\s+Ren\b
+Grogu: \bGrogu\b
+Maz Kanata: \b(?:Maz|Kanata)\b - \bMaz\s+Kanata\b
+Watto: \bWatto\b
+Sebulba: \bSebulba\b
+Boss Nass: \bNass\b
+Captain Tarpals: \bTarpals\b
+Captain Panaka: \bPanaka\b
+Captain Typho: \bTypho\b
+Queen Jamillia: \bJamillia\b
+Queen Apailana: \bApailana\b
+Queen Neeyutnee: \bNeeyutnee\b
+Sabé: \bSab[ée]\b
+Dormé: \bDorm[ée]\b
+Cordé: \bCord[ée]\b
+Rabé: \bRab[ée]\b
+Eirtaé: \bEirta[ée]\b
+Yané: \bYan[ée]\b
+Saché: \bSach[ée]\b
+Ric Olié: \b(?:Ric|Oli[ée])\b - \bRic\s+Oli[ée]\b
+Finis Valorum: \b(?:Finis|Valorum)\b - \bFinis\s+Valorum\b
+Orn Free Taa: \b(?:Orn|Taa)\b - \bOrn\s+(?:Free\s+)?Taa\b
+Onaconda Farr: \b(?:Onaconda|Farr)\b - \bOnaconda\s+Farr\b
+Lott Dod: \b(?:Lott|Dod)\b - \bLott\s+Dod\b
+Giddean Danu: \b(?:Giddean|Danu)\b - \bGiddean\s+Danu\b
+Fang Zar: \bZar\b
+Bana Breemu: \bBreemu\b
+Terr Taneel: \bTaneel\b
+Chi Eekway Papanoida: \bEekway\b
+Sly Moore: \b(?:Sly|Moore)\b - \bSly\s+Moore\b
+Zam Wesell: \b(?:Zam|Wesell)\b - \bZam\s+Wesell\b
+Dexter Jettster: \b(?:Dexter|Jettster|Dex)\b - \b(?:Dexter|Dex)\s+Jettster\b
+Darth Plagueis: \bPlagueis\b
+Darth Bane: \bDarth\s+Bane\b
+Sifo-Dyas: \bSifo[-‐‑– ]?Dyas\b
+Yaddle: \bYaddle\b
+Depa Billaba: \b(?:Depa|Billaba)\b - \bDepa\s+Billaba\b
+Eeth Koth: \b(?:Eeth|Koth)\b - \bEeth\s+Koth\b
+Adi Gallia: \b(?:Adi\s+Gallia|Gallia|Master\s+Adi)\b
+Stass Allie: \b(?:Stass|Allie)\b - \bStass\s+Allie\b
+Oppo Rancisis: \b(?:Oppo|Rancisis)\b - \bOppo\s+Rancisis\b
+Even Piell: \bPiell\b
+Coleman Trebor: \bTrebor\b
+Coleman Kcaj: \bKcaj\b
+Yarael Poof: \bYarael\b
+Aayla Secura: \b(?:Aayla|Secura)\b - \bAayla\s+Secura\b
+Luminara Unduli: \b(?:Luminara|Unduli)\b - \bLuminara\s+Unduli\b
+Barriss Offee: \b(?:Barriss|Offee)\b - \bBarriss\s+Offee\b
+Quinlan Vos: \b(?:Quinlan|Master\s+Vos|Jedi\s+Vos)\b
+Jocasta Nu: \bJocasta\b
+Cin Drallig: \b(?:Cin|Drallig)\b - \bCin\s+Drallig\b
+Zett Jukassa: \b(?:Zett|Jukassa)\b - \bZett\s+Jukassa\b
+Pong Krell: \b(?:Pong|Krell)\b - \bPong\s+Krell\b
+Ima-Gun Di: \bIma[-‐‑–]Gun\b
+Tera Sinube: \b(?:Tera|Sinube)\b - \bTera\s+Sinube\b
+Nahdar Vebb: \b(?:Nahdar|Vebb)\b - \bNahdar\s+Vebb\b
+Huyang: \bHuyang\b
+Gungi: \bGungi\b
+Lama Su: \b(?:Lama|Su)\b - \bLama\s+Su\b
+Nala Se: \bNala(?:\s+Se)?\b
+Taun We: \bTaun(?:\s+We)?\b
+AZI-3: \bAZI(?:[-‐‑– ]?3)?\b
+Echo: \b(?:Echo|(?:CT|ARC)[-‐‑– ]?1409)\b - \bEcho\s+Base\b
+Jesse: \b(?:Jesse|CT[-‐‑– ]?5597)\b
+Kix: \b(?:Kix|CT[-‐‑– ]?6116)\b
+Tup: \b(?:Tup|CT[-‐‑– ]?5385)\b
+Wolffe: \b(?:Wolffe|CC[-‐‑– ]?3636)\b
+Bly: \b(?:Bly|CC[-‐‑– ]?5052)\b
+Gree: \b(?:Gree|CC[-‐‑– ]?1004)\b
+Bacara: \b(?:Bacara|CC[-‐‑– ]?1138)\b
+Fox: \b(?:Fox|CC[-‐‑– ]?1010)\b
+Ponds: \b(?:Ponds|(?:CT|CC)[-‐‑– ]?411)\b
+Gregor: \b(?:Gregor|CC[-‐‑– ]?5576[-‐‑– ]?39)\b
+Thorn: \bThorn\b
+Waxer: \bWaxer\b
+Boil: \bBoil\b
+Dogma: \bDogma\b
+Hardcase: \bHardcase\b
+Hevy: \bHevy\b
+Cutup: \bCutup\b
+Clone 99: \b(?:(?:Clone|Trooper)\s+99)\b
+Cut Lawquane: \bCut\s+Lawquane\b
+Hunter: \bHunter\b
+Tech: \bTech\b
+Wrecker: \bWrecker\b
+Crosshair: \b(?:Crosshair|CT[-‐‑– ]?9904)\b
+Omega: \bOmega\b
+Royce Hemlock: \bHemlock\b
+Emerie Karr: \b(?:Emerie|Karr)\b - \bEmerie\s+Karr\b
+Poggle the Lesser: \bPoggle\b
+Wat Tambor: \b(?:Wat|Tambor)\b - \bWat\s+Tambor\b
+Shu Mai: \b(?:Shu|Mai)\b - \bShu\s+Mai\b
+Passel Argente: \b(?:Passel|Argente)\b - \bPassel\s+Argente\b
+Rune Haako: \b(?:Rune|Haako)\b - \bRune\s+Haako\b
+Durge: \bDurge\b
+Hondo Ohnaka: \b(?:Hondo|Ohnaka)\b - \bHondo\s+Ohnaka\b
+Cad Bane: \bCad(?:\s+Bane)?\b
+Aurra Sing: \bAurra\b
+Embo: \bEmbo\b
+Bossk: \bBossk\b
+Dengar: \bDengar\b
+Mother Talzin: \bTalzin\b
+Almec: \bAlmec\b
+Tal Merrik: \b(?:Tal|Merrik)\b - \bTal\s+Merrik\b
+Gar Saxon: \b(?:Gar\s+Saxon|Viceroy\s+Saxon)\b
+Ursa Wren: \bUrsa\b
+Tristan Wren: \bTristan\b
+Paz Vizsla: \bPaz\b
+Tarre Vizsla: \bTarre\b
+Saw Gerrera: \b(?:Saw\s+Gerrera|(?:General|Commander|Captain)\s+Gerrera)\b
+Steela Gerrera: \bSteela\b
+Cham Syndulla: \bCham\b
+Riyo Chuchi: \b(?:Riyo|Chuchi)\b - \bRiyo\s+Chuchi\b
+Wedge Antilles: \bWedge\b
+Raymus Antilles: \b(?:Raymus(?:\s+Antilles)?|Captain\s+Antilles)\b
+Bail Antilles: \bBail\s+Antilles\b
+Biggs Darklighter: \b(?:Biggs|Darklighter)\b - \bBiggs\s+Darklighter\b
+Jan Dodonna: \bDodonna\b
+Carlist Rieekan: \bRieekan\b
+General Veers: \bVeers\b
+General Madine: \bMadine\b
+Admiral Piett: \bPiett\b
+Admiral Ozzel: \bOzzel\b
+Admiral Motti: \bMotti\b
+General Tagge: \bTagge\b
+Captain Needa: \bNeeda\b
+Moff Jerjerrod: \bJerjerrod\b
+Admiral Yularen: \bYularen\b
+Greedo: \bGreedo\b
+Bib Fortuna: \bFortuna\b
+Wicket W. Warrick: \bWicket\b
+Nien Nunb: \b(?:Nien|Nunb)\b - \bNien\s+Nunb\b
+Thrawn: \b(?:Thrawn|Mitth['’]raw['’]nuruodo)\b
+Gilad Pellaeon: \bPellaeon\b
+Ezra Bridger: \b(?:Ezra|Bridger)\b - \bEzra\s+Bridger\b
+Kanan Jarrus: \b(?:Kanan|Jarrus|Caleb(?:\s+Dume)?)\b - \bKanan\s+Jarrus\b
+Hera Syndulla: \bHera\b
+Sabine Wren: \bSabine\b
+Garazeb Orrelios / Zeb: \b(?:Garazeb|Orrelios|Zeb)\b - \b(?:Garazeb|Zeb)\s+Orrelios\b
+Chopper / C1-10P: \b(?:Chopper|C1[-‐‑– ]?10P)\b
+Alexsandr Kallus: \bKallus\b
+Arihnda Pryce: \bPryce\b
+Grand Inquisitor: \bGrand\s+Inquisitor\b
+Reva Sevander / Third Sister: \b(?:Reva|Sevander|Third\s+Sister)\b - \bReva\s+Sevander\b
+Fifth Brother: \bFifth\s+Brother\b
+Seventh Sister: \bSeventh\s+Sister\b
+Jyn Erso: \bJyn\b
+Galen Erso: \bGalen\b
+Lyra Erso: \bLyra\b
+Cassian Andor: \b(?:Cassian|Kassa)\b
+Orson Krennic: \b(?:Orson|Krennic)\b - \bOrson\s+Krennic\b
+Bodhi Rook: \bBodhi\b
+Chirrut Îmwe: \b(?:Chirrut|[ÎI]mwe)\b - \bChirrut\s+[ÎI]mwe\b
+Baze Malbus: \b(?:Baze|Malbus)\b - \bBaze\s+Malbus\b
+K-2SO: \b(?:K[-‐‑– ]?2S[O0]|Kay[-‐‑– ]?Tuesso)\b
+Luthen Rael: \b(?:Luthen|Rael)\b - \bLuthen\s+Rael\b
+Dedra Meero: \b(?:Dedra|Meero)\b - \bDedra\s+Meero\b
+Bix Caleen: \b(?:Bix|Caleen)\b - \bBix\s+Caleen\b
+Syril Karn: \b(?:Syril|Karn)\b - \bSyril\s+Karn\b
+Maarva Andor: \bMaarva\b
+Kino Loy: \b(?:Kino|Loy)\b - \bKino\s+Loy\b
+Vel Sartha: \b(?:Vel|Sartha)\b - \bVel\s+Sartha\b
+Kleya Marki: \b(?:Kleya|Marki)\b - \bKleya\s+Marki\b
+Qi'ra: \bQi['’‘ʼ]ra\b
+Tobias Beckett: \b(?:Tobias|Beckett)\b - \bTobias\s+Beckett\b
+Dryden Vos: \bDryden\b
+L3-37: \bL3(?:[-‐‑– ]?37)?\b
+Din Djarin: \b(?:Din\s+Djarin|Djarin|Mando)\b
+Moff Gideon: \bGideon\b
+Fennec Shand: \b(?:Fennec|Shand)\b - \bFennec\s+Shand\b
+Greef Karga: \b(?:Greef|Karga)\b - \bGreef\s+Karga\b
+Cara Dune: \bCara\b
+Peli Motto: \b(?:Peli|Motto)\b - \bPeli\s+Motto\b
+Cobb Vanth: \b(?:Cobb|Vanth)\b - \bCobb\s+Vanth\b
+The Armorer: \bArmou?rer\b
+Morgan Elsbeth: \b(?:Morgan|Elsbeth)\b - \bMorgan\s+Elsbeth\b
+Baylan Skoll: \b(?:Baylan|Skoll)\b - \bBaylan\s+Skoll\b
+Shin Hati: \b(?:Shin|Hati)\b - \bShin\s+Hati\b
+Finn / FN-2187: \b(?:Finn|FN[-‐‑– ]?2187)\b
+Poe Dameron: \b(?:Poe|Dameron)\b - \bPoe\s+Dameron\b
+BB-8: \b(?:BB[-‐‑– ]?8|BeeBee[-‐‑– ]?Eight)\b
+Rose Tico: \bRose\b
+Paige Tico: \bPaige\b
+Armitage Hux: \b(?:Armitage(?:\s+Hux)?|General\s+Hux)\b
+Brendol Hux: \bBrendol\b
+Captain Phasma: \bPhasma\b
+General Pryde: \bPryde\b
+Amilyn Holdo: \b(?:Amilyn|Holdo)\b - \bAmilyn\s+Holdo\b
+Lor San Tekka: \b(?:Lor|Tekka)\b - \bLor\s+(?:San\s+)?Tekka\b
+Snap Wexley: \b(?:Temmin(?:\s+["“]?Snap["”]?)?|Snap)(?:\s+Wexley)?\b
+Zorii Bliss: \b(?:Zorii|Bliss)\b - \bZorii\s+Bliss\b
+Babu Frik: \b(?:Babu|Frik)\b - \bBabu\s+Frik\b
+Jannah: \bJannah\b
+Unkar Plutt: \b(?:Unkar|Plutt)\b - \bUnkar\s+Plutt\b
+D-O: \bD[-‐‑–]O\b
+DJ: \bDJ\b
+Kaydel Ko Connix: \b(?:Kaydel|Connix)\b - \bKaydel\s+(?:Ko\s+)?Connix\b
+Tallissan Lintra: \b(?:Tallissan|Tallie|Lintra)\b - \b(?:(?:Tallissan|Tallie)\s+Lintra)\b
+Cal Kestis: \b(?:Cal\s+Kestis|Kestis|Jedi\s+Cal)\b
+Cere Junda: \b(?:Cere|Junda)\b - \bCere\s+Junda\b
+Eno Cordova: \b(?:Eno|Cordova)\b - \bEno\s+Cordova\b
+Greez Dritus: \b(?:Greez|Dritus)\b - \bGreez\s+Dritus\b
+Merrin: \bMerrin\b
+BD-1: \bBD[-‐‑– ]?1\b
+Trilla Suduri / Second Sister: \b(?:Trilla|Suduri|Second\s+Sister)\b - \bTrilla\s+Suduri\b
+Avar Kriss: \b(?:Avar|Kriss)\b - \bAvar\s+Kriss\b
+Elzar Mann: \b(?:Elzar|Mann)\b - \bElzar\s+Mann\b
+Stellan Gios: \b(?:Stellan|Gios)\b - \bStellan\s+Gios\b
+Marchion Ro: \bMarchion\b
+Osha Aniseya: \bOsha\b
+Mae Aniseya: \bMae\b
+Master Sol: \bSol\b
+Qimir: \bQimir\b
+Vernestra Rwoh: \b(?:Vernestra|Rwoh)\b - \bVernestra\s+Rwoh\b
+Jod Na Nawood: \b(?:Jod|Nawood)\b - \bJod\s+(?:Na\s+)?Nawood\b
+Kay Vess: \bVess\b
+Rako Hardeen: \b(?:Rako|Hardeen)\b - \bRako\s+Hardeen\b
+Admiral Trench: \bTrench\b
+Rafa Martez: \bRafa\b
+Trace Martez: \bTrace\b
+Darth Revan: \bRevan\b
+Darth Momin: \bMomin\b
+Darth Tenebrous: \bDarth\s+Tenebrous\b
+Silman: \bSilman\b
+Norra Wexley: \bNorra\b
+Wald: \bWald\b
+Kitster Banai: \b(?:Kitster|Banai)\b - \bKitster\s+Banai\b
+Rotta: \bRotta\b
+Ziro the Hutt: \bZiro\b
+Boss Lyonie: \bLyonie\b
+Salacious B. Crumb: \bSalacious(?:\s+B\.?)?\s+Crumb\b
+Lobot: \bLobot\b
+R5-D4: \bR5[-‐‑– ]?D4\b
+Bendu: \bBendu\b
+The Father: \b(?-i:[Tt]he\s+Father)\b
+The Son: \b(?-i:[Tt]he\s+Son)\b
+The Daughter: \b(?-i:[Tt]he\s+Daughter)\b
+Morai: \bMorai\b
+Jaro Tapal: \b(?:Jaro|Tapal)\b - \bJaro\s+Tapal\b
+Commander Doom: \bCommander\s+Doom\b
+Commander Stone: \bCommander\s+Stone\b
+Commander Grey: \bCommander\s+Gr[ae]y\b
+Commander Thire: \bThire\b
+Commander Neyo: \bNeyo\b
+Commander Keeli: \bKeeli\b
+Sergeant Hound: \bSergeant\s+Hound\b
+Fenn Rau: \b(?:Fenn\s+Rau|Rau)\b
+Tiber Saxon: \bTiber\b
+Ketsu Onyo: \b(?:Ketsu|Onyo)\b - \bKetsu\s+Onyo\b
+Koska Reeves: \b(?:Koska|Reeves)\b - \bKoska\s+Reeves\b
+Axe Woves: \b(?:Axe\s+Woves|Woves)\b
+
+---
+
+celestial body counts:
+
+@OPTIONS case-sensitive remove-0
+Coruscant: \bCoruscant\b
+Naboo: \bNaboo\b
+Mandalore: \bMandalore\b
+Tatooine: \bTatooine\b
+Dagobah: \bDagobah\b
+Alderaan: \bAlderaan\b
+Mustafar: \bMustafar\b
+Geonosis: \bGeonosis\b
+Kamino: \bKamino\b
+Endor: \bEndor\b
+Serenno: \bSerenno\b
+Ossus: \bOssus\b
+Ilum: \bIlum\b
+Chandrila: \bChandrila\b
+Raxus: \bRaxus\b
+Utapau: \bUtapau\b
+Kashyyyk: \bKashyyyk\b
+Corellia: \bCorellia\b
+Exegol: \bExegol\b
+Kuat: \bKuat\b
+Cato Neimoidia: \bCato\s+Neimoidia\b
+Ahch-To: \bAhch[-‐‑– ]?To\b
+Malastare: \bMalastare\b
+Polis Massa: \bPolis\s+Massa\b
+Jakku: \bJakku\b
+Bespin: \bBespin\b
+Dathomir: \bDathomir\b
+Yavin: \bYavin(?:[-‐‑– ]?(?:4|IV))?\b
+Nar Shaddaa: \bNar\s+Shaddaa\b
+Mon Cala: \bMon\s+Cala\b
+Hosnian Prime: \bHosnian\s+Prime\b
+Hoth: \bHoth\b
+Pasaana: \bPasaana\b
+Cantonica: \bCantonica\b
+Shili: \bShili\b
+Kessel: \bKessel\b
+Iridonia: \bIridonia\b
+Ord Mantell: \bOrd\s+Mantell\b
+Ajan Kloss: \bAjan\s+Kloss\b
+Moraband: \b(?:Moraband|Korriban)\b
+Kalevala: \bKalevala\b
+Kef Bir: \bKef\s+Bir\b
+Kijimi: \bKijimi\b
+Lotho Minor: \bLotho\s+Minor\b
+D'Qar: \bD['’‘ʼ]?Qar\b
+Mortis: \bMortis\b
+Zygerria: \bZygerria\b
+Takodana: \bTakodana\b
+Peridea: \bPeridea\b
+Malachor: \bMalachor\b
+Iego: \bIego\b
+Crait: \bCrait\b
+The Maw: \bThe\s+Maw\b
+Nal Hutta: \bNal\s+Hutta\b
+Scarif: \bScarif\b
+Jedha: \bJedha\b
+Ryloth: \bRyloth\b
+Tython: \bTython\b
+Lothal: \bLothal\b
+Taris: \bTaris\b
+Onderon: \bOnderon\b
+Felucia: \bFelucia\b
+Mygeeto: \bMygeeto\b
+Saleucami: \bSaleucami\b
+Boz Pity: \bBoz\s+Pity\b
+Concordia: \bConcordia\b
+Concord Dawn: \bConcord\s+Dawn\b
+Scipio: \bScipio\b
+Muunilinst: \bMuunilinst\b
+Haruun Kal: \bHaruun\s+Kal\b
+Dorin: \bDorin\b
+Stewjon: \bStewjon\b
+Mirial: \bMirial\b
+Florrum: \bFlorrum\b
+Pantora: \bPantora\b
+Orto Plutonia: \bOrto\s+Plutonia\b
+Christophsis: \bChristophsis\b
+Skako Minor: \bSkako\s+Minor\b
+Umbara: \bUmbara\b
+Rishi: \bRishi\b
+Rodia: \bRodia\b
+Maridun: \bMaridun\b
+Ringo Vinda: \bRingo\s+Vinda\b
+Lola Sayu: \bLola\s+Sayu\b
+Teth: \bTeth\b
+Devaron: \bDevaron\b
+Abafar: \bAbafar\b
+Oba Diah: \bOba\s+Diah\b
+Toydaria: \bToydaria\b
+Anaxes: \bAnaxes\b
+Vanqor: \bVanqor\b
+Bardotta: \bBardotta\b
+Bracca: \bBracca\b
+Pabu: \bPabu\b
+Wayland: \b(?:Weyland|Wayland)\b
+Eriadu: \bEriadu\b
+Dantooine: \bDantooine\b
+Sullust: \bSullust\b
+Mimban: \bMimban\b
+Savareen: \bSavareen\b
+Vandor: \bVandor\b
+Ferrix: \bFerrix\b
+Aldhani: \bAldhani\b
+Narkina 5: \bNarkina[-‐‑– ]?5\b
+Ghorman: \bGhorman\b
+Niamos: \bNiamos\b
+Lah'mu: \bLah['’‘ʼ]?mu\b
+Eadu: \bEadu\b
+Wobani: \bWobani\b
+Jabiim: \bJabiim\b
+Daiyu: \bDaiyu\b
+Mapuzo: \bMapuzo\b
+Nur: \bNur\b
+Atollon: \bAtollon\b
+Garel: \bGarel\b
+Seatos: \bSeatos\b
+Lasan: \bLasan\b
+Csilla: \bCsilla\b
+Akiva: \bAkiva\b
+Nevarro: \bNevarro\b
+Arvala-7: \bArvala[-‐‑– ]?7\b
+Sorgan: \bSorgan\b
+Trask: \bTrask\b
+Morak: \bMorak\b
+Corvus: \bCorvus\b
+Plazir-15: \bPlazir[-‐‑– ]?15\b
+Takobo: \bTakobo\b
+Maldo Kreis: \bMaldo\s+Kreis\b
+Tanalorr: \bTanalorr\b
+Koboh: \bKoboh\b
+Zeffo: \bZeffo\b
+Bogano: \bBogano\b
+Batuu: \bBatuu\b
+Castilon: \bCastilon\b
+Brendok: \bBrendok\b
+Khofar: \bKhofar\b
+Olega: \bOlega\b
+Valo: \bValo\b
+Hetzal: \bHetzal\b
+Tenoo: \bTenoo\b
+At Attin: \bAt\s+Attin\b
+At Achrann: \bAt\s+Achrann\b
+Toshara: \bToshara\b
+Hapes: \bHapes\b
+Corulag: \bCorulag\b
+Fondor: \bFondor\b
+Bothawui: \bBothawui\b
+Taanab: \bTaanab\b
+Ithor: \bIthor\b
+Krownest: \bKrownest\b
+Duro: \bDuro\b
+Abednedo: \bAbednedo\b
+
+---
+
+other counts:
+
+@OPTIONS no-sort
+jedi: \bJedi\b
+sith: \bSith\b
+dabi: \bDabi\b
+republic: \bRepublic\b
+empire: \bEmpire\b
+confederacy / separatist: \b(?:Confederacy|Separatists?|(?-i:CIS))\b
+new republic: \bNew\s+Republic\b
+first order: \bFirst\s+Order\b
+rebel: \b(?:rebels?|rebellions?)\b
+senate: \bsenates?\b
+council: \bcouncils?\b
+committee: \bcommittees?\b
+temple: \btemples?\b
+apartment: \bapartments?\b
+theed: \bTheed\b
+varykino / villa: \b(?:Varykino(?:\s+Villas?)?|villas?)\b
+sundari: \bSundari\b
+mos espa: \bMos\s+Espa\b
+mos eisley: \bMos\s+Eisley\b
+homestead / moisture farm: \b(?:homesteads?|moisture[-‐‑–\s]+farm(?:s|ing)?)\b
+lightsaber: \b(?:light[-‐‑– ]?sab(?:er|re)s?)\b
+duel: \b(?:duel(?:s|l?ed|l?ing|l?ists?)?)\b
+the force: \b(?-i:Force|FORCE)\b
+force push: \b(?:Force[-‐‑–\s]+push(?:es|ed|ing)?)\b
+force choke: \b(?:Force[-‐‑–\s]+chok(?:es?|ed|ing))\b
+telekinesis: \b(?:telekinesis|telekinetic(?:ally)?)\b
+levitate: \b(?:levitat(?:es?|ed|ing|ion))\b
+lightning: \blightning\b
+mind trick: \bmind[-‐‑–\s]+tricks?\b
+ship: \bships?\b
+starfighter: \b(?:star[-‐‑– ]?fighters?|(?:TIE|X[-‐‑– ]?wing|Y[-‐‑– ]?wing|A[-‐‑– ]?wing|B[-‐‑– ]?wing|V[-‐‑– ]?wing|ARC[-‐‑– ]?170|N[-‐‑– ]?1)\s+fighters?)\b
+star destroyer: \bStar\s+Destroyers?\b
+gunship: \bgunships?\b
+shuttle: \bshuttles?\b
+skiff: \bskiffs?\b
+droid: \bdroids?\b
+clone: \bclones?\b
+GAR / army: \b(?:(?-i:GAR)|arm(?:y|ies))\b
+youngling: \byounglings?\b
+padawan: \bpadawans?\b
+knight: \bknights?\b
+master: \bmasters?\b
+apprentice: \bapprentices?\b
+parent: \bparents?\b
+mother / mom / mommy: \b(?:mothers?|moms?|momm(?:y|ies)|mums?|mumm(?:y|ies))\b
+father / dad / daddy: \b(?:fathers?|dads?|dadd(?:y|ies))\b
+spouse / partner: \b(?:spouses?|partners?)\b
+husband: \bhusbands?\b
+wife: \b(?:wi(?:fe|ves))\b
+sibling: \bsiblings?\b
+brother: \bbrothers?\b
+sister: \bsisters?\b
+child / kid: \b(?:child(?:ren)?|kids?)\b
+son: \bsons?\b
+daughter: \bdaughters?\b
+baby / infant: \b(?:bab(?:y|ies)|infants?)\b
+toddler: \btoddlers?\b
+twin: \btwins?\b
+pregnant: \b(?:pregnant|pregnanc(?:y|ies))\b
+marry: \bmarr(?:y(?:ing)?|i(?:ed|es|ages?))\b
+birth / born: \b(?:(?:child)?births?|born)\b
+moff: \bmoffs?\b
+vizier: \bviziers?\b
+admiral: \badmirals?\b
+general: \b(?-i:Generals?)\b
+commander: \bcommanders?\b
+captain: \bcaptains?\b
+death star: \bDeath\s+Stars?\b
+order 66: \bOrder[\s:.,#‐‑–—-]+(?:66|sixty[-‐‑–—\s]+six)\b
+other contingency orders: \bOrder[\s:.,#‐‑–—-]+(?:(?:\d|[0-57-9]\d|6[0-57-9]|\d{3,})\b|sixty[-‐‑–—\s]+(?:one|two|three|four|five|seven|eight|nine)\b|sixty\b(?:$|[^\w\s‐‑–—-]|[-‐‑–—\s]+(?:$|[^\w\s‐‑–—-]|[a-rt-z]|s(?:\b|[a-hj-z])|si(?:\b|[a-wyz]))))
+attachment: \battachments?\b
+vision / prophecy / nightmare: \b(?:visions?|prophec(?:y|ies)|nightmares?)\b
+secret / truth / lie: \b(?:secrets?|truths?|lies?)\b
+family / home: \b(?:famil(?:y|ies)|homes?)\b
+chip: \bchips?\b
+light side: \blight[-‐‑–\s]+side\b
+dark side: \bdark[-‐‑–\s]+side\b
+chosen one: \bChosen\s+One\b
+recording / hologram / footage: \b(?:recordings?|holograms?|footage)\b
+arrest: \b(?:arrest(?:s|ed|ing)?)\b
+trial: \btrials?\b
+elect / vote: \b(?:elect(?:s|ed|ing|ions?|oral|orates?|ors?|ive)?|vot(?:es?|ed|ing|ers?))\b
+democracy: \b(?:democra(?:cy|cies|tic(?:ally)?|ts?))\b
+chancellor: \bchancellors?\b
+emperor: \bemperors?\b
+empress: \bempress(?:es)?\b
+emergency power: \bemergency\s+powers?\b
+treaty: \b(?:treat(?:y|ies))\b
+rule of two: \bRule\s+of\s+Two\b
+jedi code: \bJedi\s+Code\b
+darksaber: \b(?:dark[-‐‑– ]?sab(?:er|re)s?)\b
+jar'kai: \bJar['’‘ʼ]?Kai\b
+siege of mandalore: \b(?:(?:Siege|Liberation)\s+of\s+Mandalore)\b
+clone wars: \bClone\s+Wars?\b
+battle of coruscant: \bBattle\s+of\s+Coruscant\b
+sleep: \b(?:sleep(?:s|ing|y|ily|iness|less(?:ness)?)?|slept|asleep)\b
+kiss: \b(?:kiss(?:es|ed|ing)?)\b
+hug / embrace: \b(?:hugs?|hugg(?:ed|ing)|embrac(?:es?|ed|ing))\b
+love: \b(?:lov(?:es?|ed|ing(?:ly)?|ers?))\b
+wedding: \bweddings?\b
+lake country: \blake\s+country\b
+palace: \bpalaces?\b
+invisible hand: \bInvisible\s+Hand\b
+tantive III: \b(?:Tantive\s+(?:III|3))\b
+tantive IV: \b(?:Tantive\s+(?:IV|4))\b
+cloud city: \bCloud\s+City\b
+lightsaber forms: \b(?:Form\s+(?:I|1)|Shii[-‐‑– ]?Cho|Form\s+(?:II|2)|Makashi|Form\s+(?:III|3)|Soresu|Form\s+(?:IV|4)|Ataru|Form\s+(?:V|5)|Shien|Djem\s+So|Form\s+(?:VI|6)|Niman|Form\s+(?:VII|7)|Juyo|Vaapad)\b
+form I / shii-cho: \b(?:Form\s+(?:I|1)|Shii[-‐‑– ]?Cho)\b
+form II / makashi: \b(?:Form\s+(?:II|2)|Makashi)\b
+form III / soresu: \b(?:Form\s+(?:III|3)|Soresu)\b
+form IV / ataru: \b(?:Form\s+(?:IV|4)|Ataru)\b
+form V / shien / djem so: \b(?:Form\s+(?:V|5)|Shien|Djem\s+So)\b
+form VI / niman: \b(?:Form\s+(?:VI|6)|Niman)\b
+form VII / juyo / vaapad: \b(?:Form\s+(?:VII|7)|Juyo|Vaapad)\b
+
+---
+
+legends only:
+
+@OPTIONS remove-0
+Jacen Solo / Darth Caedus: \b(?:Jacen|Caedus)\b
+Jaina Solo / Jaina Solo Fel: \bJaina\b
+Anakin Solo: \bAnakin\s+Solo\b - \b(?:Star\s+Destroyer\s+Anakin\s+Solo|Anakin\s+Solo\s+Star\s+Destroyer)\b
+Ben Skywalker: \bBen\s+Skywalker\b
+Mara Jade Skywalker: \b(?:Mara|(?-i:Jade))\b - \bMara\s+(?-i:Jade)\b - \b(?-i:Jade)(?:\s+(?:Shadow|Sab(?:er|re))|[’']s\s+Fire)\b
+Allana Djo Solo / Amelia: \b(?:Allana|Amelia)\b
+Tenel Ka Djo: \bTenel(?:[-‐‑–\s]+Ka)?\b
+Teneniel Djo: \bTeneniel\b
+Augwynne Djo: \bAugwynne\b
+Ta'a Chume: \bTa['’‘ʼ]?a[\s-]+Chume\b - \bTa['’‘ʼ]?a[\s-]+Chume['’‘ʼ]Dan\b
+Isolder: \bIsolder\b
+Gethzerion: \bGethzerion\b
+Anji: \bAnji\b
+Aryn Dro Thul: \bAryn(?:\s+Dro)?\s+Thul\b
+Prince Kalen: \bKalen\b
+Lady Galney: \bGalney\b
+Alyssia: \bAlyssia\b
+Trista Zel: \bTrista\b
+Taryn Zel: \bTaryn\b
+General Melvar: \bMelvar\b
+Tionne Solusar: \bTionne\b
+Kam Solusar: \b(?-i:Kam)\b
+Jagged Fel / Jag: \b(?-i:Jag(?:ged)?)\b
+Davin Fel: \bDavin\b
+Chak Fel: \bChak\b
+Cem Fel: \bCem\b
+Wynssa Fel: \bWynssa\s+Fel\b
+Syal Antilles Fel / Wynssa Starflare: \b(?:Syal(?:\s+Antilles)?\s+Fel|Wynssa\s+Starflare)\b
+Myri Antilles: \bMyri\b
+Raynar Thul / UnuThul: \b(?:Rayn[au]r|Unu[-‐‑– ]?Thul)\b
+Lomi Plo: \bLomi\b
+Welk: \bWelk\b
+Zekk: \bZekk\b
+Lowbacca: \bLowbacca\b
+Formbi: \b(?:Formbi|Chaf['’]orm['’]bintrano)\b
+Shawnkyr Nuruodo: \b(?:Shawnkyr|Shawn['’]kyr['’]nuruodo)\b
+Irolia: \b(?:Irolia|Hess['’]irolia['’]nuruodo)\b
+Sev’rance Tann: \b(?:Sev['’]rance|Tann)\b - \bSev['’]rance\s+Tann\b
+Kyp Durron: \b(?:Kyp|Durron)\b - \bKyp\s+Durron\b
+Valin Horn: \bValin\b
+Jysella Horn: \bJysella\b
+Booster Terrik: \bBooster\b
+Tahiri Veila: \b(?:Tahiri|Veila)\b - \bTahiri\s+Veila\b
+Kenth Hamner: \b(?:Kenth|Hamner)\b - \bKenth\s+Hamner\b
+Ganner Rhysode: \b(?:Ganner|Rhysode)\b - \bGanner\s+Rhysode\b
+Anja Gallandro: \b(?:Anja|Gallandro)\b - \bAnja\s+Gallandro\b
+Tesar Sebatyne: \bTesar\b
+Saba Sebatyne: \bSaba\b
+Alema Rar: \bAlema\b
+Numa Rar: \bNuma\b
+Cilghal: \bCilghal\b
+Tekli: \bTekli\b
+Streen: \bStreen\b
+Ikrit: \bIkrit\b
+Wurth Skidder: \b(?:Wurth|Skidder)\b - \bWurth\s+Skidder\b
+Gantoris: \bGantoris\b
+Brakiss: \bBrakiss\b
+Hethrir: \bHethrir\b
+Waru: \bWaru\b
+Kirana Ti: \bKirana\b
+Octa Ramis: \b(?:Octa|Ramis)\b - \bOcta\s+Ramis\b
+Kyle Katarn: \b(?:Kyle|Katarn)\b - \bKyle\s+Katarn\b
+Jan Ors: \bOrs\b
+Danni Quee: \b(?:Danni|Quee)\b - \bDanni\s+Quee\b
+Callista Ming: \bCallista\b
+Vergere: \bVergere\b
+Lumiya / Shira Brie: \b(?:Lumiya|Shira|Brie)\b - \bShira\s+Brie\b
+Onimi: \bOnimi\b
+Tsavong Lah: \bTsavong\b
+Shimrra Jamaane: \bShimrra\b
+Nas Choka: \b(?:Nas|Choka)\b - \bNas\s+Choka\b
+Nom Anor: \b(?:Nom|Anor)\b - \bNom\s+Anor\b
+Viqi Shesh: \b(?:Viqi|Shesh)\b - \bViqi\s+Shesh\b
+Nen Yim: \bNen\b
+Vua Rapuung: \bVua\b
+Harrar: \bHarrar\b
+Mezhan Kwaad: \bMezhan\b
+Borsk Fey'lya: \b(?:Borsk|Fey['’‘ʼ]?lya)\b - \bBorsk\s+Fey['’‘ʼ]?lya\b
+Traest Kre'fey: \b(?:Traest|Kre['’‘ʼ]fey)\b - \bTraest\s+Kre['’‘ʼ]fey\b
+Fyor Rodan: \b(?:Fyor|Rodan)\b - \bFyor\s+Rodan\b
+Cal Omas: \bOmas\b
+Cha Niathal: \bNiathal\b
+Nek Bwua'tu: \bBwua['’‘ʼ]tu\b
+Turr Phennir: \bPhennir\b
+Thrackan Sal-Solo: \b(?:Thrackan|Sal[-‐‑– ]Solo)\b - \bThrackan\s+Sal[-‐‑– ]Solo\b
+Darth Krayt / A’Sharad Hett: \b(?:Darth\s+Krayt|A['’]Sharad(?:\s+Hett)?)\b
+Darth Wyyrlok: \bWyyrlok\b
+Abeloth: \bAbeloth\b
+Vestara Khai: \bVestara\b
+Gavar Khai: \bGavar\b
+Darish Vol: \bDarish\b
+Lord Nyax: \bNyax\b
+Inyri Forge: \bInyri\b
+Lujayne Forge: \bLujayne\b
+Myn Donos: \b(?:Myn|Donos)\b - \bMyn\s+Donos\b
+Garik Loran: \b(?:Garik|Loran)\b - \bGarik\s+Loran\b
+Iella Wessiri: \b(?:Iella|Wessiri)\b - \bIella\s+Wessiri\b
+Kirtan Loor: \b(?:Kirtan|Loor)\b - \bKirtan\s+Loor\b
+Jorus C'baoth: \bJorus\b
+Luuke Skywalker: \bLuuke\b
+Tyber Zann: \b(?:Tyber|Zann)\b - \bTyber\s+Zann\b
+Galen Marek / Starkiller: \b(?:Marek|Lord\s+Starkiller)\b
+Juno Eclipse: \bJuno\b
+PROXY: \b(?-i:PROXY)\b
+Kal Skirata: \bKal\b
+Etain Tur-Mukan: \bEtain\b
+Bardan Jusik: \bBardan\b
+Montross: \bMontross\b
+Satele Shan: \bSatele\b
+Theron Shan: \bTheron\b
+Carth Onasi: \b(?:Carth|Onasi)\b - \bCarth\s+Onasi\b
+Jolee Bindo: \b(?:Jolee|Bindo)\b - \bJolee\s+Bindo\b
+Meetra Surik: \b(?:Meetra|Surik)\b - \bMeetra\s+Surik\b
+Canderous Ordo: \bCanderous\b
+Mission Vao: \bMission\s+Vao\b
+Zaalbar: \bZaalbar\b
+Juhani: \bJuhani\b
+Visas Marr: \bVisas\b
+Atton Rand: \bAtton\b
+HK-47: \bHK[-‐‑– ]?47\b
+T3-M4: \bT3[-‐‑– ]?M4\b
+Darth Nihilus: \bNihilus\b
+Darth Malgus: \bMalgus\b
+Darth Baras: \bBaras\b
+Darth Jadus: \bJadus\b
+Darth Marr: \bDarth\s+Marr\b
+Darth Talon: \bDarth\s+Talon\b
+Darth Bandon: \bBandon\b
+Vitiate / Tenebrae / Valkorion: \b(?:Vitiate|Tenebrae|Valkorion)\b
+Arcann: \bArcann\b
+Thexan: \bThexan\b
+Vaylin: \bVaylin\b
+Senya Tirall: \bSenya\s+Tirall\b
+Cade Skywalker: \bCade\b
+Marasiah Fel: \bMarasiah\b
+Kol Skywalker: \bKol\s+Skywalker\b
+Nat Skywalker: \bNat\s+Skywalker\b
+Roan Fel: \bRoan\s+Fel\b
+Deliah Blue: \bDeliah\b
+Jariah Syn: \bJariah\b
+Sakuub: \bSakuub\b
+Gallinore: \bGallinore\b
+Qoribu: \bQoribu\b
+Tenupe: \bTenupe\b
+Yoggoy: \bYoggoy\b
+Woteba: \bWoteba\b
+Crustai: \bCrustai\b
+Yuuzhan'tar: \bYuuzhan['’‘ʼ]tar\b
+Belkadan: \bBelkadan\b
+Helska IV: \bHelska(?:[-‐‑– ]?(?:4|IV))?\b
+Sernpidal: \bSernpidal\b
+Ebaq 9: \bEbaq[-‐‑– ]?(?:9|IX)\b
+Bimmiel: \bBimmiel\b
+Kesh: \bKesh\b
+Nathema: \bNathema\b
+Zakuul: \bZakuul\b
+Odessen: \bOdessen\b
+Peragus II: \bPeragus[-‐‑– ]?(?:2|II)\b
+Katarr: \bKatarr\b
+Anoth: \bAnoth\b
+Da Soocha V: \bDa\s+Soocha(?:[-‐‑– ]?(?:5|V))?\b
+Joruus C'baoth: \bJoruus\b
+Garm Bel Iblis: \b(?:Garm|Iblis)\b - \bGarm\s+(?:Bel\s+)?Iblis\b
+Talon Karrde: \bKarrde\b - \bWild\s+Karrde\b
+Soontir Fel: \bSoontir\b
+Warlord Zsinj: \bZsinj\b
+Winter Celchu: \b(?-i:Winter)\s+(?:Celchu|Retrac)\b
+Kreia / Darth Traya: \b(?:Kreia|Traya)\b
+Terephon: \bTerephon\b
+Charubah: \bCharubah\b
+Zonama Sekot: \b(?:Zonama|Sekot)\b - \bZonama\s+Sekot\b
+Myrkr: \bMyrkr\b
+The Courtship of Princess Leia: \b(?:The\s+)?Courtship\s+of\s+Princess\s+Leia\b
+Gun of Command: \bGuns?\s+of\s+Command\b
+Hapan Queen Mother: \bQueen[-‐‑–\s]+Mothers?\b
+Chume'Da: \bChume['’‘ʼ]Da\b
+Chume'Ta: \bChume['’‘ʼ]Ta\b
+Ta'a Chume'Dan: \bTa['’‘ʼ]?a[\s-]+Chume['’‘ʼ]Dan\b
+Fountain Palace: \bFountain\s+Palace\b
+Hapan Royal House: \b(?:Hapan\s+Royal\s+(?:House|Family))\b
+Hapan Heritage Council: \b(?:Hapan\s+)?Heritage\s+Council\b
+Queen Mother's Guard: \bQueen[-‐‑–\s]+Mother['’]s\s+Guards?\b
+Ducha / Duch'da: \b(?:Duch(?:as?|['’]das?))\b
+Hapan Battle Dragon: \b(?:(?:Hapan\s+|Hapes\s+)?Battle\s+Dragons?)\b
+Nova-class battle cruiser: \bNova[-‐‑–\s]+class\s+(?:battle\s*)?cruisers?\b
+Star Home: \bStar\s+Home\b
+Song of War: \bSong\s+of\s+War\b
+Rainbow gem: \brainbow[-‐‑–\s]+gems?\b
+Transitory Mists: \bTransitory\s+Mists\b
+Singing Mountain Clan: \bSinging\s+Mountain(?:\s+Clan)?\b
+Iron Fist: \b(?-i:Iron\s+Fist)\b
+Sky Temple of Karsol: \b(?:Sky\s+)?Temple\s+of\s+Karsol\b
+Sakuub holocron: \bSakuub\s+holocron\b
+Sword of the Jedi: \bSword\s+of\s+the\s+Jedi\b
+Twin Suns Squadron: \bTwin\s+Suns\s+Squadron\b
+Empire of the Hand: \bEmpire\s+of\s+the\s+Hand\b
+Hand of Thrawn: \bHand\s+of\s+Thrawn\b
+Chiss–Killik conflict: \b(?:Chiss[-–—\s]+Killik|Killik[-–—\s]+Chiss)\s+(?:conflict|crisis|wars?)\b
+Chiss Civil War: \bChiss\s+Civil\s+War\b
+Dark Nest: \bDark\s+Nest\b
+Swarm War: \bSwarm\s+Wars?\b
+Qoribu crisis: \b(?:Qoribu\s+(?:crisis|conflict))\b
+Killik / Killiks: \bKilliks?\b
+Killik Colony: \b(?:(?:Killik\s+|(?-i:[Tt]he\s+))(?-i:Colony))\b
+Killik nest: \b(?:Killik\s+(?:nests?|hives?))\b
+Joiner / Joiner King: \b(?:(?:(?-i:Joiners?)(?:\s+King)?|Killik\s+joiners?))\b
+Unu: \bUnu\b
+Gorog: \bGorog\b
+Taat: \bTaat\b
+Lizil: \bLizil\b
+Jooj: \bJooj\b
+Aebea: \bAebea\b
+Alaala: \bAlaala\b
+Kolosolok: \bKolosoloks?\b
+Membrosia: \bmembrosia\b
+Tachyon Flier: \bTachyon\s+Flier\b
+Yuuzhan Vong: \b(?:Yuuzhan\s+)?Vong(?:s|ese)?\b
+Yuuzhan Vong War: \b(?:(?:Yuuzhan\s+)?Vong\s+(?:Wars?|Invasion|conflict))\b
+Worldship: \bworld[-‐‑– ]?ships?\b
+Coralskipper: \bcoral[-‐‑– ]?skippers?\b
+Amphistaff: \b(?:amphi[-‐‑– ]?staffs?|amphistaves)\b
+Dovin basal: \bdovin[-‐‑–\s]+basals?\b
+Villip: \bvillips?\b
+Yorik coral: \byorik\s+coral\b
+Ooglith masquer: \booglith\s+masquers?\b
+Vonduun crab: \bvonduun(?:\s+crabs?)?\b
+Voxyn: \bvoxyn\b
+Vongsense: \bVong[-‐‑– ]?sense\b
+Vongforming: \b(?:Vong[-‐‑– ]?form(?:ed|ing)?)\b
+Embrace of Pain: \bEmbrace\s+of\s+Pain\b
+Shamed Ones: \bShamed\s+Ones?\b
+Jeedai: \bJeedai\b
+Yun-Yammka: \bYun[-‐‑– ]Yammka\b
+Yun-Harla: \bYun[-‐‑– ]Harla\b
+Yun-Yuuzhan: \bYun[-‐‑– ]Yuuzhan\b
+Alpha Red: \bAlpha\s+Red\b
+Mission to Myrkr: \b(?:(?:Mission\s+to\s+Myrkr|Myrkr\s+(?:mission|strike\s+team)))\b
+Centerpoint Station: \bCenterpoint(?:\s+Station)?\b
+Sinkhole Station: \bSinkhole\s+Station\b
+Galactic Alliance: \b(?:Galactic\s+Alliance|Galactic\s+Federation\s+of\s+Free\s+Alliances|(?-i:GFFA))\b
+Galactic Alliance Guard: \b(?:Galactic\s+Alliance\s+Guard|(?-i:GAG))\b
+Galactic Alliance Defense Force: \b(?:Galactic\s+Alliance\s+Defen[cs]e\s+Force|(?-i:GADF))\b
+Second Galactic Civil War: \b(?:(?:Second|2nd)\s+Galactic\s+Civil\s+War)\b
+Corellian Insurrection: \b(?:Corellian\s+(?:Insurrection|Crisis))\b
+Flow-walking: \b(?:flow[-‐‑– ]?walk(?:s|ed|ers?|ing)?)\b
+Force meld: \b(?:(?:Force|Jedi|battle)[-‐‑–\s]+melds?)\b
+Fallanassi: \bFallanassi\b
+White Current: \bWhite\s+Current\b
+Aing-Tii: \bAing[-‐‑– ]?Tii\b
+Baran Do Sages: \bBaran\s+Do(?:\s+Sages?)?\b
+Mind Walkers: \bMind[-‐‑– ]?Walkers?\b
+Beyond Shadows: \bBeyond\s+Shadows\b
+Lost Tribe of the Sith: \bLost\s+Tribe(?:\s+of\s+the\s+Sith)?\b
+Pool of Knowledge: \bPool\s+of\s+Knowledge\b
+Font of Power: \bFont\s+of\s+Power\b
+Anakin Solo (Star Destroyer): \b(?:Star\s+Destroyer\s+Anakin\s+Solo|Anakin\s+Solo\s+Star\s+Destroyer)\b
+Jade Shadow: \bJade\s+Shadow\b
+Jade Sabre: \b(?:Jade\s+Sab(?:re|er))\b
+Jade's Fire: \bJade['’]s\s+Fire\b
+Wild Karrde: \bWild\s+Karrde\b
+Errant Venture: \bErrant\s+Venture\b
+Darksaber superweapon: \bDarksaber\s+superweapon\b
+Sun Crusher: \bSun\s+Crusher\b
+Galaxy Gun: \bGalaxy[-‐‑– ]?Gun\b
+World Devastator: \bWorld\s+Devastators?\b
+Eclipse-class: \bEclipse[-‐‑–\s]+class\b
+Spaarti cloning cylinder: \bSpaarti(?:\s+cloning\s+cylinders?)?\b
+Outbound Flight: \bOutbound\s+Flight\b
+Katana fleet: \bKatana\s+Fleet\b
+Bacta War: \bBacta\s+War\b
+Krytos virus: \bKrytos(?:\s+virus)?\b
+Wraith Squadron: \bWraith\s+Squadron\b
+Lusankya: \bLusankya\b
+Fel Empire: \bFel\s+Empire\b
+Imperial Knights: \bImperial\s+Knights?\b
+One Sith: \b(?-i:One\s+Sith)\b
+Sith–Imperial War: \bSith[-‐‑–—\s]+Imperial\s+War\b
+Galactic Federation Triumvirate: \bGalactic\s+Federation\s+Triumvirate\b
+Sith Triumvirate: \bSith\s+Triumvirate\b
+Jedi Exile: \b(?-i:Jedi\s+Exile)\b
+Star Forge: \bStar\s+Forge\b
+Ebon Hawk: \bEbon\s+Hawk\b
+Mass Shadow Generator: \bMass\s+Shadow\s+Generator\b
+Eternal Empire: \bEternal\s+Empire\b
+Eternal Fleet: \bEternal\s+Fleet\b
+Knights of Zakuul: \bKnights?\s+of\s+Zakuul\b
+Natasi Daala: \b(?:Natasi|Daala)\b - \bNatasi\s+Daala\b
+Mirax Terrik Horn: \bMirax\b
+Ordo Skirata: \bOrdo\s+Skirata\b
+Jedi Praxeum on Yavin 4: \b(?:Jedi\s+Praxeum|Yavin(?:\s+(?:IV|4))?\s+Praxeum)\b
+Anakin Solo’s lambent: \blambent\s+crystals?\b
+Chiss Clawcraft: \b(?:Chiss\s+)?clawcraft\b
+Second Imperium: \bSecond\s+Imperium\b
+Shadow Academy: \bShadow\s+Academy\b
+Eye of Palpatine: \bEye\s+of\s+Palpatine\b
+Jedi Shadow Bomb: \bshadow[-‐‑– ]?bombs?\b
+Yuuzhan Vong Shapers: \b(?:Yuuzhan\s+)?Vong\s+shapers?\b
+Legacy of the Force: \b(?:Legacy\s+of\s+the\s+Force|(?-i:LotF|LOTF))\b
+Fate of the Jedi: \b(?:Fate\s+of\s+the\s+Jedi|(?-i:FotJ|FOTJ))\b
+Young Jedi Knights series: \b(?:(?-i:Young\s+Jedi\s+Knights|YJK))\b
+Junior Jedi Knights series: \b(?:(?-i:Junior\s+Jedi\s+Knights|JJK))\b
+The Fizz: \b(?-i:[Tt]he\s+Fizz)\b
+New Jedi Order (NJO): \b(?:(?-i:NJO|The\s+New\s+Jedi\s+Order))\b
