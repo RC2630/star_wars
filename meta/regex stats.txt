@@ -125,49 +125,52 @@ Rose Tico: 1 (1/49)
 
 celestial body counts:
 
-Coruscant: 716 (40/49)
+Coruscant: 717 (40/49)
 Naboo: 638 (38/49)
-Mandalore: 410 (21/49)
+Mandalore: 573 (23/49)
 Tatooine: 266 (28/49)
-Alderaan: 124 (20/49)
+Alderaan: 137 (21/49)
 Dagobah: 123 (16/49)
+Kamino: 106 (19/49)
 Ossus: 98 (4/49)
 Mustafar: 97 (12/49)
-Geonosis: 64 (16/49)
+Geonosis: 78 (19/49)
+Hapes: 78 (4/49)
 Endor: 62 (9/49)
-Kamino: 50 (17/49)
-Chandrila: 49 (7/49)
-Hapes: 49 (4/49)
+Corellia: 54 (8/49)
+Chandrila: 50 (7/49)
+Polis Massa: 43 (6/49)
 Takodana: 43 (2/49)
-Polis Massa: 42 (6/49)
+Dathomir: 42 (6/49)
 Ilum: 42 (4/49)
 Kashyyyk: 34 (16/49)
-Dathomir: 34 (6/49)
 Serenno: 32 (5/49)
 Utapau: 28 (16/49)
 Raxus: 26 (11/49)
 Yavin: 26 (6/49)
-Corellia: 25 (5/49)
 Exegol: 20 (3/49)
+Mon Cala: 20 (3/49)
 Ahch-To: 20 (2/49)
+Cato Neimoidia: 19 (4/49)
 Kuat: 19 (3/49)
-Cato Neimoidia: 18 (4/49)
 Bespin: 16 (7/49)
 Scipio: 16 (1/49)
 Malastare: 15 (5/49)
 Hoth: 13 (3/49)
 Christophsis: 13 (2/49)
 Jakku: 11 (4/49)
+Hosnian Prime: 10 (2/49)
 Csilla: 7 (1/49)
 Nar Shaddaa: 6 (3/49)
-Mon Cala: 6 (2/49)
-Hosnian Prime: 6 (2/49)
+Toydaria: 4 (3/49)
+Bothawui: 4 (2/49)
 Pasaana: 4 (1/49)
 Cantonica: 4 (1/49)
 Kessel: 3 (3/49)
 Mygeeto: 3 (3/49)
 Saleucami: 3 (3/49)
 Shili: 3 (1/49)
+Rodia: 3 (1/49)
 Felucia: 2 (2/49)
 Iridonia: 2 (1/49)
 Scarif: 2 (1/49)
@@ -178,7 +181,6 @@ Lola Sayu: 1 (1/49)
 Vanqor: 1 (1/49)
 Bracca: 1 (1/49)
 Mimban: 1 (1/49)
-Bothawui: 1 (1/49)
 
 ---
 
@@ -668,128 +670,128 @@ Axe Woves: \b(?:Axe\s+Woves|Woves)\b
 celestial body counts:
 
 @OPTIONS case-sensitive remove-0
-Coruscant: \bCoruscant\b
-Naboo: \bNaboo\b
-Mandalore: \bMandalore\b
-Tatooine: \bTatooine\b
-Dagobah: \bDagobah\b
-Alderaan: \bAlderaan\b
-Mustafar: \bMustafar\b
-Geonosis: \bGeonosis\b
-Kamino: \bKamino\b
-Endor: \bEndor\b
-Serenno: \bSerenno\b
+Coruscant: \bCoruscant(?:is?|ians?)?\b
+Naboo: \bNaboo(?:ians?|ans?|lians?)?\b
+Mandalore: \b(?:Mandalor(?:e|ians?)|Mando['’‘ʼ]ade|Mandos)\b
+Tatooine: \bTatooin(?:e|ians?|eans?|ers?)\b
+Dagobah: \bDagobah(?:ns?|ians?)?\b
+Alderaan: \bAlderaan(?:ians?|i|ans?)?\b
+Mustafar: \bMustafar(?:ians?|ans?)?\b
+Geonosis: \bGeonos(?:is|ians?)\b
+Kamino: \bKamino(?:ans?|ians?)?\b
+Endor: \bEndor(?:ians?|ans?)?\b
+Serenno: \bSerenn(?:o|ians?|oans?)\b
 Ossus: \bOssus\b
 Ilum: \bIlum\b
-Chandrila: \bChandrila\b
-Raxus: \bRaxus\b
-Utapau: \bUtapau\b
-Kashyyyk: \bKashyyyk\b
-Corellia: \bCorellia\b
+Chandrila: \bChandril(?:a|ans?|ians?)\b
+Raxus: \bRaxus(?:ians?)?\b
+Utapau: \b(?:Utapau(?:ns?|ans?)?|Utapese)\b
+Kashyyyk: \bKashyyyk(?:ians?)?\b
+Corellia: \bCorellia(?:ns?)?\b
 Exegol: \bExegol\b
-Kuat: \bKuat\b
-Cato Neimoidia: \bCato\s+Neimoidia\b
+Kuat: \bKuat(?:is?|ians?)?\b
+Cato Neimoidia: \bCato\s+Neimoidia(?:ns?)?\b
 Ahch-To: \bAhch[-‐‑– ]?To\b
-Malastare: \bMalastare\b
-Polis Massa: \bPolis\s+Massa\b
-Jakku: \bJakku\b
-Bespin: \bBespin\b
-Dathomir: \bDathomir\b
-Yavin: \bYavin(?:[-‐‑– ]?(?:4|IV))?\b
-Nar Shaddaa: \bNar\s+Shaddaa\b
-Mon Cala: \bMon\s+Cala\b
-Hosnian Prime: \bHosnian\s+Prime\b
-Hoth: \bHoth\b
-Pasaana: \bPasaana\b
-Cantonica: \bCantonica\b
-Shili: \bShili\b
-Kessel: \bKessel\b
-Iridonia: \bIridonia\b
-Ord Mantell: \bOrd\s+Mantell\b
+Malastare: \bMalastar(?:e|ians?|eans?)\b
+Polis Massa: \bPolis\s+Massa(?:ns?)?\b
+Jakku: \bJakku(?:vians?|ans?)?\b
+Bespin: \bBespin(?:ites?|ians?)?\b
+Dathomir: \bDathomir(?:is?|ians?|ans?)?\b
+Yavin: \b(?:Yavin(?:[-‐‑– ]?(?:4|IV)|ians?|ites?)?)\b
+Nar Shaddaa: \bNar\s+Shaddaa(?:ns?)?\b
+Mon Cala: \b(?:Mon[-‐‑–\s]+Cal(?:a(?:mari(?:ans?|s)?)?|s)?|Dac)\b
+Hosnian Prime: \bHosnian(?:\s+Prime|s)?\b
+Hoth: \bHoth(?:ians?)?\b
+Pasaana: \bPasaana(?:ns?)?\b
+Cantonica: \bCantonica(?:ns?)?\b
+Shili: \bShili(?:ans?)?\b
+Kessel: \bKessel(?:ians?|ites?)?\b
+Iridonia: \bIridonia(?:ns?)?\b
+Ord Mantell: \b(?:Ord\s+Mantell(?:ians?)?|Mantellians?)\b
 Ajan Kloss: \bAjan\s+Kloss\b
-Moraband: \b(?:Moraband|Korriban)\b
-Kalevala: \bKalevala\b
+Moraband: \b(?:Moraband(?:ians?)?|Korriban(?:i|ians?)?)\b
+Kalevala: \bKalevala(?:ns?)?\b
 Kef Bir: \bKef\s+Bir\b
-Kijimi: \bKijimi\b
+Kijimi: \bKijimi(?:ans?)?\b
 Lotho Minor: \bLotho\s+Minor\b
 D'Qar: \bD['’‘ʼ]?Qar\b
 Mortis: \bMortis\b
-Zygerria: \bZygerria\b
-Takodana: \bTakodana\b
-Peridea: \bPeridea\b
-Malachor: \bMalachor\b
+Zygerria: \bZygerria(?:ns?)?\b
+Takodana: \bTakodana(?:ns?)?\b
+Peridea: \bPeridea(?:ns?)?\b
+Malachor: \bMalachor(?:ians?)?\b
 Iego: \bIego\b
-Crait: \bCrait\b
-The Maw: \bThe\s+Maw\b
-Nal Hutta: \bNal\s+Hutta\b
-Scarif: \bScarif\b
-Jedha: \bJedha\b
-Ryloth: \bRyloth\b
-Tython: \bTython\b
-Lothal: \bLothal\b
-Taris: \bTaris\b
-Onderon: \bOnderon\b
-Felucia: \bFelucia\b
-Mygeeto: \bMygeeto\b
-Saleucami: \bSaleucami\b
+Crait: \bCrait(?:hians?|ians?)?\b
+The Maw: \b[Tt]he\s+Maw\b
+Nal Hutta: \bNal\s+Hutta(?:ns?)?\b
+Scarif: \bScarif(?:ians?|ans?)?\b
+Jedha: \bJedha(?:ns?)?\b
+Ryloth: \bRyloth(?:ians?)?\b
+Tython: \b(?:Tython(?:ians?|i)?|Tythans?)\b
+Lothal: \bLothal(?:ites?|ians?|ers?)?\b
+Taris: \bTaris(?:ians?)?\b
+Onderon: \bOnderon(?:ians?)?\b
+Felucia: \bFelucia(?:ns?)?\b
+Mygeeto: \bMygeeto(?:ans?)?\b
+Saleucami: \bSaleucami(?:ans?)?\b
 Boz Pity: \bBoz\s+Pity\b
-Concordia: \bConcordia\b
-Concord Dawn: \bConcord\s+Dawn\b
-Scipio: \bScipio\b
+Concordia: \bConcordia(?:ns?)?\b
+Concord Dawn: \bConcord\s+Dawn(?:ians?|ers?)?\b
+Scipio: \bScipio(?:ns?|ans?)?\b
 Muunilinst: \bMuunilinst\b
-Haruun Kal: \bHaruun\s+Kal\b
+Haruun Kal: \b(?:Haruun\s+Kal(?:ians?)?|Korun(?:nai)?)\b
 Dorin: \bDorin\b
-Stewjon: \bStewjon\b
-Mirial: \bMirial\b
+Stewjon: \bStewjon(?:ians?)?\b
+Mirial: \bMirial(?:ans?)?\b
 Florrum: \bFlorrum\b
-Pantora: \bPantora\b
-Orto Plutonia: \bOrto\s+Plutonia\b
-Christophsis: \bChristophsis\b
+Pantora: \bPantora(?:ns?)?\b
+Orto Plutonia: \bOrto\s+Plutonia(?:ns?)?\b
+Christophsis: \bChristophs(?:is|ians?)\b
 Skako Minor: \bSkako\s+Minor\b
-Umbara: \bUmbara\b
-Rishi: \bRishi\b
-Rodia: \bRodia\b
+Umbara: \bUmbara(?:ns?)?\b
+Rishi: \bRishi(?:i|ans?)?\b
+Rodia: \b(?:Rodia(?:ns?)?|Rodese)\b
 Maridun: \bMaridun\b
 Ringo Vinda: \bRingo\s+Vinda\b
 Lola Sayu: \bLola\s+Sayu\b
 Teth: \bTeth\b
-Devaron: \bDevaron\b
+Devaron: \bDevaron(?:ians?)?\b
 Abafar: \bAbafar\b
 Oba Diah: \bOba\s+Diah\b
-Toydaria: \bToydaria\b
-Anaxes: \bAnaxes\b
+Toydaria: \bToydaria(?:ns?)?\b
+Anaxes: \b(?:Anaxes|Anaxsi)\b
 Vanqor: \bVanqor\b
-Bardotta: \bBardotta\b
-Bracca: \bBracca\b
-Pabu: \bPabu\b
-Wayland: \b(?:Weyland|Wayland)\b
-Eriadu: \bEriadu\b
-Dantooine: \bDantooine\b
-Sullust: \bSullust\b
-Mimban: \bMimban\b
-Savareen: \bSavareen\b
+Bardotta: \bBardotta(?:ns?)?\b
+Bracca: \bBracca(?:ns?)?\b
+Pabu: \bPabu(?:ans?)?\b
+Wayland: \bW[ae]yland(?:ers?|ians?)?\b
+Eriadu: \bEriadu(?:i?ans?)?\b
+Dantooine: \b(?:Dantooin(?:e|ians?|eans?)|Dantari)\b
+Sullust: \bSullust(?:ans?|ese)?\b
+Mimban: \bMimban(?:ese|ites?)?\b
+Savareen: \bSavareen(?:ians?)?\b
 Vandor: \bVandor\b
-Ferrix: \bFerrix\b
-Aldhani: \bAldhani\b
-Narkina 5: \bNarkina[-‐‑– ]?5\b
-Ghorman: \bGhorman\b
+Ferrix: \bFerrix(?:ians?)?\b
+Aldhani: \bAldhanis?\b
+Narkina 5: \b(?:Narkina[-‐‑– ]?(?:5|V)|Narkinians?)\b
+Ghorman: \bGhormans?\b
 Niamos: \bNiamos\b
 Lah'mu: \bLah['’‘ʼ]?mu\b
-Eadu: \bEadu\b
+Eadu: \bEadu(?:ans?)?\b
 Wobani: \bWobani\b
-Jabiim: \bJabiim\b
+Jabiim: \bJabiim(?:i|ites?|ians?)?\b
 Daiyu: \bDaiyu\b
 Mapuzo: \bMapuzo\b
 Nur: \bNur\b
 Atollon: \bAtollon\b
-Garel: \bGarel\b
+Garel: \bGarel(?:ians?)?\b
 Seatos: \bSeatos\b
-Lasan: \bLasan\b
-Csilla: \bCsilla\b
-Akiva: \bAkiva\b
-Nevarro: \bNevarro\b
+Lasan: \bLasan(?:ites?|ians?)?\b
+Csilla: \bCsilla(?:ns?)?\b
+Akiva: \bAkiva(?:ns?)?\b
+Nevarro: \bNevarr(?:o|ans?)\b
 Arvala-7: \bArvala[-‐‑– ]?7\b
-Sorgan: \bSorgan\b
+Sorgan: \bSorgan(?:ites?|ians?)?\b
 Trask: \bTrask\b
 Morak: \bMorak\b
 Corvus: \bCorvus\b
@@ -798,28 +800,28 @@ Takobo: \bTakobo\b
 Maldo Kreis: \bMaldo\s+Kreis\b
 Tanalorr: \bTanalorr\b
 Koboh: \bKoboh\b
-Zeffo: \bZeffo\b
+Zeffo: \bZeffo(?:nians?)?\b
 Bogano: \bBogano\b
-Batuu: \bBatuu\b
+Batuu: \bBatuu(?:ans?|ese)?\b
 Castilon: \bCastilon\b
 Brendok: \bBrendok\b
 Khofar: \bKhofar\b
 Olega: \bOlega\b
 Valo: \bValo\b
-Hetzal: \bHetzal\b
+Hetzal: \bHetzal(?:ians?)?\b
 Tenoo: \bTenoo\b
 At Attin: \bAt\s+Attin\b
 At Achrann: \bAt\s+Achrann\b
-Toshara: \bToshara\b
-Hapes: \bHapes\b
-Corulag: \bCorulag\b
-Fondor: \bFondor\b
-Bothawui: \bBothawui\b
-Taanab: \bTaanab\b
-Ithor: \bIthor\b
+Toshara: \bToshara(?:ns?)?\b
+Hapes: \bHap(?:es|ans?)\b
+Corulag: \bCorulag(?:i|ians?)?\b
+Fondor: \bFondor(?:ians?)?\b
+Bothawui: \b(?:Bothawui|Bothans?)\b
+Taanab: \bTaanab(?:ians?)?\b
+Ithor: \bIthor(?:ians?)?\b
 Krownest: \bKrownest\b
-Duro: \bDuro\b
-Abednedo: \bAbednedo\b
+Duro: \bDuro(?:s|sians?)?\b
+Abednedo: \bAbednedos?\b
 
 ---
 
@@ -1086,25 +1088,25 @@ Nat Skywalker: \bNat\s+Skywalker\b
 Roan Fel: \bRoan\s+Fel\b
 Deliah Blue: \bDeliah\b
 Jariah Syn: \bJariah\b
-Sakuub: \bSakuub\b
-Gallinore: \bGallinore\b
+Sakuub: \bSakuub(?:ians?|ans?)?\b
+Gallinore: \bGallinore(?:ans?)?\b
 Qoribu: \bQoribu\b
-Tenupe: \bTenupe\b
+Tenupe: \bTenup(?:e|ians?)\b
 Yoggoy: \bYoggoy\b
-Woteba: \bWoteba\b
+Woteba: \bWoteba(?:ns?)?\b
 Crustai: \bCrustai\b
-Yuuzhan'tar: \bYuuzhan['’‘ʼ]tar\b
-Belkadan: \bBelkadan\b
-Helska IV: \bHelska(?:[-‐‑– ]?(?:4|IV))?\b
-Sernpidal: \bSernpidal\b
+Yuuzhan'tar: \bYuuzhan['’‘ʼ]tar(?:i|ians?)?\b
+Belkadan: \bBelkadan(?:ians?)?\b
+Helska IV: \b(?:Helska(?:[-‐‑– ]?(?:4|IV)|ns?)?)\b
+Sernpidal: \bSernpidal(?:ians?|ans?)?\b
 Ebaq 9: \bEbaq[-‐‑– ]?(?:9|IX)\b
-Bimmiel: \bBimmiel\b
-Kesh: \bKesh\b
-Nathema: \bNathema\b
-Zakuul: \bZakuul\b
-Odessen: \bOdessen\b
-Peragus II: \bPeragus[-‐‑– ]?(?:2|II)\b
-Katarr: \bKatarr\b
+Bimmiel: \bBimmiel(?:ians?)?\b
+Kesh: \bKesh(?:iris?|ians?)?\b
+Nathema: \bNathema(?:ns?)?\b
+Zakuul: \bZakuul(?:ans?|ians?)?\b
+Odessen: \bOdessen(?:ians?)?\b
+Peragus II: \b(?:Peragus[-‐‑– ]?(?:2|II)|Peragians?)\b
+Katarr: \bKatarr(?:ans?|i)?\b
 Anoth: \bAnoth\b
 Da Soocha V: \bDa\s+Soocha(?:[-‐‑– ]?(?:5|V))?\b
 Joruus C'baoth: \bJoruus\b
@@ -1114,10 +1116,10 @@ Soontir Fel: \bSoontir\b
 Warlord Zsinj: \bZsinj\b
 Winter Celchu: \b(?-i:Winter)\s+(?:Celchu|Retrac)\b
 Kreia / Darth Traya: \b(?:Kreia|Traya)\b
-Terephon: \bTerephon\b
-Charubah: \bCharubah\b
-Zonama Sekot: \b(?:Zonama|Sekot)\b - \bZonama\s+Sekot\b
-Myrkr: \bMyrkr\b
+Terephon: \bTerephon(?:ians?)?\b
+Charubah: \b(?:Charubah|Charubah?ns?)\b
+Zonama Sekot: \b(?:Zonama(?:\s+Sekot(?:ans?)?)?|Sekot(?:ans?)?)\b
+Myrkr: \bMyrkr(?:ians?)?\b
 The Courtship of Princess Leia: \b(?:The\s+)?Courtship\s+of\s+Princess\s+Leia\b
 Gun of Command: \bGuns?\s+of\s+Command\b
 Hapan Queen Mother: \bQueen[-‐‑–\s]+Mothers?\b
