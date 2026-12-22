@@ -126,7 +126,7 @@ def passages(text, radius=240):
     if end < len(text):
         yield max(0,end-radius),len(text),"4-rest",set()
 
-def scan(files, output=".", batch_size=12000, radius=240):
+def scan(files, output=r"C:\Royal Cannon 2630\ONE GIANT FOLDER\Miscellaneous", batch_size=12000, radius=240):
     """files maps relative display names to paths. All tiers are always written."""
     if batch_size < 2000 or not 0 <= radius < batch_size//4:
         raise ValueError("Use batch_size >= 2000 and 0 <= radius < batch_size/4")
