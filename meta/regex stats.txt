@@ -429,7 +429,6 @@ Starweaver: 6 (1/49)
 Wedding Dress Duel: 1 (1/49)
 Liberation of Tatooine: 2 (1/49)
 Battle of Sundari: 1 (1/49)
-Chiss Civil War: 0 (0/49)
 Ascendancy (Kharon and Nyra): 3 (1/49)
 Guardians: 2 (1/49)
 Para-Galactic Pirates / PGP: 5 (1/49)
@@ -1431,7 +1430,6 @@ Starweaver: \bStar[-‐‑– ]?[Ww]eaver\b
 Wedding Dress Duel: \b(?i:Wedding[-‐‑–\s]+Dress\s+Duel)\b
 Liberation of Tatooine: \b(?i:Liberation\s+of\s+Tatooine)\b
 Battle of Sundari: \b(?i:Battle\s+of\s+Sundari)\b
-Chiss Civil War: \b(?i:Chiss\s+Civil\s+War)\b
 Ascendancy (Kharon and Nyra): \b(?i:Ascendancy)\b(?=[\s\S]*\b(?i:Kharon|Nyra|Tarin)\b)
 Guardians: \b(?i:Guardians?)\b(?=[\s\S]*\b(?i:Kharon|Nyra|Tarin)\b)
 Para-Galactic Pirates / PGP: \b(?i:Para[-‐‑–—\s]?Galactic\s+Pirates?|PGP)\b

@@ -11,7 +11,7 @@ for line in fu.read_lines("../meta/regex stats.txt"):
     if "\\b" in line:
         regex = line.split(": ", 1)[1].split(" - ")[0]
         name = line.split(": ", 1)[0].split(" / ")[0].strip().lower()
-        assert name not in regexes
+        assert name not in regexes, name
         regexes[name] = regex
 
 def lacks(*terms: str) -> set[str]:
