@@ -348,6 +348,101 @@ New Jedi Order (NJO): 1 (1/49)
 
 ---
 
+original entities:
+
+Stella: 1 (1/49)
+Varo Dane: 3 (2/49)
+Gorva Besadii: 4 (1/49)
+Mark: 14 (1/49)
+Luna (Ahsoka and Lux's daughter): 13 (1/49)
+Gorvo the Hutt: 9 (2/49)
+Sylvia: 3 (1/49)
+Aurora: 2 (1/49)
+Andy: 9 (1/49)
+Brandon: 10 (1/49)
+Kevin: 7 (1/49)
+Laurence: 5 (1/49)
+Berena: 3 (1/49)
+Adrian Dabello: 18 (1/49)
+Commander Seb: 11 (1/49)
+Tarpak: 6 (1/49)
+Darth Virex: 137 (3/49)
+Darren: 4 (1/49)
+Salvo: 4 (1/49)
+Luna Corvina: 19 (2/49)
+Kel Varaine: 3 (1/49)
+Jorad Senn: 3 (1/49)
+Lira Venn: 3 (1/49)
+Leiana Solo Skywalker: 18 (1/49)
+Obikin Solo Skywalker: 19 (1/49)
+Devon Dabila: 16 (1/49)
+Poro: 83 (2/49)
+Terek: 1 (1/49)
+Rasha: 1 (1/49)
+Varo (Tusken): 1 (1/49)
+F-6PO / Sixpio: 8 (1/49)
+Ral'vyr'onn: 13 (1/49)
+Vur'kesh'raun / Vurkesh: 10 (1/49)
+Kharon: 6 (1/49)
+Nyra: 7 (1/49)
+Tarin: 8 (1/49)
+Penny: 1 (1/49)
+Cruximus: 7 (1/49)
+Dagona: 2 (1/49)
+Dabi enclave: 6 (1/49)
+284 Garden Plaza: 4 (1/49)
+Hosnian Memorial Station: 1 (1/49)
+Hall of Concordance: 1 (1/49)
+Nabooine: 1 (1/49)
+Nabino: 1 (1/49)
+Nastafar: 1 (1/49)
+Naspin: 1 (1/49)
+Nabruscant: 1 (1/49)
+Nablum: 1 (1/49)
+Dabi Order: 130 (3/49)
+Rebel Coalition: 11 (1/49)
+Anti-Dooku Confederacy: 28 (1/49)
+Pro-Dooku Confederacy: 8 (1/49)
+Galactic Union: 13 (3/49)
+Galactic Council: 5 (1/49)
+Never Killiks Again Association / NKAA: 41 (1/49)
+446th Legion: 1 (1/49)
+729th Legion: 1 (1/49)
+479th Division: 50 (2/49)
+Clone Rights Act: 1 (1/49)
+Military Security Consolidation Act: 2 (1/49)
+Republic General: 18 (1/49)
+Ultimate Ship Contest / USC: 4 (1/49)
+Embrace of Comfort: 1 (1/49)
+Order 60: 29 (1/49)
+Order 61: 4 (1/49)
+Order 62: 1 (1/49)
+Order 63: 1 (1/49)
+Order 64: 1 (1/49)
+Order 67 (Dabi countermeasure): 2 (1/49)
+Order 68: 2 (1/49)
+Order 69: 2 (1/49)
+Order 70: 1 (1/49)
+Aegis Dominus: 5 (1/49)
+CSR Tempest: 9 (1/49)
+Starweaver: 6 (1/49)
+Wedding Dress Duel: 1 (1/49)
+Liberation of Tatooine: 2 (1/49)
+Battle of Sundari: 1 (1/49)
+Chiss Civil War: 0 (0/49)
+Ascendancy (Kharon and Nyra): 3 (1/49)
+Guardians: 2 (1/49)
+Para-Galactic Pirates / PGP: 5 (1/49)
+Crux: 7 (1/49)
+Guard troopers: 4 (1/49)
+Mythic Defenders: 2 (1/49)
+Finnoden: 1 (1/49)
+Unified theory of the Force: 1 (1/49)
+Charter of Sentient Rights: 1 (1/49)
+Naboo Congress: 5 (1/49)
+
+---
+
 character counts:
 
 @OPTIONS case-sensitive remove-0
@@ -1251,3 +1346,99 @@ Young Jedi Knights series: \b(?:(?-i:Young\s+Jedi\s+Knights|YJK))\b
 Junior Jedi Knights series: \b(?:(?-i:Junior\s+Jedi\s+Knights|JJK))\b
 The Fizz: \b(?-i:[Tt]he\s+Fizz)\b
 New Jedi Order (NJO): \b(?:(?-i:NJO|The\s+New\s+Jedi\s+Order))\b
+
+---
+
+original entities:
+
+@OPTIONS case-sensitive no-sort
+Stella: \bStella\b
+Varo Dane: \b(?:Varo|Dane)\b - \bVaro\s+Dane\b - \bHunter\s+Varo\b
+Gorva Besadii: \bGorva\b
+Mark: \bMark\b
+Luna (Ahsoka and Lux's daughter): \bLuna\b(?=[\s\S]*\b(?:Dabi|Lux|Mark|Aki-Aki)\b)
+Gorvo the Hutt: \bGorvo\b
+Sylvia: \bSylvia\b
+Aurora: \bAurora\b
+Andy: \bAndy\b
+Brandon: \bBrandon\b
+Kevin: \bKevin\b
+Laurence: \bLaurence\b
+Berena: \bBerena\b
+Adrian Dabello: \b(?:Adrian(?!\s+Leski\b)|Dabello)\b - \bAdrian\s+Dabello\b
+Commander Seb: \bSeb\b
+Tarpak: \bTarpak\b
+Darth Virex: \bVirex\b
+Darren: \bDarren\b
+Salvo: \bSalvo\b
+Luna Corvina: \b(?:Luna(?![\s\S]*\b(?:Dabi|Lux|Mark|Aki-Aki)\b)|Corvina)\b - \bLuna\s+Corvina\b
+Kel Varaine: \b(?:Kel(?!\s+Dor\b)|Varaine)\b - \bKel\s+Varaine\b
+Jorad Senn: \b(?:Jorad|Senn)\b - \bJorad\s+Senn\b
+Lira Venn: \b(?:Lira|Venn)\b - \bLira\s+Venn\b
+Leiana Solo Skywalker: \bLeiana\b
+Obikin Solo Skywalker: \bObikin\b
+Devon Dabila: \b(?:Devon|Dabila)\b - \bDevon\s+Dabila\b
+Poro: \bPoro\b
+Terek: \bTerek\b
+Rasha: \bRasha\b
+Varo (Tusken): \bHunter\s+Varo\b
+F-6PO / Sixpio: \b(?:F[-‐‑– ]?6P[O0]|Sixpio|Six[-‐‑– ]?Pee[-‐‑– ]?Oh)\b
+Ral'vyr'onn: \bRal['’‘ʼ]?vyr['’‘ʼ]?onn\b
+Vur'kesh'raun / Vurkesh: \b(?:Vur['’‘ʼ]?kesh['’‘ʼ]?raun|Vurkesh)\b
+Kharon: \b(?i:Kharon)\b
+Nyra: \b(?i:Nyra)\b
+Tarin: \b(?i:Tarin)\b
+Penny: \b(?i:Penny)\b
+Cruximus: \b(?i:Cruximus)\b
+Dagona: \b(?i:Dagona)\b
+Dabi enclave: \bDabi\s+(?i:enclaves?)\b
+284 Garden Plaza: \b(?:284\s+)?Garden\s+Plaza\b
+Hosnian Memorial Station: \bHosnian\s+Memorial\s+Station\b
+Hall of Concordance: \bHall\s+of\s+Concordance\b
+Nabooine: \b(?i:Nabooine)\b
+Nabino: \b(?i:Nabino)\b
+Nastafar: \b(?i:Nastafar)\b
+Naspin: \b(?i:Naspin)\b
+Nabruscant: \b(?i:Nabruscant)\b
+Nablum: \b(?i:Nablum)\b
+Dabi Order: \bDabi\b
+Rebel Coalition: \b(?:Rebel\s+)?Coalition\b
+Anti-Dooku Confederacy: \b(?i:anti[-‐‑–—\s]+Dooku)(?:\s+(?i:Confederacy|Separatists?|factions?|government|forces?|leadership|fleets?|armies|droids?))?\b
+Pro-Dooku Confederacy: \b(?i:pro[-‐‑–—\s]+Dooku)(?:\s+(?i:Confederacy|Separatists?|factions?|government|forces?|leadership|fleets?|armies|droids?))?\b
+Galactic Union: \b(?i:Galactic\s+Union|the\s+Union)\b
+Galactic Council: \b(?i:Galactic\s+Council)\b
+Never Killiks Again Association / NKAA: \b(?:Never\s+Killiks?\s+Again\s+Association|NKAA)\b
+446th Legion: \b(?i:446th|Four[-‐‑–\s]+Hundred(?:\s+and)?[-‐‑–\s]+Forty[-‐‑–\s]+Sixth\s+Legion)\b
+729th Legion: \b(?i:729th|Seven[-‐‑–\s]+Hundred(?:\s+and)?[-‐‑–\s]+Twenty[-‐‑–\s]+Ninth\s+Legion)\b
+479th Division: \b(?i:479th|Four[-‐‑–\s]+Hundred(?:\s+and)?[-‐‑–\s]+Seventy[-‐‑–\s]+Ninth\s+Division)\b
+Clone Rights Act: \b(?i:Clone\s+Rights\s+Act)\b
+Military Security Consolidation Act: \b(?i:Military\s+Security\s+Consolidation\s+Act)\b
+Republic General: \bRepublic\s+Generals?\b
+Ultimate Ship Contest / USC: \b(?:(?i:Ultimate\s+Ship\s+Contest)|USC)\b
+Embrace of Comfort: \b(?i:Embrace\s+of\s+Comfort)\b
+Order 60: \b(?i:Order[\s:.,#‐‑–—-]+(?:60|sixty(?![-‐‑–—\s]+(?:one|two|three|four|five|six|seven|eight|nine)\b)))\b
+Order 61: \b(?i:Order[\s:.,#‐‑–—-]+(?:61|sixty[-‐‑–—\s]+one))\b
+Order 62: \b(?i:Order[\s:.,#‐‑–—-]+(?:62|sixty[-‐‑–—\s]+two))\b
+Order 63: \b(?i:Order[\s:.,#‐‑–—-]+(?:63|sixty[-‐‑–—\s]+three))\b
+Order 64: \b(?i:Order[\s:.,#‐‑–—-]+(?:64|sixty[-‐‑–—\s]+four))\b
+Order 67 (Dabi countermeasure): \b(?i:Order[\s:.,#‐‑–—-]+(?:67|sixty[-‐‑–—\s]+seven))\b(?=[\s\S]*\bDabi\b)
+Order 68: \b(?i:Order[\s:.,#‐‑–—-]+(?:68|sixty[-‐‑–—\s]+eight))\b
+Order 69: \b(?i:Order[\s:.,#‐‑–—-]+(?:69|sixty[-‐‑–—\s]+nine))\b
+Order 70: \b(?i:Order[\s:.,#‐‑–—-]+(?:70|seventy))\b
+Aegis Dominus: \b(?:Aegis|Dominus)\b - \bAegis\s+Dominus\b
+CSR Tempest: \b(?:CSR\s+)?Tempest\b
+Starweaver: \bStar[-‐‑– ]?[Ww]eaver\b
+Wedding Dress Duel: \b(?i:Wedding[-‐‑–\s]+Dress\s+Duel)\b
+Liberation of Tatooine: \b(?i:Liberation\s+of\s+Tatooine)\b
+Battle of Sundari: \b(?i:Battle\s+of\s+Sundari)\b
+Chiss Civil War: \b(?i:Chiss\s+Civil\s+War)\b
+Ascendancy (Kharon and Nyra): \b(?i:Ascendancy)\b(?=[\s\S]*\b(?i:Kharon|Nyra|Tarin)\b)
+Guardians: \b(?i:Guardians?)\b(?=[\s\S]*\b(?i:Kharon|Nyra|Tarin)\b)
+Para-Galactic Pirates / PGP: \b(?i:Para[-‐‑–—\s]?Galactic\s+Pirates?|PGP)\b
+Crux: \b(?i:Crux)\b
+Guard troopers: \b(?i:Guard[-‐‑–\s]+Troopers?)\b
+Mythic Defenders: \b(?i:Mythic\s+Defenders?)\b
+Finnoden: \b(?i:Finnodens?)\b
+Unified theory of the Force: \b(?i:Unified\s+Theory\s+of\s+the\s+Force)\b
+Charter of Sentient Rights: \b(?i:Charter\s+of\s+Sentient\s+Rights)\b
+Naboo Congress: \b(?i:Naboo\s+Congress|the\s+Congress)\b
