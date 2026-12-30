@@ -1,6 +1,6 @@
 # Star Wars • The prequel timeline comparison
 
-**38 stories + Canon · 88 partitions · 58 shared events · 338 wording checks**
+**38 stories + Canon · 88 partitions · 146 shared events · 338 individual checks · 67 mention unions**
 
 ## Codename key
 
@@ -51,7 +51,9 @@
 - The 38 story codenames follow the author’s order of divergence. Canon is a separate baseline through Endor and the early New Republic. It is excluded from wording searches because it has no matching story file.
 - Each partition groups the applicable timelines by answer. Large default groups are omitted. Where an ending branches, its row describes both paths. Rescue has Serenno and Scipio endings. Strike has resignation and marriage reform endings. Completed extensions count. Refuge’s unexpanded ideas are separate.
 - Use the last reported state, not an assumed sequel. Shared film events before the split can be inherited. A venue established by the surrounding scene is included. An omitted story has no entry for that question. Its absence alone does not prove that an event never happened.
-- Shared events count stories only. Each event occurs in at least two independently written passages. A story counts once if either completed ending qualifies. The numbers beside the codenames locate relevant scenes in the source. In the interactive edition, select a name to open the passage. Differences only hides these single-answer rows.
+- Shared event counts include Canon when it matches. Canon uses the films, series and early New Republic history, including later flashbacks to that period. For questions about specific wording, such as naming a combat form, using a weapon alone is insufficient. A story needs a scene or a retrospective account for these rows. Events from the films are not silently applied to every later branch. Each event occurs in at least two independently written passages. A story counts once if either completed ending qualifies. Childhood includes infancy. A second home counts, a visit or intended move alone does not. Coruscant is inferred for Mercy and Arrest from the parents’ residence around delivery. Arrest plans a later move to Naboo. Refusal gives a Coruscant delivery and a later visit to the Temple without clearly locating the family home. Aide calls Naboo a second home, and Oversight stays there only briefly. The numbers beside the codenames locate relevant scenes in the source. In the interactive edition, select a name to open the passage. Differences only hides these single-answer rows.
+- Padmé’s Senate resignations are separate from retirement after Imperial rule. Confession describes a break, Dreamless explicitly reports no resignation, and Prosthetics says she is no longer a senator without specifying the mechanism.
+- Mention unions use any one of the listed checks. Each story counts once, at its earliest matching line. Canon is excluded. Names, aliases and group boundaries follow the individual checks.
 - Wording searches cover the story body and headings, including recollections, plans and alternate endings. They test names or keywords, not whether the person is physically present or an event occurs. Line numbers refer to output(1).md. Case and aliases can affect a match.
 
 ## Contents
@@ -68,12 +70,13 @@
 - [Worlds and locations](#worlds-and-locations)
 - [Groups and hardware](#groups-and-hardware)
 - [Events and language](#events-and-language)
+- [Mention unions](#mention-unions)
 
 For wording checks the **No matching wording** group consists of every story in the key absent from the Yes column. Each number is the first matching line. For an explicit list of both groups, use the interactive edition.
 
 ## Canon references
 
-[Anakin Skywalker](https://www.starwars.com/databank/anakin-skywalker) • [Polis Massa](https://www.starwars.com/databank/polis-massa) • [Jedi Temple](https://www.starwars.com/databank/jedi-temple) • [Maul](https://www.starwars.com/databank/maul) • [Clan Wren](https://www.starwars.com/databank/clan-wren) • [Separatist Council](https://www.starwars.com/databank/separatist-council) • [Soulless One](https://www.starwars.com/databank/soulless-one) • [Clone Commander Wolffe](https://www.starwars.com/databank/clone-commander-wolffe) • [Mon Mothma](https://www.starwars.com/databank/mon-mothma) • [Tipoca City](https://www.starwars.com/databank/tipoca-city)
+[Anakin Skywalker](https://www.starwars.com/databank/anakin-skywalker) • [Polis Massa](https://www.starwars.com/databank/polis-massa) • [Jedi Temple](https://www.starwars.com/databank/jedi-temple) • [Maul](https://www.starwars.com/databank/maul) • [Clan Wren](https://www.starwars.com/databank/clan-wren) • [Separatist Council](https://www.starwars.com/databank/separatist-council) • [Soulless One](https://www.starwars.com/databank/soulless-one) • [Clone Commander Wolffe](https://www.starwars.com/databank/clone-commander-wolffe) • [Mon Mothma](https://www.starwars.com/databank/mon-mothma) • [Tipoca City](https://www.starwars.com/databank/tipoca-city) • [Fulcrum](https://www.starwars.com/news/e-k-johnston-ahsoka-commentary) • [Ahsoka](https://www.starwars.com/news/ahsoka-tano-greatest-moments) • [Shattered](https://www.starwars.com/news/clone-wars-declassified-5-highlights-from-shattered) • [Victory And Death](https://www.starwars.com/news/clone-wars-declassified-5-highlights-from-victory-and-death) • [Sparring](https://www.starwars.com/news/5-highlights-from-star-wars-forces-of-destiny-teach-you-i-will) • [Plagueis](https://www.starwars.com/video/the-legend-of-darth-plagueis) • [Episode Iii](https://www.starwars.com/films/star-wars-episode-3-revenge-of-the-sith-story-gallery) • [Concordance](https://starwars.archivum.wiki/article/Galactic_Concordance) • [Kelleran Beq](https://www.starwars.com/databank/kelleran-beq) • [Twilight](https://www.starwars.com/databank/twilight) • [Padme Amidala](https://www.starwars.com/databank/padme-amidala) • [Darth Vader](https://www.starwars.com/databank/darth-vader) • [Obi Wan Kenobi](https://www.starwars.com/databank/obi-wan-kenobi) • [Luke Skywalker](https://www.starwars.com/databank/luke-skywalker) • [Ajan Kloss](https://www.starwars.com/databank/ajan-kloss) • [Grogu](https://www.starwars.com/databank/grogu)
 
 ## Family and childhood
 
@@ -1344,66 +1347,202 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 ## Shared events
 
-| In which timelines… | Count | Stories and source lines |
+### Careers, marriage and public service
+
+| In which timelines… | Count | Timelines and source lines |
 |---|---:|---|
-| In which timelines does Obi-Wan take Ahsoka as his Padawan? | 3 | Naberrie 27,034, Rescue 122,833, Interrupted 108,996 |
-| In which timelines does Padmé employ Anakin as an aide or staff member? | 3 | Aide 30,056, Conspiracy 37,872, Interrupted 108,468 |
-| In which timelines does Anakin leave or lose his Jedi post before the main purge crisis? | 8 | Healing 116,750, Rescue 118,737, Gunship 112,615, Wiretap 104,279, Interrupted 107,926, Oversight 129,452, Broadcast 22,225, Solidarity 12,796 |
-| In which timelines does R2’s recording expose Anakin and Padmé’s wedding? | 2 | Wiretap 104,233, Broadcast 21,839 |
-| In which timelines does Anakin explicitly attain the rank of Jedi Master? | 5 | Script 19,699, Escape 21,476, Strike 56,185, Purge 65,293, Survivor 55,158 |
-| In which timelines does Depa Billaba fill a Council vacancy during reconstruction? | 2 | Strike 58,049, Survivor 54,920 |
-| In which timelines do the Jedi lift the general ban on marriage in at least one ending? | 2 | Healing 117,798, Strike 58,531 |
-| In which timelines do Anakin and Ahsoka become recurring freelance partners, including Strike’s resignation ending? | 3 | Usurper 78,224, Strike 57,389, Silence 62,022 |
-| In which timelines do Ahsoka and Lux raise children together? | 2 | Dabi 50,376, Healing 117,900 |
-| In which timelines does Ahsoka work for the rebellion under the name Fulcrum? | 2 | Oversight 131,436, Solidarity 17,356 |
-| In which timelines does Anakin command the 479th Division after leaving the Jedi? | 2 | Rescue 119,235, Interrupted 110,556 |
-| In which timelines does Padmé rescue Anakin from Grievous? | 2 | Wiretap 104,789, Interrupted 111,386 |
-| In which timelines does a spinal injury leave Anakin unable to walk, even temporarily? | 2 | Solidarity 16,984, Confession 79,451 |
-| In which timelines is Anakin placed under house arrest after helping bring down Palpatine? | 3 | Strike 55,805, Refusal 91,598, Skiff 102,596 |
-| In which timelines does Shmi survive the Tusken camp? | 3 | Healing 116,410, Rescue 126,683, Grandmother 138,288 |
-| In which timelines are Luke and Leia raised apart while both biological parents live? | 2 | Oversight 129,714, Coma 151,639 |
-| In which timelines do the adult twins reunite with both living biological parents? | 4 | Oversight 131,416, Dreamless 151,080, Refuge 140,474, Coma 154,745 |
-| In which timelines does Luke help establish a new Jedi school or Order away from Coruscant? | 3 | Ossus 136,269, Dreamless 150,786, Refuge 140,210 |
-| In which timelines do the twins fight together against Maul or another dark-side opponent? | 2 | Solidarity 17,422, Dreamless 148,776 |
-| In which timelines does Satine survive severe injuries that require prolonged recovery? | 2 | Mercy 42,126, Healing 116,688 |
-| In which timelines does Obi-Wan take the Darksaber from Maul? | 2 | Healing 117,826, Ossus 133,221 |
-| In which timelines does Ahsoka become the owner of the Darksaber? | 3 | Dabi 47,969, Silence 62,004, Purge 66,385 |
-| In which timelines does Maul explicitly identify Palpatine as Sidious in a confession or Senate testimony? | 2 | Mercy 42,348, Usurper 76,350 |
-| In which timelines does Maul escape custody and die in a later confrontation? | 3 | Healing 116,950, Strike 56,523, Silence 61,768 |
-| In which timelines does Ahsoka fight in the encounter that kills Maul? | 4 | Solidarity 17,430, Strike 56,853, Silence 61,798, Purge 66,233 |
-| In which timelines does Anakin personally kill Maul? | 2 | Mandalore 36,553, Empress 94,353 |
-| In which timelines does the Senate replace Palpatine before he unleashes Order 66? | 2 | Naberrie 27,646, Interrupted 110,068 |
-| In which timelines does a recorded arrest or confrontation help prove the case against Sidious? | 3 | Healing 117,252, Rescue 122,199, Escape 21,196 |
-| In which timelines does a recording of Mace’s confrontation with Palpatine become evidence? | 3 | Healing 117,232, Rescue 122,207, Escape 21,172 |
-| In which timelines does Palpatine kill Dooku himself after Anakin leaves him alive? | 2 | Escape 20,902, Confession 78,417 |
-| In which timelines do Dooku and Grievous attack the Jedi Temple together? | 3 | Naberrie 27,890, Broadcast 23,383, Usurper 77,500 |
-| In which timelines do Anakin and Ahsoka fight Dooku together inside the Temple? | 2 | Naberrie 27,910, Usurper 77,780 |
-| In which timelines does Sidious personally lead a second assault on the Temple? | 2 | Confession 79,889, Defeat 85,535 |
-| In which timelines do the Jedi evacuate as a community to hide on Dagobah? | 3 | Healing 117,100, Confession 78,977, Defeat 84,905 |
-| In which timelines do Yoda and Obi-Wan return from a joint exile on Dagobah to rebuild? | 2 | Skiff 103,702, Prosthetics 100,153 |
-| In which timelines does Sidious personally eliminate the Separatist Council on Mustafar? | 2 | Oversight 129,614, Dreamless 142,182 |
-| In which timelines does the war end with the Separatist Council under arrest? | 2 | Script 19,659, Discharge 74,771 |
-| In which timelines does Nute Gunray sign a peace agreement with the Republic? | 2 | Rescue 126,367, Usurper 78,140 |
-| In which timelines does Grievous survive to represent the CIS in a settlement with the Republic? | 2 | Rescue 126,367, Confession 81,213 |
-| In which timelines does Ahsoka help Anakin deliver the killing blow against Sidious? | 2 | Confession 81,091, Prosthetics 99,877 |
-| In which timelines does Anakin kill the Emperor at Varykino? | 2 | Broadcast 23,797, Prosthetics 99,895 |
-| In which timelines does Darth Virex serve the Emperor as a Sith apprentice? | 3 | Oversight 129,542, Dreamless 146,074, Refuge 138,866 |
-| In which timelines does Darth Virex kill Obi-Wan while he protects others? | 2 | Oversight 129,826, Refuge 139,384 |
-| In which timelines does Anakin survive throwing Sidious into a shaft? | 2 | Refuge 139,932, Coma 153,141 |
-| In which timelines do Amedda and Tarkin both contest the transfer of power after Palpatine’s death? | 5 | Crash 83,162, Defeat 88,005, Skiff 103,448, Reversal 96,548, Prosthetics 100,069 |
-| In which timelines does Anakin serve as Emperor before Padmé takes over? | 2 | Empress 93,723, Reversal 96,628 |
-| In which timelines does Padmé take the Imperial throne to dismantle the Empire? | 2 | Empress 94,047, Reversal 96,874 |
-| In which timelines does Padmé become Chancellor of either Republic? | 5 | Dabi 50,746, Mercy 42,784, Dreamless 150,980, Discharge 75,313, Coma 157,569 |
-| In which timelines does Padmé succeed Bail Organa or Mon Mothma as Chancellor? | 2 | Mercy 42,784, Coma 157,563 |
-| In which timelines does Anakin duel Mace after Mace kills Palpatine? | 2 | Silence 59,186, Arrest 51,085 |
-| In which timelines do the Jedi return to Coruscant after a mass evacuation to Dagobah? | 3 | Healing 117,798, Confession 81,347, Defeat 88,535 |
-| In which timelines does Bail become Chancellor of the Republic that Padmé restores from the Imperial throne? | 2 | Empress 94,085, Reversal 96,946 |
-| In which timelines does Mas Amedda formally concede defeat on behalf of the Empire? | 2 | Broadcast 24,173, Confession 81,163 |
-| In which timelines do Ahsoka and Rex survive the loss of their cruiser during Order 66? | 3 | Solidarity 15,350, Dreamless 144,340, Defeat 87,509 |
-| In which timelines is Maul deliberately released during the clone attack on Ahsoka and Rex? | 3 | Solidarity 14,950, Dreamless 144,330, Defeat 87,483 |
-| In which timelines does the story explicitly credit Ahsoka with removing Rex’s inhibitor chip? | 4 | Solidarity 14,896, Confession 80,435, Dreamless 144,322, Defeat 87,501 |
-| In which timelines does Anakin fight alongside Luke in a joint lightsaber attack on Virex or Sidious? | 2 | Dreamless 150,464, Refuge 139,872 |
-| In which timelines does one twin disarm an opponent and the other help set up the fatal strike? | 2 | Solidarity 17,424, Dreamless 150,464 |
+| In which timelines does Padmé employ Anakin as an aide or staff member? | 3 | Aide 30,056 · Conspiracy 37,872 · Interrupted 108,468 |
+| In which timelines does Anakin leave or lose his Jedi post before the main purge crisis? | 8 | Healing 116,750 · Rescue 118,737 · Gunship 112,615 · Wiretap 104,279 · Interrupted 107,926 · Oversight 129,452 · Broadcast 22,225 · Solidarity 12,796 |
+| In which timelines does R2’s recording expose Anakin and Padmé’s wedding? | 2 | Wiretap 104,233 · Broadcast 21,839 |
+| In which timelines does a wedding recording from R2’s memory get played for other people? | 3 | Wiretap 104,237 · Oversight 130,272 · Broadcast 21,891 |
+| In which timelines does the marriage scandal push both Anakin out of the Jedi and Padmé out of the Senate? | 2 | Wiretap 104,329 · Broadcast 22,401 |
+| In which timelines does Padmé explicitly resign or announce her resignation from the Senate? | 5 | Rescue 123,753 · Wiretap 104,329 · Broadcast 22,401 · Foresight 70,474 · Skiff 103,808 |
+| In which timelines does Padmé step away from politics after restoring the Republic from the throne? | 2 | Empress 94,095 · Reversal 96,964 |
+| In which timelines do Anakin and Padmé choose their own missions together as independent operatives? | 2 | Wiretap 104,561 · Broadcast 24,109 |
+| In which timelines do Anakin and Ahsoka become recurring freelance partners, including Strike’s resignation ending? | 3 | Usurper 78,224 · Strike 57,389 · Silence 62,022 |
+| In which timelines does Ahsoka work for the rebellion under the name Fulcrum? | 3 | Oversight 131,436 · Solidarity 17,356 · Canon |
+| In which timelines do the Jedi lift the general ban on marriage in at least one ending? | 2 | Healing 117,798 · Strike 58,531 |
+| In which timelines does Anakin explicitly attain the rank of Jedi Master? | 5 | Script 19,699 · Escape 21,476 · Strike 56,185 · Purge 65,293 · Survivor 55,158 |
+| In which timelines does Depa Billaba fill a Council vacancy during reconstruction? | 2 | Strike 58,049 · Survivor 54,920 |
+| In which timelines does Obi-Wan advise Anakin to leave the Jedi Order? | 2 | Interrupted 107,640 · Refusal 90,394 |
+| In which timelines does a Jedi explicitly authorize Anakin to keep his lightsaber when he leaves? | 7 | Rescue 118,745 · Interrupted 107,812 · Broadcast 22,037 · Usurper 76,894 · Strike 57,189 · Discharge 74,001 · Refusal 90,496 |
+| In which timelines does Anakin leave with his lightsaber because the Jedi let him walk away without stopping him? | 2 | Silence 59,618 · Arrest 52,093 |
+| In which timelines does Anakin build a replacement lightsaber outside his regular Jedi apprenticeship after leaving the Order? | 2 | Gunship 114,243 · Foresight 70,996 |
+
+### Homes and family life
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines is Coruscant the twins’ childhood home, including infancy and homes inferred from family scenes? | 14 | Dabi 50,274 · Mercy 42,726 · Aide 32,044 · Healing 117,920 · Script 20,161 · Escape 21,506 · Usurper 78,168 · Strike 58,081 · Silence 62,074 · Purge 66,467 · Discharge 74,903 · Arrest 53,375 · Survivor 55,142 · Defeat 88,577 |
+| In which timelines do the twins live on Naboo during childhood, including infancy and second homes? | 13 | Aide 32,044 · Rescue 123,933 · Wiretap 105,031 · Oversight 129,686 · Solidarity 16,514 · Confession 81,477 · Crash 84,440 · Foresight 72,108 · Skiff 103,972 · Refuge 140,517 · Empress 94,143 · Reversal 96,984 · Prosthetics 100,321 |
+| In which timelines does Varykino specifically become a home for the twins, even temporarily? | 11 | Rescue 123,933 · Wiretap 105,031 · Oversight 129,686 · Solidarity 16,514 · Confession 81,479 · Crash 84,440 · Foresight 70,520 · Skiff 104,034 · Empress 94,143 · Reversal 97,174 · Prosthetics 100,321 |
+| In which timelines do the Naberries look after the twins while Anakin and Padmé are away? | 3 | Wiretap 105,037 · Skiff 103,972 · Reversal 96,984 |
+| In which timelines do R2 and Threepio appear together in scenes of the twins’ family life as children? | 12 | Dabi 50,278 · Rescue 126,889 · Oversight 129,696 · Script 20,163 · Solidarity 16,524 · Dreamless 145,040 · Strike 56,883 · Foresight 68,790 · Defeat 88,409 · Skiff 104,030 · Reversal 97,054 · Prosthetics 100,323 |
+| In which timelines does Anakin become the twins’ primary daytime caregiver while Padmé holds political office? | 3 | Discharge 74,863 · Foresight 70,280 · Defeat 88,447 |
+| In which timelines does Ahsoka become a regular visitor whom the Skywalker children know personally? | 3 | Usurper 78,214 · Purge 66,463 · Foresight 70,758 |
+| In which timelines do Ahsoka and Lux raise children together? | 2 | Dabi 50,376 · Healing 117,900 |
+| In which timelines are Luke and Leia raised apart while both biological parents live? | 2 | Oversight 129,714 · Coma 151,639 |
+| In which timelines do the adult twins reunite with both living biological parents? | 4 | Oversight 131,416 · Dreamless 151,080 · Refuge 140,474 · Coma 154,745 |
+| In which timelines does Shmi survive the Tusken camp? | 3 | Healing 116,410 · Rescue 126,683 · Grandmother 138,288 |
+| In which timelines does the story revisit Shmi dying in Anakin’s arms or in the Tusken camp? | 5 | Dabi 44,393 · Mercy 41,712 · Mandalore 35,161 · Escape 20,542 · Canon |
+| In which timelines does Anakin stop short of wiping out the camp after Shmi dies? | 3 | Dabi 44,397 · Mercy 41,728 · Mandalore 35,149 |
+| In which timelines does Anakin get Shmi out of the Tusken camp alive? | 3 | Healing 116,390 · Rescue 118,069 · Grandmother 136,346 |
+| In which timelines does Padmé bring up the Tusken incident when questioning Anakin’s judgment? | 2 | Oversight 127,744 · Dreamless 148,926 |
+
+### Visions, pregnancy and delivery
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines does Anakin research healing or preventing death in the Jedi Archives? | 3 | Healing 116,298 · Oversight 129,466 · Survivor 55,022 |
+| In which timelines does Anakin specifically request or negotiate archive access to save Padmé? | 2 | Oversight 129,438 · Survivor 54,514 |
+| In which timelines does the story recount Palpatine telling Anakin about Plagueis or the Sith ability to prevent death? | 12 | Oversight 129,484 · Escape 20,600 · Solidarity 13,542 · Dreamless 140,960 · Silence 59,828 · Survivor 54,374 · Refusal 89,896 · Defeat 85,111 · Skiff 101,688 · Reversal 95,446 · Prosthetics 98,339 · Canon |
+| In which timelines does the account actually place Palpatine’s pitch about cheating death at an opera or performance? | 6 | Oversight 129,480 · Escape 20,596 · Solidarity 13,536 · Dreamless 140,936 · Silence 59,828 · Canon |
+| In which timelines does Anakin identify Padmé to a Jedi while explaining his fear of losing her in childbirth? | 4 | Oversight 129,346 · Survivor 54,346 · Defeat 85,095 · Skiff 102,490 |
+| In which timelines does Padmé reassure a fearful Anakin during labor that she will be all right? | 2 | Purge 65,021 · Discharge 73,803 |
+| In which timelines do the parents learn from a doctor before labor that they are expecting twins? | 4 | Rescue 123,885 · Confession 79,433 · Discharge 73,363 · Reversal 95,280 |
+| In which timelines does the second baby surprise the parents during delivery? | 5 | Usurper 77,076 · Dreamless 142,994 · Strike 56,335 · Silence 61,032 · Purge 65,055 |
+| In which timelines does the Force reveal or confirm twins to Anakin or Yoda? | 3 | Dreamless 142,996 · Foresight 68,442 · Defeat 86,251 |
+| In which timelines does C-3PO help deliver the twins? | 2 | Crash 82,998 · Defeat 86,333 |
+
+### Teachers, training and lightsabers
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines does Obi-Wan take Ahsoka as his Padawan? | 3 | Naberrie 27,034 · Rescue 122,833 · Interrupted 108,996 |
+| In which timelines does Bo-Katan coach others in footwork or Mandalorian combat? | 2 | Dabi 48,515 · Ossus 133,455 |
+| In which timelines does Obi-Wan urge Anakin to practice Soresu? | 2 | Mandalore 33,983 · Prosthetics 101,061 |
+| In which timelines does the text describe Anakin sparring with Ahsoka outside combat? | 5 | Dabi 48,515 · Healing 117,040 · Rescue 122,955 · Solidarity 13,374 · Canon |
+| In which timelines does the story explicitly name Jar’Kai as a style Ahsoka uses or studies? | 3 | Dabi 49,750 · Rescue 122,943 · Dreamless 144,464 |
+| In which timelines does Anakin visit Ilum outside a Jedi-sanctioned expedition? | 3 | Mandalore 33,665 · Dreamless 145,108 · Foresight 70,846 |
+| In which timelines does someone challenge Anakin’s right to obtain crystals on Ilum without Jedi authorization? | 2 | Mandalore 33,685 · Foresight 71,466 |
+| In which timelines does Anakin personally teach both twins Force exercises or basic Force skills? | 4 | Dabi 50,308 · Dreamless 145,048 · Foresight 72,106 · Prosthetics 100,321 |
+| In which timelines do Jedi approach the parents about taking the twins to the Temple for training? | 2 | Healing 117,922 · Silence 62,140 |
+| In which timelines does Mace visit the family to discuss or challenge the twins’ training? | 2 | Silence 62,140 · Foresight 71,498 |
+| In which timelines do Luke and Leia go to Ilum with their parents for kyber crystals? | 2 | Dreamless 145,088 · Foresight 70,846 |
+| In which timelines does Anakin guide both children through building their own lightsabers at home? | 2 | Dreamless 145,558 · Foresight 70,968 |
+| In which timelines do the twins ignite their newly built lightsabers together for the first time? | 2 | Dreamless 145,572 · Foresight 71,020 |
+| In which timelines does Leia train under a relative and wield a blue or light blue lightsaber? | 4 | Ossus 135,997 · Dreamless 145,574 · Foresight 71,026 · Canon |
+| In which timelines does Anakin start the twins’ training with meditation? | 2 | Dreamless 145,046 · Foresight 71,046 |
+| In which timelines do Luke and Leia spar against each other? | 3 | Ossus 135,941 · Dreamless 147,850 · Canon |
+| In which timelines does Obi-Wan cross blades with both twins during their training? | 2 | Dreamless 147,942 · Foresight 71,196 |
+| In which timelines does Yoda take a personal role in teaching both twins? | 2 | Dreamless 147,948 · Foresight 72,104 |
+| In which timelines do both twins receive personal training from both Obi-Wan and Yoda? | 2 | Dreamless 147,936 · Foresight 71,816 |
+| In which timelines does Obi-Wan coach Luke directly during a narrated training session? | 5 | Ossus 134,071 · Dreamless 147,936 · Foresight 71,196 · Refuge 139,322 · Canon |
+| In which timelines does Luke visit Yoda on Dagobah in a scene or account that names the destination? | 4 | Ossus 135,519 · Dreamless 147,926 · Refuge 139,458 · Canon |
+| In which timelines does Luke help establish a new Jedi school or Order away from Coruscant? | 4 | Ossus 136,269 · Dreamless 150,786 · Refuge 140,210 · Canon |
+
+### Mandalore, Maul and the Darksaber
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines does Satine survive severe injuries that require prolonged recovery? | 2 | Mercy 42,730 · Healing 116,688 |
+| In which timelines does the Twilight come under fire while Obi-Wan and Satine try to escape Mandalore? | 3 | Escape 20,184 · Ossus 131,757 · Canon |
+| In which timelines does Anakin intervene to protect Satine while fighting Maul or his forces? | 3 | Mercy 42,024 · Aide 30,988 · Mandalore 35,691 |
+| In which timelines does the story specifically describe Obi-Wan using Soresu to defend against Maul wielding the Darksaber? | 2 | Healing 117,554 · Ossus 133,149 |
+| In which timelines does Maul attack with the Darksaber and a second lightsaber at once against Obi-Wan? | 2 | Healing 117,550 · Ossus 133,135 |
+| In which timelines does Obi-Wan take the Darksaber from Maul? | 2 | Healing 117,622 · Ossus 133,221 |
+| In which timelines does Ahsoka become the owner of the Darksaber? | 3 | Dabi 47,969 · Silence 62,004 · Purge 66,385 |
+| In which timelines does Bo-Katan explain to Ahsoka how defeating the wielder affects ownership of the Darksaber? | 2 | Silence 61,986 · Purge 66,263 |
+| In which timelines does Maul explicitly identify Palpatine as Sidious in a confession or Senate testimony? | 2 | Mercy 42,348 · Usurper 76,350 |
+| In which timelines does Maul reach Republic custody or prison after capture on Mandalore? | 7 | Wiretap 104,951 · Usurper 76,410 · Crash 83,936 · Strike 55,955 · Silence 61,766 · Discharge 74,219 · Foresight 70,718 |
+| In which timelines does Ahsoka or Rex tell Anakin what happened to Maul after the Mandalore campaign? | 4 | Dreamless 144,330 · Silence 61,766 · Foresight 70,710 · Defeat 87,507 |
+| In which timelines does Maul escape custody and die in a later confrontation? | 4 | Healing 116,950 · Strike 56,523 · Silence 61,768 · Canon |
+| In which timelines does Maul confront Ahsoka or Obi-Wan again after escaping custody? | 4 | Healing 117,548 · Strike 56,841 · Silence 61,786 · Canon |
+| In which timelines does Ahsoka fight in the encounter that kills Maul? | 4 | Solidarity 17,430 · Strike 56,853 · Silence 61,800 · Purge 66,233 |
+| In which timelines does Anakin personally kill Maul? | 2 | Mandalore 36,553 · Empress 94,353 |
+
+### Ahsoka, the clones and Order 66
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines does the story recount Ahsoka being accused over the Temple bombing and leaving despite being cleared? | 4 | Healing 116,746 · Oversight 129,316 · Solidarity 12,546 · Canon |
+| In which timelines does Anakin follow Ahsoka out of the Order after her case damages his trust in the Council? | 3 | Healing 116,750 · Oversight 129,452 · Solidarity 12,796 |
+| In which timelines does the Senate replace Palpatine before he unleashes Order 66? | 2 | Naberrie 27,646 · Interrupted 110,068 |
+| In which timelines do the clones turn on the Jedi after Bail replaces Palpatine but before the war ends? | 2 | Naberrie 27,646 · Interrupted 109,818 |
+| In which timelines does someone other than Palpatine say “Execute Order 66” to clones without triggering an attack? | 2 | Usurper 75,750 · Discharge 75,475 |
+| In which timelines does Rex point Ahsoka toward Fives as the clones turn on her? | 4 | Solidarity 14,714 · Dreamless 144,294 · Defeat 87,427 · Canon |
+| In which timelines does Ahsoka search classified records connected to Fives for the cause of the attack? | 4 | Solidarity 14,782 · Dreamless 144,308 · Defeat 87,439 · Canon |
+| In which timelines is Maul deliberately released during the clone attack on Ahsoka and Rex? | 4 | Solidarity 14,950 · Dreamless 144,330 · Defeat 87,483 · Canon |
+| In which timelines does the story explicitly credit Ahsoka with removing Rex’s inhibitor chip? | 5 | Solidarity 14,896 · Confession 80,435 · Dreamless 144,322 · Defeat 87,501 · Canon |
+| In which timelines do Ahsoka and Rex survive the loss of their cruiser during Order 66? | 4 | Solidarity 15,230 · Dreamless 144,340 · Defeat 87,509 · Canon |
+| In which timelines does the cruiser carrying Ahsoka and Rex crash into a moon? | 3 | Dreamless 144,340 · Defeat 87,509 · Canon |
+| In which timelines do Ahsoka and Rex personally describe the betrayal to Anakin or surviving Jedi? | 3 | Confession 80,435 · Dreamless 144,322 · Defeat 87,501 |
+| In which timelines does Rex personally explain the chips to officials or the public? | 2 | Healing 117,126 · Prosthetics 100,117 |
+
+### Campaigns, confrontations and evidence
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines does Anakin command the 479th Division after leaving the Jedi? | 2 | Rescue 119,235 · Interrupted 110,556 |
+| In which timelines does the 479th fight on Serenno? | 2 | Rescue 123,429 · Interrupted 111,584 |
+| In which timelines does Padmé rescue Anakin from Grievous? | 2 | Wiretap 104,789 · Interrupted 111,386 |
+| In which timelines does Padmé fire a blaster at an armed opponent? | 6 | Mandalore 35,867 · Wiretap 104,789 · Dreamless 150,334 · Skiff 101,448 · Refuge 138,776 · Canon |
+| In which timelines does Palpatine kill Dooku himself after Anakin leaves him alive? | 2 | Escape 20,902 · Confession 78,417 |
+| In which timelines does a recorded arrest or confrontation help prove the case against Sidious? | 3 | Healing 117,252 · Rescue 122,183 · Escape 21,196 |
+| In which timelines does a recording of Mace’s confrontation with Palpatine become evidence? | 3 | Healing 117,232 · Rescue 122,207 · Escape 21,172 |
+| In which timelines is the recording of Sidious killing Jedi broadcast across the galaxy? | 2 | Healing 117,286 · Escape 21,196 |
+| In which timelines do the Jedi bring their own hovercam to record the arrest attempt? | 2 | Healing 117,230 · Escape 21,072 |
+| In which timelines does the narration explicitly name Vaapad during Mace’s fight with Sidious? | 8 | Mercy 42,570 · Conspiracy 39,364 · Mandalore 36,927 · Healing 117,260 · Interrupted 112,072 · Escape 21,142 · Purge 62,607 · Arrest 50,783 |
+| In which timelines does Anakin duel Mace after Mace kills Palpatine? | 2 | Silence 59,186 · Arrest 51,085 |
+| In which timelines does the duel between Anakin and Mace end with one disarming the other? | 2 | Silence 59,184 · Arrest 51,137 |
+| In which timelines is Anakin placed under house arrest after helping bring down Palpatine? | 3 | Strike 55,805 · Refusal 91,598 · Skiff 102,596 |
+| In which timelines does Sidious personally eliminate the Separatist Council on Mustafar? | 2 | Oversight 129,614 · Dreamless 142,182 |
+| In which timelines does Anakin leap toward Obi-Wan after the high-ground warning on Mustafar? | 3 | Reversal 94,790 · Prosthetics 97,221 · Canon |
+
+### Temple attacks and evacuation
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines do Dooku and Grievous attack the Jedi Temple together? | 3 | Naberrie 27,890 · Broadcast 23,383 · Usurper 77,500 |
+| In which timelines do Anakin and Ahsoka fight Dooku together inside the Temple? | 2 | Naberrie 27,910 · Usurper 77,780 |
+| In which timelines do Dooku and Grievous die in the same battle inside the Temple? | 2 | Naberrie 27,950 · Usurper 77,784 |
+| In which timelines do Mace and Anakin fight on the same side inside the Temple during an assault? | 3 | Naberrie 27,910 · Confession 78,907 · Purge 63,085 |
+| In which timelines does Anakin take part in the ground battle that kills Dooku on Serenno or Coruscant? | 3 | Naberrie 27,946 · Rescue 123,411 · Usurper 77,784 |
+| In which timelines are younglings sheltered or evacuated during the Temple attacks? | 6 | Naberrie 27,804 · Healing 117,094 · Confession 79,891 · Purge 63,175 · Defeat 88,555 · Canon |
+| In which timelines does a first Temple defense buy time for evacuation before Sidious returns with reinforcements? | 2 | Confession 79,889 · Defeat 85,535 |
+| In which timelines does Sidious personally lead a second assault on the Temple? | 2 | Confession 79,889 · Defeat 85,535 |
+| In which timelines do the Jedi evacuate as a community to hide on Dagobah? | 3 | Healing 117,100 · Confession 78,977 · Defeat 84,905 |
+| In which timelines do the Jedi return to Coruscant after a mass evacuation to Dagobah? | 3 | Healing 117,798 · Confession 81,347 · Defeat 88,535 |
+| In which timelines do Obi-Wan and Yoda hide together on Dagobah without a mass Jedi evacuation? | 3 | Dreamless 147,916 · Skiff 103,668 · Prosthetics 98,605 |
+| In which timelines do Yoda and Obi-Wan return from a joint exile on Dagobah to rebuild? | 2 | Skiff 103,702 · Prosthetics 100,153 |
+| In which timelines does Bail arrange an emergency departure from Coruscant aboard the Tantive III? | 4 | Confession 79,297 · Dreamless 142,148 · Reversal 95,040 · Canon |
+| In which timelines does Bail evacuate allies directly from Coruscant to Alderaan aboard the Tantive III? | 2 | Confession 79,407 · Dreamless 142,154 |
+
+### Rescues, injuries and recovery
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines does a spinal injury leave Anakin unable to walk, even temporarily? | 2 | Solidarity 16,984 · Confession 79,451 |
+| In which timelines does Anakin use a repulsorlift chair during recovery? | 2 | Solidarity 17,046 · Confession 79,453 |
+| In which timelines does Anakin or Vader undergo treatment in a bacta tank? | 5 | Interrupted 111,400 · Solidarity 16,812 · Crash 81,884 · Coma 152,551 · Canon |
+| In which timelines do multiple heroes require bacta tanks after the same incident? | 2 | Conspiracy 41,063 · Dreamless 150,608 |
+| In which timelines does Padmé keep vigil while Anakin recovers in a bacta tank? | 2 | Interrupted 111,402 · Crash 81,906 |
+| In which timelines does Ahsoka help Anakin deliver the killing blow against Sidious? | 2 | Confession 81,091 · Prosthetics 99,877 |
+| In which timelines does Anakin kill the Emperor at Varykino? | 2 | Broadcast 23,797 · Prosthetics 99,895 |
+| In which timelines does Darth Virex serve the Emperor as a Sith apprentice? | 3 | Oversight 129,542 · Dreamless 146,074 · Refuge 138,866 |
+| In which timelines does Darth Virex kill Obi-Wan while he protects others? | 2 | Oversight 129,826 · Refuge 139,384 |
+| In which timelines do the twins fight together against Maul or another dark-side opponent? | 2 | Solidarity 17,422 · Dreamless 148,776 |
+| In which timelines does one twin disarm an opponent and the other help set up the fatal strike? | 2 | Solidarity 17,424 · Dreamless 150,464 |
+| In which timelines does Anakin fight alongside Luke in a joint lightsaber attack on Virex or Sidious? | 2 | Dreamless 150,464 · Refuge 139,872 |
+| In which timelines does Sidious use lightning to torture Luke in front of his father? | 4 | Grandmother 138,088 · Dreamless 150,260 · Coma 151,665 · Canon |
+| In which timelines does Anakin survive throwing Sidious into a shaft? | 2 | Refuge 139,932 · Coma 153,141 |
+
+### Negotiations, succession and government
+
+| In which timelines… | Count | Timelines and source lines |
+|---|---:|---|
+| In which timelines does the Senate vote Palpatine out of office while he is still alive? | 2 | Naberrie 27,626 · Interrupted 109,460 |
+| In which timelines does the war end with the Separatist Council under arrest? | 2 | Script 19,659 · Discharge 74,771 |
+| In which timelines does Nute Gunray sign a peace agreement with the Republic? | 2 | Rescue 126,367 · Usurper 78,140 |
+| In which timelines does Grievous survive to represent the CIS in a settlement with the Republic? | 2 | Rescue 126,367 · Confession 81,213 |
+| In which timelines does Mas Amedda formally concede defeat on behalf of the Empire? | 3 | Broadcast 24,173 · Confession 81,165 · Canon |
+| In which timelines do Amedda and Tarkin both contest the transfer of power after Palpatine’s death? | 5 | Crash 83,162 · Defeat 88,005 · Skiff 103,448 · Reversal 96,548 · Prosthetics 100,069 |
+| In which timelines does Anakin serve as Emperor before Padmé takes over? | 2 | Empress 93,723 · Reversal 96,628 |
+| In which timelines does Padmé take the Imperial throne to dismantle the Empire? | 2 | Empress 94,047 · Reversal 96,874 |
+| In which timelines does Bail become Chancellor of the Republic that Padmé restores from the Imperial throne? | 2 | Empress 94,085 · Reversal 96,946 |
+| In which timelines does Padmé become Chancellor of either Republic? | 5 | Dabi 50,746 · Mercy 42,784 · Dreamless 150,980 · Discharge 75,313 · Coma 157,569 |
+| In which timelines does Padmé succeed Bail Organa or Mon Mothma as Chancellor? | 2 | Mercy 42,784 · Coma 157,563 |
+
 
 ## People and droids
 
@@ -1762,6 +1901,80 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 | Angel | 1 | 37 | Oversight 131,434 |
 | binary | 2 | 36 | Usurper 77,054, Dreamless 142,568 |
 | Museum | 1 | 37 | Refuge 140,879 |
+
+## Mention unions
+
+A single matching member qualifies the story. Each line number is the earliest match across the listed checks.
+
+| Group | Checks combined | Yes | No | First match by story |
+|---|---|---:|---:|---|
+| Naberrie family including Padmé | Padmé, Jobal, Ruwee, Sola, Ryoo, Pooja | 38 | 0 | Dabi 44,269, Mercy 41,588, Aide 29,740, Conspiracy 37,544, Naberrie 24,458, Mandalore 32,109, King 28,827, Healing 116,330, Rescue 118,109, Grandmother 136,386, Gunship 112,263, Wiretap 104,139, Interrupted 107,350, Oversight 127,082, Broadcast 21,817, Script 17,565, Escape 20,436, Ossus 132,365, Solidarity 12,320, Usurper 76,076, Confession 79,057, Crash 81,668, Dreamless 140,924, Strike 55,789, Silence 59,476, Purge 64,335, Discharge 73,109, Foresight 66,534, Arrest 51,509, Survivor 53,396, Refusal 88,944, Defeat 85,057, Skiff 101,194, Refuge 138,357, Empress 92,339, Reversal 94,836, Prosthetics 97,301, Coma 151,113 |
+| Naberrie family excluding Padmé | Jobal, Ruwee, Sola, Ryoo, Pooja | 12 | 26 | Naberrie 24,660, Rescue 122,315, Wiretap 105,039, Interrupted 108,354, Oversight 128,078, Broadcast 22,773, Dreamless 143,658, Foresight 68,798, Skiff 102,646, Reversal 95,740, Prosthetics 97,853, Coma 155,863 |
+| Padmé’s parents | Jobal, Ruwee | 8 | 30 | Naberrie 24,660, Rescue 122,339, Wiretap 105,039, Oversight 128,078, Broadcast 22,773, Dreamless 143,658, Foresight 68,798, Skiff 102,714 |
+| Sola and her daughters | Sola, Ryoo, Pooja | 11 | 27 | Naberrie 24,664, Rescue 122,315, Wiretap 105,047, Interrupted 108,354, Broadcast 22,781, Dreamless 143,794, Foresight 69,080, Skiff 102,646, Reversal 95,740, Prosthetics 97,853, Coma 155,863 |
+| Padmé’s nieces | Ryoo, Pooja | 11 | 27 | Naberrie 25,048, Rescue 122,321, Wiretap 105,047, Interrupted 108,354, Broadcast 22,781, Dreamless 143,794, Foresight 69,084, Skiff 102,712, Reversal 95,784, Prosthetics 98,069, Coma 155,863 |
+| Lars household including Shmi | Shmi, Cliegg, Owen, Beru | 11 | 27 | Dabi 44,387, Mercy 41,706, Mandalore 34,561, King 29,337, Healing 116,332, Rescue 118,029, Grandmother 136,306, Oversight 129,830, Dreamless 146,300, Foresight 69,114, Coma 151,467 |
+| Lars family excluding Shmi | Cliegg, Owen, Beru | 9 | 29 | Dabi 44,749, Mandalore 34,561, Healing 116,332, Rescue 118,087, Grandmother 136,364, Oversight 129,830, Dreamless 146,300, Foresight 69,114, Coma 151,467 |
+| Owen and Beru | Owen, Beru | 8 | 30 | Dabi 44,749, Mandalore 34,609, Rescue 118,087, Grandmother 136,364, Oversight 129,830, Dreamless 146,300, Foresight 69,114, Coma 151,467 |
+| Organa family including Leia | Bail Organa, Breha, Leia | 36 | 2 | Dabi 44,823, Mercy 42,656, Aide 31,960, Conspiracy 39,684, Naberrie 27,632, Mandalore 37,213, Healing 117,296, Rescue 122,211, Grandmother 137,134, Wiretap 104,931, Interrupted 109,484, Oversight 126,966, Broadcast 22,257, Script 18,975, Escape 21,196, Ossus 132,365, Solidarity 16,498, Usurper 76,170, Confession 79,235, Crash 82,116, Dreamless 142,070, Strike 56,371, Silence 60,388, Purge 65,099, Discharge 73,169, Foresight 68,474, Arrest 53,041, Survivor 54,748, Refusal 89,284, Defeat 86,533, Skiff 102,346, Refuge 138,828, Empress 92,793, Reversal 95,002, Prosthetics 97,467, Coma 151,141 |
+| Bail and Breha | Bail Organa, Breha | 34 | 4 | Dabi 45,633, Mercy 42,656, Aide 31,960, Conspiracy 39,684, Naberrie 27,632, Mandalore 37,213, Healing 117,296, Rescue 122,211, Grandmother 137,134, Wiretap 104,931, Interrupted 109,484, Oversight 126,966, Broadcast 22,257, Script 18,975, Escape 21,196, Ossus 132,365, Usurper 76,170, Confession 79,235, Crash 82,116, Dreamless 142,070, Strike 56,401, Silence 60,388, Purge 65,323, Discharge 73,169, Foresight 68,474, Arrest 53,041, Survivor 54,748, Refusal 89,284, Defeat 88,011, Skiff 102,452, Empress 93,815, Reversal 95,002, Prosthetics 97,467, Coma 151,143 |
+| Skywalker twins | Luke, Leia | 28 | 10 | Dabi 44,823, Aide 32,032, Conspiracy 40,811, Healing 117,354, Rescue 123,927, Grandmother 136,664, Wiretap 105,005, Oversight 129,630, Escape 21,456, Ossus 132,367, Solidarity 16,494, Usurper 77,094, Confession 80,717, Crash 83,028, Dreamless 142,954, Strike 56,371, Silence 61,106, Purge 65,091, Discharge 73,823, Foresight 68,734, Refusal 91,996, Defeat 86,525, Skiff 102,340, Refuge 138,828, Empress 92,791, Reversal 95,740, Prosthetics 98,923, Coma 151,131 |
+| Kryze family | Satine, Korkie, Bo-Katan | 15 | 23 | Dabi 44,085, Mercy 41,404, Aide 30,222, Conspiracy 38,182, Mandalore 32,415, Healing 116,550, Escape 20,178, Ossus 131,747, Solidarity 13,912, Usurper 78,100, Dreamless 144,196, Strike 58,285, Silence 61,882, Purge 65,493, Foresight 70,724 |
+| Bonteri family | Lux Bonteri, Mina Bonteri | 3 | 35 | Dabi 47,199, Healing 117,326, Strike 58,217 |
+| Fetts | Jango, Boba | 5 | 33 | Dabi 44,427, Mercy 41,746, Naberrie 25,784, Interrupted 108,252, Dreamless 148,034 |
+| Artoo and Threepio | R2-D2, C-3PO | 31 | 7 | Dabi 44,413, Mercy 41,732, Naberrie 25,394, Mandalore 34,595, Healing 116,378, Rescue 118,113, Grandmother 136,390, Gunship 112,691, Wiretap 104,173, Interrupted 107,474, Oversight 129,744, Broadcast 21,529, Script 17,661, Escape 20,822, Ossus 134,431, Solidarity 13,038, Usurper 75,854, Crash 81,648, Dreamless 142,522, Strike 55,809, Discharge 73,495, Foresight 66,880, Arrest 51,589, Refusal 89,092, Defeat 85,517, Skiff 102,630, Refuge 138,441, Empress 92,715, Reversal 94,826, Prosthetics 97,293, Coma 151,143 |
+| Falcon crew and allies | Han Solo, Chewbacca, Lando | 7 | 31 | Grandmother 138,210, Wiretap 105,583, Oversight 130,070, Ossus 134,589, Dreamless 145,636, Refuge 139,012, Coma 151,793 |
+| Naboo handmaidens | Sabé, Dormé | 4 | 34 | Dabi 45,223, Mercy 43,222, Dreamless 143,614, Foresight 69,192 |
+| Queens of Naboo after Padmé in the index | Apailana, Neeyutnee | 5 | 33 | Mandalore 35,555, Broadcast 23,815, Solidarity 14,298, Foresight 69,246, Prosthetics 99,441 |
+| Gungan leaders and representatives | Jar Jar, Boss Nass, Lyonie | 10 | 28 | Dabi 44,963, Mercy 42,962, Mandalore 35,573, Solidarity 13,754, Crash 82,438, Dreamless 143,606, Strike 56,555, Silence 60,372, Foresight 69,198, Prosthetics 100,031 |
+| Mace’s three companions at the arrest | Kit Fisto, Kolar, Tiin | 19 | 19 | Naberrie 27,898, Rescue 122,021, Wiretap 104,885, Interrupted 107,952, Broadcast 21,969, Escape 20,366, Solidarity 15,768, Usurper 75,966, Confession 78,971, Dreamless 141,240, Strike 55,261, Silence 58,912, Purge 62,589, Discharge 72,119, Foresight 66,514, Arrest 50,757, Survivor 53,436, Refusal 89,168, Defeat 84,659 |
+| Four Masters sent to arrest Sidious | Mace Windu, Kit Fisto, Kolar, Tiin | 31 | 7 | Dabi 44,097, Mercy 41,416, Aide 29,880, Conspiracy 38,218, Naberrie 24,314, Mandalore 32,113, King 28,673, Healing 116,524, Rescue 118,577, Gunship 115,941, Wiretap 104,183, Interrupted 107,904, Broadcast 21,561, Script 18,289, Escape 20,358, Solidarity 12,402, Usurper 75,954, Confession 78,865, Dreamless 141,230, Strike 55,259, Silence 58,910, Purge 62,589, Discharge 72,119, Foresight 66,514, Arrest 50,757, Survivor 53,420, Refusal 88,620, Defeat 84,655, Skiff 102,102, Reversal 95,452, Prosthetics 98,369 |
+| Jedi Council names in the index | Obi-Wan, Anakin, Yoda, Mace Windu, Plo Koon, Kit Fisto, Kolar, Tiin, Ki-Adi-Mundi, Shaak Ti, Coleman Kcaj, Depa Billaba, Oppo Rancisis, Stass Allie, Eeth Koth | 38 | 0 | Dabi 44,083, Mercy 41,402, Aide 29,736, Conspiracy 37,546, Naberrie 24,292, Mandalore 32,113, King 28,661, Healing 116,266, Rescue 118,009, Grandmother 136,286, Gunship 112,257, Wiretap 104,137, Interrupted 107,350, Oversight 127,008, Broadcast 21,523, Script 17,549, Escape 20,178, Ossus 131,747, Solidarity 12,310, Usurper 75,616, Confession 78,255, Crash 81,504, Dreamless 140,924, Strike 55,181, Silence 58,906, Purge 62,589, Discharge 72,119, Foresight 66,508, Arrest 50,757, Survivor 53,396, Refusal 88,620, Defeat 84,465, Skiff 101,190, Refuge 138,337, Empress 92,337, Reversal 94,778, Prosthetics 97,193, Coma 151,115 |
+| Temple defenders and rescuers | Shaak Ti, Coleman Kcaj, Kelleran Beq, Temple Guards | 17 | 21 | Naberrie 27,800, Mandalore 33,671, Healing 117,090, Interrupted 109,304, Solidarity 15,950, Confession 78,987, Dreamless 141,712, Strike 57,405, Silence 59,234, Purge 62,981, Discharge 72,443, Foresight 66,648, Survivor 53,718, Refusal 89,174, Defeat 84,473, Skiff 103,034, Prosthetics 98,407 |
+| Maul and his Dathomir family | Maul, Savage Opress, Talzin | 23 | 15 | Dabi 44,157, Mercy 41,476, Aide 30,852, Conspiracy 37,772, Naberrie 24,288, Mandalore 32,267, Healing 116,550, Wiretap 104,951, Oversight 129,590, Escape 20,204, Ossus 131,745, Solidarity 13,916, Usurper 76,290, Confession 79,987, Crash 83,918, Dreamless 141,384, Strike 55,947, Silence 61,758, Purge 65,455, Discharge 72,943, Foresight 70,690, Defeat 87,385, Empress 94,341 |
+| Palpatine identities | Palpatine, Darth Sidious | 36 | 2 | Dabi 44,287, Mercy 41,606, Aide 30,152, Conspiracy 38,216, Naberrie 25,510, Mandalore 34,039, Healing 116,326, Rescue 121,205, Gunship 115,731, Wiretap 104,881, Interrupted 108,616, Oversight 127,782, Broadcast 23,273, Script 17,897, Escape 20,596, Ossus 132,529, Solidarity 12,314, Usurper 75,616, Confession 78,263, Crash 81,564, Dreamless 140,936, Strike 55,181, Silence 58,906, Purge 62,589, Discharge 72,123, Foresight 66,520, Arrest 50,761, Survivor 53,394, Refusal 88,620, Defeat 84,465, Skiff 101,190, Refuge 138,610, Empress 92,333, Reversal 94,966, Prosthetics 97,369, Coma 151,115 |
+| Sith apprentices of Sidious by name or title | Maul, Dooku, Darth Vader, Darth Virex | 36 | 2 | Dabi 44,073, Mercy 41,392, Aide 30,128, Conspiracy 37,772, Naberrie 24,288, Mandalore 32,267, Healing 116,550, Rescue 118,129, Grandmother 136,406, Gunship 112,257, Wiretap 104,135, Interrupted 107,348, Oversight 127,166, Broadcast 22,103, Script 18,631, Escape 20,204, Ossus 131,745, Solidarity 13,868, Usurper 75,616, Confession 78,255, Crash 81,502, Dreamless 141,206, Strike 55,947, Silence 61,758, Purge 63,829, Discharge 72,337, Foresight 67,326, Arrest 51,529, Survivor 53,538, Refusal 89,958, Defeat 85,169, Skiff 101,190, Refuge 138,866, Empress 94,341, Reversal 95,416, Coma 151,143 |
+| Amedda, Tarkin and Pestage | Mas Amedda, Tarkin, Sate Pestage | 12 | 26 | Broadcast 23,877, Solidarity 12,322, Confession 81,137, Crash 82,388, Dreamless 142,310, Arrest 51,179, Refusal 91,006, Defeat 87,997, Skiff 103,444, Reversal 95,120, Prosthetics 98,277, Coma 151,585 |
+| Separatist political and military leadership | Dooku, Grievous, Nute Gunray, Rune Haako, San Hill, Poggle, Wat Tambor, Shu Mai, Passel Argente | 30 | 8 | Dabi 44,073, Mercy 41,392, Aide 30,128, Conspiracy 38,272, Naberrie 25,968, Mandalore 35,301, Rescue 118,129, Grandmother 136,406, Gunship 112,257, Wiretap 104,135, Interrupted 107,348, Oversight 127,166, Broadcast 21,523, Script 18,623, Escape 20,682, Solidarity 13,868, Usurper 75,616, Confession 78,255, Crash 81,502, Dreamless 140,938, Strike 55,253, Silence 61,306, Purge 63,145, Discharge 72,323, Foresight 67,326, Arrest 51,529, Survivor 53,538, Defeat 84,465, Skiff 101,190, Reversal 95,412 |
+| Separatist corporate leaders | Nute Gunray, Rune Haako, San Hill, Poggle, Wat Tambor, Shu Mai, Passel Argente | 7 | 31 | Rescue 119,909, Script 18,951, Escape 21,316, Usurper 75,798, Dreamless 142,196, Discharge 72,323, Skiff 103,086 |
+| Trade Federation officials | Nute Gunray, Rune Haako, Lott Dod | 7 | 31 | Rescue 119,889, Script 18,951, Escape 21,316, Usurper 75,798, Dreamless 142,196, Discharge 72,323, Skiff 103,086 |
+| Named clone soldiers in the individual checks | Rex, Cody, Appo, Fives | 15 | 23 | Naberrie 27,038, Healing 116,772, Oversight 127,066, Script 17,551, Escape 20,498, Solidarity 14,244, Usurper 76,288, Confession 78,667, Crash 83,930, Dreamless 141,384, Discharge 72,537, Foresight 67,536, Refusal 89,336, Defeat 87,099, Prosthetics 100,111 |
+| Rex and Cody | Rex, Cody | 15 | 23 | Naberrie 27,038, Healing 116,772, Oversight 127,066, Script 17,551, Escape 20,498, Solidarity 14,244, Usurper 76,288, Confession 78,667, Crash 83,930, Dreamless 141,384, Discharge 72,537, Foresight 67,536, Refusal 89,336, Defeat 87,099, Prosthetics 100,111 |
+| Hutts | Jabba, Gardulla | 3 | 35 | Grandmother 138,210, Wiretap 105,609, Dreamless 144,782 |
+| Alliance command and pilots | Ackbar, Dodonna, Wedge | 2 | 36 | Dreamless 147,314, Coma 151,793 |
+| Naboo and its named localities | Naboo, Theed, Varykino, Lake Country | 36 | 2 | Dabi 44,269, Mercy 41,588, Aide 29,904, Conspiracy 37,540, Naberrie 24,286, Mandalore 32,107, King 28,655, Healing 116,266, Rescue 118,113, Grandmother 136,390, Gunship 112,731, Wiretap 104,181, Interrupted 107,390, Oversight 127,560, Broadcast 21,815, Script 17,659, Ossus 132,335, Solidarity 12,320, Usurper 76,370, Confession 80,795, Crash 82,250, Dreamless 142,656, Strike 56,533, Silence 61,548, Purge 65,625, Discharge 73,109, Foresight 67,262, Arrest 52,835, Refusal 91,158, Defeat 85,515, Skiff 101,194, Refuge 138,355, Empress 92,349, Reversal 94,822, Prosthetics 97,263, Coma 151,245 |
+| Mandalore and Sundari | Mandalore, Sundari | 21 | 17 | Dabi 44,091, Mercy 41,410, Aide 30,220, Conspiracy 38,178, Mandalore 32,361, Healing 116,548, Wiretap 104,951, Oversight 129,546, Escape 20,178, Ossus 131,747, Solidarity 13,912, Usurper 76,302, Confession 80,417, Crash 83,930, Dreamless 141,384, Strike 55,949, Silence 61,766, Purge 65,459, Discharge 73,563, Foresight 70,686, Defeat 87,109 |
+| Tatooine and its named localities | Tatooine, Mos Espa, Mos Eisley, Lars homestead | 23 | 15 | Dabi 44,155, Mercy 41,474, Aide 29,734, Conspiracy 37,542, Naberrie 24,304, Mandalore 32,187, King 28,787, Healing 116,276, Rescue 118,009, Grandmother 136,286, Gunship 114,069, Wiretap 104,483, Oversight 127,586, Broadcast 22,067, Script 20,027, Escape 20,542, Ossus 132,375, Crash 84,450, Dreamless 144,786, Foresight 69,818, Refusal 90,630, Empress 93,357, Coma 151,161 |
+| Alderaan and Aldera | Alderaan, Aldera | 18 | 20 | Dabi 45,627, Mercy 42,786, Naberrie 27,632, Grandmother 137,124, Interrupted 109,264, Oversight 129,722, Broadcast 23,899, Script 19,709, Ossus 132,367, Usurper 76,238, Confession 79,407, Dreamless 142,156, Strike 56,401, Arrest 53,041, Survivor 54,748, Reversal 95,108, Prosthetics 97,845, Coma 151,599 |
+| Kamino and Tipoca City | Kamino, Tipoca City | 17 | 21 | Dabi 44,769, Mercy 42,604, Naberrie 25,612, Mandalore 37,297, Rescue 123,679, Interrupted 109,950, Escape 21,438, Solidarity 17,164, Confession 81,287, Crash 83,248, Dreamless 144,308, Strike 56,435, Silence 61,364, Purge 63,927, Discharge 72,219, Defeat 88,131, Empress 92,875 |
+| Takodana and Nymeve Lake | Takodana, Nymeve Lake | 1 | 37 | Dreamless 142,754 |
+| Bespin and Cloud City | Bespin, Cloud City | 4 | 34 | Grandmother 138,204, Oversight 130,678, Dreamless 148,132, Coma 152,325 |
+| Galactic regions | Outer Rim, Mid Rim, Core Worlds | 22 | 16 | Dabi 44,077, Mercy 41,396, Aide 30,084, Conspiracy 38,386, Mandalore 33,531, King 28,757, Healing 116,540, Rescue 121,009, Grandmother 137,476, Wiretap 106,549, Interrupted 109,806, Oversight 127,374, Escape 20,548, Ossus 131,835, Dreamless 144,902, Strike 55,251, Purge 64,277, Discharge 73,719, Refuge 140,114, Empress 93,767, Prosthetics 98,609, Coma 152,117 |
+| Jedi Temple and its facilities | Jedi Temple, Jedi Archives, Council Chamber | 35 | 3 | Dabi 44,109, Mercy 41,428, Aide 29,852, Conspiracy 37,560, Naberrie 24,312, Mandalore 33,455, King 28,659, Healing 116,298, Rescue 118,543, Gunship 113,625, Wiretap 104,159, Interrupted 107,902, Oversight 127,004, Broadcast 21,551, Script 19,477, Escape 20,356, Ossus 132,577, Solidarity 12,306, Usurper 75,940, Confession 78,601, Crash 82,088, Dreamless 141,228, Strike 55,249, Silence 59,210, Purge 62,925, Discharge 72,119, Foresight 66,634, Arrest 53,143, Survivor 53,446, Refusal 88,660, Defeat 84,469, Skiff 101,190, Reversal 95,476, Prosthetics 98,403, Coma 151,263 |
+| Jedi governing bodies | Jedi Council, Jedi High Council | 28 | 10 | Dabi 44,075, Mercy 41,394, Aide 30,474, Conspiracy 37,684, Naberrie 24,310, Mandalore 32,111, King 28,661, Healing 116,278, Rescue 118,557, Interrupted 107,844, Broadcast 21,551, Script 19,045, Escape 20,422, Ossus 132,547, Solidarity 12,308, Usurper 76,786, Dreamless 140,938, Strike 55,191, Silence 59,228, Purge 63,423, Discharge 72,403, Foresight 66,586, Arrest 50,779, Survivor 53,788, Refusal 89,334, Defeat 84,637, Skiff 102,836, Reversal 95,442 |
+| Numbered clone formations | 501st, 332nd, 446th, 729th, 479th | 16 | 22 | Naberrie 27,038, Healing 116,772, Rescue 119,235, Interrupted 110,466, Oversight 127,196, Ossus 132,905, Solidarity 14,238, Usurper 76,302, Confession 80,417, Crash 84,000, Dreamless 141,384, Strike 55,955, Purge 65,459, Discharge 74,089, Defeat 84,471, Skiff 101,192 |
+| Contingency orders 60–70 | Order 60, Order 61, Order 62, Order 63, Order 64, Order 65, Order 66, Order 67, Order 68, Order 69, Order 70 | 23 | 15 | Dabi 44,689, Mercy 42,582, Aide 31,978, Conspiracy 38,226, Naberrie 27,646, Mandalore 37,389, Healing 116,924, Interrupted 110,068, Oversight 129,598, Broadcast 23,331, Script 18,879, Ossus 133,045, Solidarity 14,680, Usurper 75,748, Confession 78,283, Dreamless 141,324, Purge 62,687, Discharge 72,185, Defeat 85,295, Skiff 103,678, Refuge 138,822, Empress 92,333, Prosthetics 100,115 |
+| Contingency orders other than 66 | Order 60, Order 61, Order 62, Order 63, Order 64, Order 65, Order 67, Order 68, Order 69, Order 70 | 2 | 36 | Mercy 42,614, Discharge 72,185 |
+| Separatist institutions and factions | CIS, Separatist Council, Separatist Senate, anti-Dooku, pro-Dooku | 26 | 12 | Dabi 47,177, Aide 30,128, Naberrie 28,116, Mandalore 37,419, Healing 116,540, Rescue 120,589, Wiretap 104,689, Interrupted 109,528, Oversight 126,946, Broadcast 23,355, Script 18,935, Escape 21,280, Usurper 75,614, Confession 80,639, Crash 83,210, Dreamless 142,184, Strike 56,387, Silence 61,308, Purge 63,839, Discharge 72,319, Survivor 54,970, Refusal 92,024, Defeat 88,113, Skiff 101,192, Reversal 95,482, Prosthetics 98,425 |
+| Republic and successor governments | Galactic Republic, Galactic Empire, New Republic, Galactic Union | 24 | 14 | Conspiracy 38,262, Naberrie 28,472, Healing 116,982, Rescue 120,589, Grandmother 137,492, Oversight 126,944, Broadcast 23,407, Escape 21,050, Ossus 133,711, Solidarity 12,308, Usurper 75,614, Confession 79,917, Crash 83,154, Dreamless 141,334, Discharge 72,263, Survivor 53,394, Refusal 90,758, Defeat 88,157, Skiff 103,442, Refuge 138,822, Empress 92,333, Reversal 96,600, Prosthetics 99,921, Coma 151,245 |
+| Rebel movements | Rebel Alliance, Rebel Coalition | 8 | 30 | Grandmother 138,202, Oversight 131,410, Broadcast 23,943, Ossus 134,475, Solidarity 17,482, Dreamless 145,976, Refuge 139,658, Coma 152,417 |
+| Death Stars | Death Star, Death Star II | 7 | 31 | Grandmother 138,204, Oversight 129,792, Ossus 134,747, Dreamless 145,996, Refuge 138,874, Prosthetics 98,997, Coma 151,659 |
+| Tantive corvettes | Tantive III, Tantive IV | 5 | 33 | Grandmother 137,326, Ossus 134,453, Confession 79,297, Dreamless 142,148, Reversal 95,040 |
+| Named vessels in the ship checks | Invisible Hand, Tantive III, Tantive IV, Tribunal, Twilight, Millennium Falcon | 16 | 22 | Grandmother 137,326, Wiretap 105,595, Oversight 130,860, Script 18,401, Escape 20,178, Ossus 131,745, Solidarity 13,868, Usurper 75,614, Confession 78,253, Crash 81,504, Dreamless 142,148, Discharge 72,953, Refuge 139,016, Reversal 95,040, Prosthetics 97,955, Coma 154,035 |
+| Rebel fighter types | X-wing, Y-wing | 2 | 36 | Dreamless 144,340, Refuge 139,072 |
+| Combat droids | MagnaGuard, battle droid | 19 | 19 | Dabi 44,439, Mercy 41,758, Conspiracy 39,346, Naberrie 25,956, Rescue 120,745, Wiretap 104,705, Interrupted 110,364, Oversight 131,366, Broadcast 21,693, Escape 20,688, Usurper 77,294, Confession 80,833, Crash 83,252, Dreamless 141,394, Strike 56,433, Silence 61,360, Purge 65,365, Discharge 72,681, Defeat 88,137 |
+| Armistice and peace terms | surrender, ceasefire, armistice, peace treaty | 30 | 8 | Dabi 45,461, Mercy 42,676, Aide 30,794, Naberrie 28,224, Mandalore 34,431, King 28,777, Healing 117,314, Rescue 123,689, Grandmother 137,396, Wiretap 104,881, Interrupted 107,688, Oversight 131,624, Broadcast 23,345, Script 18,927, Escape 20,656, Usurper 78,058, Confession 81,141, Dreamless 141,230, Strike 55,907, Silence 61,334, Purge 63,839, Discharge 72,371, Foresight 68,900, Arrest 50,831, Survivor 54,834, Refusal 92,030, Defeat 88,121, Skiff 103,546, Reversal 95,990, Coma 152,215 |
+| Clone rights and benefits terminology | Clone Rights Act, citizenship, personhood, pension, housing | 14 | 24 | Dabi 47,603, Aide 31,988, Naberrie 28,442, Mandalore 32,995, Rescue 123,683, Oversight 127,250, Escape 21,446, Confession 81,291, Crash 83,250, Strike 55,773, Silence 61,378, Discharge 73,613, Defeat 88,135, Prosthetics 100,145 |
+| Votes and elections | election, vote of no confidence, veto | 24 | 14 | Dabi 44,797, Aide 32,006, King 29,101, Healing 117,298, Interrupted 109,214, Oversight 127,610, Ossus 133,989, Usurper 76,038, Confession 81,235, Crash 82,380, Dreamless 150,916, Strike 56,399, Silence 60,410, Purge 63,861, Foresight 67,758, Arrest 53,027, Survivor 54,744, Defeat 88,035, Skiff 103,496, Refuge 140,533, Empress 93,441, Reversal 96,918, Prosthetics 100,087, Coma 157,311 |
+| Legal proceedings and confinement | house arrest, trial, acquitted | 19 | 19 | Naberrie 28,644, Healing 116,740, Rescue 120,483, Gunship 115,609, Wiretap 105,679, Oversight 129,314, Broadcast 23,819, Script 18,947, Solidarity 12,308, Usurper 75,806, Crash 83,932, Strike 55,751, Silence 59,020, Purge 62,755, Discharge 72,991, Arrest 50,827, Refusal 89,848, Skiff 102,596, Prosthetics 100,075 |
+| Departure from office or service | expelled, resignation, retirement | 21 | 17 | Dabi 44,863, Mercy 42,862, Aide 30,262, Naberrie 28,490, Healing 116,740, Rescue 118,737, Wiretap 104,275, Interrupted 110,800, Ossus 134,713, Solidarity 12,308, Usurper 76,210, Confession 80,509, Dreamless 143,400, Strike 57,011, Silence 59,322, Discharge 73,453, Foresight 66,762, Refusal 90,492, Skiff 103,808, Empress 94,103, Coma 151,751 |
+| Prophecy, visions and nightmares | prophecy, nightmare, vision | 29 | 9 | Dabi 44,241, Mercy 41,560, Aide 29,954, Conspiracy 39,260, Naberrie 27,888, Mandalore 32,171, Healing 116,330, Interrupted 109,814, Oversight 128,874, Script 17,571, Escape 20,536, Ossus 132,731, Solidarity 13,490, Dreamless 144,798, Strike 55,881, Silence 59,772, Purge 64,391, Discharge 73,789, Foresight 67,140, Arrest 51,107, Survivor 53,396, Refusal 88,972, Defeat 85,093, Skiff 102,372, Refuge 139,526, Empress 92,749, Reversal 95,430, Prosthetics 97,457, Coma 152,817 |
+| Force techniques and manifestations | Force healing, Force lightning, Force push, Force spirit, mind trick | 29 | 9 | Dabi 44,315, Mercy 41,634, Aide 31,622, Conspiracy 39,262, Naberrie 27,398, Mandalore 36,851, Healing 117,270, Rescue 123,373, Grandmother 138,088, Interrupted 111,966, Oversight 127,680, Script 19,807, Escape 21,136, Ossus 135,569, Usurper 77,632, Confession 78,701, Crash 81,996, Dreamless 149,072, Silence 58,992, Purge 62,637, Discharge 72,759, Foresight 69,688, Refusal 88,794, Defeat 85,771, Skiff 101,302, Empress 93,153, Reversal 94,976, Prosthetics 99,867, Coma 151,665 |
+| Named lightsaber forms and styles | Soresu, Vaapad, Makashi, Ataru, Djem So, Shii-Cho, Juyo, Jar’Kai | 16 | 22 | Dabi 44,299, Mercy 41,618, Aide 30,904, Conspiracy 38,791, Mandalore 33,983, Healing 116,286, Rescue 122,943, Interrupted 112,072, Escape 20,246, Ossus 133,149, Dreamless 144,464, Strike 58,633, Purge 62,607, Foresight 71,080, Arrest 50,783, Prosthetics 101,061 |
+| Marriage and celebrations | wedding, marriage, honeymoon | 29 | 9 | Dabi 44,113, Mercy 41,432, Aide 30,290, Mandalore 32,575, Healing 116,758, Rescue 118,345, Gunship 113,243, Wiretap 104,301, Interrupted 107,478, Oversight 127,492, Broadcast 21,839, Script 19,065, Escape 20,422, Ossus 132,659, Solidarity 12,986, Usurper 76,846, Crash 81,834, Dreamless 140,926, Strike 56,953, Silence 61,152, Purge 65,183, Discharge 74,051, Foresight 68,588, Arrest 52,941, Survivor 55,140, Refusal 90,386, Defeat 85,069, Refuge 140,292, Coma 155,721 |
+| Medical care and recovery | hoverchair, prosthetic, bacta, coma | 13 | 25 | Conspiracy 41,063, Healing 116,382, Rescue 118,095, Grandmother 136,372, Gunship 112,889, Wiretap 104,155, Interrupted 108,090, Solidarity 16,808, Crash 81,884, Dreamless 150,608, Strike 57,823, Prosthetics 97,617, Coma 151,147 |
+| Recordings and holograms | hologram, recording | 32 | 6 | Dabi 44,845, Mercy 42,844, Conspiracy 39,142, Naberrie 26,048, Healing 117,232, Rescue 118,121, Grandmother 136,398, Gunship 113,247, Wiretap 104,237, Interrupted 110,156, Oversight 128,992, Broadcast 21,813, Escape 20,864, Ossus 132,815, Solidarity 12,308, Usurper 77,286, Confession 80,007, Crash 82,202, Dreamless 141,328, Strike 55,533, Discharge 72,465, Foresight 66,650, Arrest 52,895, Survivor 54,768, Refusal 88,822, Defeat 87,259, Skiff 102,894, Refuge 138,449, Empress 92,851, Reversal 96,222, Prosthetics 98,625, Coma 152,813 |
+| Covert aliases | Fulcrum, Skyguy, Angel | 5 | 33 | Oversight 128,670, Solidarity 17,356, Usurper 76,584, Confession 80,367, Dreamless 144,016 |
 
 ## Scene finder
 
