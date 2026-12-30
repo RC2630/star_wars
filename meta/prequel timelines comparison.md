@@ -1,6 +1,6 @@
 # Star Wars • The prequel timeline comparison
 
-**38 stories + Canon · 151 plot questions · 338 wording checks**
+**38 stories + Canon · 88 partitions · 58 shared events · 338 wording checks**
 
 ## Codename key
 
@@ -49,8 +49,9 @@
 ## Reading the answers
 
 - The 38 story codenames follow the author’s order of divergence. Canon is a separate baseline through Endor and the early New Republic. It is excluded from wording searches because it has no matching story file.
-- Each plot question assigns each story to one row. Where an ending branches, its row describes both paths. Rescue has Serenno and Scipio endings. Strike has resignation and marriage reform endings. Completed extensions count. Refuge’s unexpanded ideas are separate.
-- Use the last reported state, not an assumed sequel. Shared film events before the split can be inherited. A venue established by the surrounding scene is included. A blank outcome means the text does not settle that question or no listed case applies.
+- Each partition groups the applicable timelines by answer. Large default groups are omitted. Where an ending branches, its row describes both paths. Rescue has Serenno and Scipio endings. Strike has resignation and marriage reform endings. Completed extensions count. Refuge’s unexpanded ideas are separate.
+- Use the last reported state, not an assumed sequel. Shared film events before the split can be inherited. A venue established by the surrounding scene is included. An omitted story has no entry for that question. Its absence alone does not prove that an event never happened.
+- Shared events count stories only. Each event occurs in at least two independently written passages. A story counts once if either completed ending qualifies. The numbers beside the codenames locate relevant scenes in the source. In the interactive edition, select a name to open the passage. Differences only hides these single-answer rows.
 - Wording searches cover the story body and headings, including recollections, plans and alternate endings. They test names or keywords, not whether the person is physically present or an event occurs. Line numbers refer to output(1).md. Case and aliases can affect a match.
 
 ## Contents
@@ -62,6 +63,7 @@
 - [Institutions, commands and battles](#institutions-commands-and-battles)
 - [Decisive fights and named fronts](#decisive-fights-and-named-fronts)
 - [Further character and event queries](#further-character-and-event-queries)
+- [Shared events](#shared-events)
 - [People and droids](#people-and-droids)
 - [Worlds and locations](#worlds-and-locations)
 - [Groups and hardware](#groups-and-hardware)
@@ -132,7 +134,6 @@ Includes the household established at the close when the twins are still infants
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such separation shown | 34 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics |
 | Separated after their mother dies and their father becomes Vader | 3 | Grandmother, Ossus, Canon |
 | Both placed apart for safety while both parents live | 1 | Oversight |
 | Separated while Padmé is comatose and Anakin is Vader | 1 | Coma |
@@ -146,14 +147,12 @@ Includes the household established at the close when the twins are still infants
 | Jobal and Ruwee adopt him. Obi-Wan and Ahsoka teach him later | 1 | Naberrie |
 | Obi-Wan and Satine adopt him | 1 | Mandalore |
 | Naboo palace, then elected monarchy | 1 | King |
-| Ordinary Jedi training precedes the divergence | 32 | Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 
 ### What happens to Shmi in the branches that change or revisit her fate?
 
 | Answer | Count | Timelines |
 |---|---:|---|
 | Death or grave explicitly revisited | 3 | Dabi, Mercy, Mandalore |
-| No separate survival outcome recorded | 31 | Aide, Conspiracy, Naberrie, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma |
 | Freed by King Anakin’s intervention | 1 | King |
 | Saved through Force healing | 1 | Healing |
 | Rescued earlier and treated | 2 | Rescue, Grandmother |
@@ -161,47 +160,12 @@ Includes the household established at the close when the twins are still infants
 
 Other entries do not establish a different survival path.
 
-### Does Anakin miss the birth because he is in a coma?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Crash |
-
-Crash puts Anakin in the coma. Coma puts Padmé in one after delivery.
-
-### Do the twins spend part of childhood aboard the 479th’s flagship?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Rescue |
-
-Scipio ending only. Three years pass after the birth.
-
 ### Does C-3PO actually assist with childbirth?
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such outcome established | 36 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Yes | 2 | Crash, Defeat |
 | Offers help, but both droids leave. Anakin handles delivery with Padmé’s guidance | 1 | Dreamless |
-
-### Do the infant twins go along on the Iridonia rescue?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Discharge |
-
-### Do we see the adult twins reunited with both living biological parents?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 35 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Prosthetics, Canon |
-| Yes | 4 | Oversight, Dreamless, Refuge, Coma |
-
-Includes children raised at home who later reunite after a separation. Coma requires Padmé’s awakening.
 
 ### Which other family outcomes distinguish the branches?
 
@@ -209,7 +173,6 @@ Includes children raised at home who later reunite after a separation. Coma requ
 |---|---:|---|
 | Ahsoka and Lux have Mark and Luna through Kamino | 1 | Dabi |
 | Obi-Wan and Satine have Stella | 1 | Mercy |
-| None of these particular milestones | 32 | Aide, Conspiracy, Mandalore, King, Rescue, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Anakin is Ryoo and Pooja’s uncle | 1 | Naberrie |
 | Ahsoka and Lux adopt war orphans | 1 | Healing |
 | Shmi and Cliegg help raise Luke | 1 | Grandmother |
@@ -240,15 +203,6 @@ Selected family milestones, one per story.
 
 Formal membership and moral alignment are separate. Refusal resigns after taking the Vader name. No clear unchanged ordinary Knight at the close among the surviving intact-Order stories. Rescue grants knighthood immediately before his resignation. Gunship leaves as a Padawan. Crash explicitly rules out expulsion but Padmé says the Jedi will not readmit him.
 
-### Does Anakin explicitly attain Jedi Master rank?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 34 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Silence, Discharge, Foresight, Arrest, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 5 | Script, Escape, Strike, Purge, Survivor |
-
-Both Strike endings follow the promotion. A Padawan calling him Master does not qualify.
-
 ### Does Anakin fall, and when does he turn back?
 
 | Answer | Count | Timelines |
@@ -272,7 +226,6 @@ Fall here means embracing the Vader path. Anger, killing an enemy and even attac
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such confrontation recorded | 21 | Dabi, Mercy, Aide, Naberrie, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Solidarity, Usurper, Crash, Dreamless, Strike, Discharge, Survivor |
 | Fights beside him at a decisive confrontation | 4 | Conspiracy, Mandalore, Confession, Purge |
 | Intervenes on Sidious’s side, costing Mace his life | 11 | Grandmother, Ossus, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Attacks after Sidious dies, loses | 1 | Silence |
@@ -285,7 +238,6 @@ Includes the shared film past for late divergences.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No continuing freelance partnership established | 32 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Confession, Crash, Dreamless, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Covert Alliance operatives with Padmé | 1 | Oversight |
 | Leave together and form a resistance household | 1 | Solidarity |
 | Recurring independent partners | 2 | Usurper, Silence |
@@ -293,7 +245,7 @@ Includes the shared film past for late divergences.
 | Joint action, Anakin remains a Jedi | 1 | Purge |
 | Ahsoka succeeds him, travels independently after service | 1 | Discharge |
 
-The first two rows answer the freelance question. Silence explicitly continues beyond their first mission.
+Recurring independent partners include the resignation ending of Strike. Silence explicitly continues beyond their first mission.
 
 ### What work does Anakin take up outside conventional Jedi service?
 
@@ -343,50 +295,6 @@ Highlights the principal role or sequence, including where the story ends with a
 
 Selected route to disclosure or permission.
 
-### Does Padmé employ Anakin on her staff?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 36 | Dabi, Mercy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 3 | Aide, Conspiracy, Interrupted |
-
-### Does Anakin give up or lose his Jedi post before the main purge crisis?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 31 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Grandmother, Script, Escape, Ossus, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 8 | Healing, Rescue, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Solidarity |
-
-Limited to pre-crisis departures by an actual member, including stories where the purge never follows.
-
-### Does Anakin accept the name Vader yet prevent the Temple massacre personally?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Refusal |
-
-### Does Anakin spend a year recording individual apologies?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Skiff |
-
-### Does Anakin later consider recovering his original limbs?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Coma, Canon |
-| Yes | 1 | Prosthetics |
-
-### Does Anakin lose combat use of the Force and briefly recover it against Sidious?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Refuge |
-
 
 ## Government and war
 
@@ -423,18 +331,14 @@ Defeat has a purge and counterattack without a narrated Imperial proclamation.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No replacement Emperor established | 35 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Refuge, Prosthetics, Coma, Canon |
 | Mas Amedda | 1 | Broadcast |
 | Disputed continuation without a stable successor | 1 | Skiff |
 | Anakin then Padmé | 2 | Empress, Reversal |
-
-The last category covers stories without an Empire as well.
 
 ### Which Imperial loyalists or officials obstruct the transition after his death?
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No distinct post-death obstruction identified | 24 | Dabi, Mercy, Aide, Naberrie, Mandalore, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Oversight, Script, Escape, Solidarity, Usurper, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refuge |
 | Moffs and military governors resist civilian rule | 1 | Conspiracy |
 | Imperial holdouts continue after Endor | 5 | Grandmother, Ossus, Dreamless, Coma, Canon |
 | Amedda as Emperor with Dooku and Grievous for two more years | 1 | Broadcast |
@@ -486,7 +390,6 @@ Raxus Secundus as a seat of government and Coruscant as a capital do not identif
 | Answer | Count | Timelines |
 |---|---:|---|
 | Padmé and Mina Bonteri draft terms | 1 | Dabi |
-| No pairing specified here | 33 | Mercy, Aide, Conspiracy, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Bail and CIS delegates | 1 | Naberrie |
 | Bail and Yoda opposite Gunray and Grievous | 1 | Rescue |
 | Bail and Gunray | 1 | Usurper |
@@ -520,7 +423,6 @@ Includes coexistence where recognition is summarized.
 |---|---:|---|
 | Recognition, personhood or citizenship enacted | 14 | Dabi, Aide, Naberrie, Mandalore, Rescue, Interrupted, Escape, Confession, Crash, Strike, Silence, Purge, Defeat, Prosthetics |
 | Kaminoan countermeasure halts violence | 1 | Mercy |
-| No separate grant recorded here | 22 | Conspiracy, King, Healing, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Ossus, Solidarity, Usurper, Dreamless, Foresight, Arrest, Survivor, Refusal, Refuge, Empress, Reversal, Coma, Canon |
 | Mass civilian discharge, benefits and roughly 80% voluntary return | 1 | Discharge |
 | Medical liberation explicitly addressed | 1 | Skiff |
 
@@ -533,7 +435,6 @@ This groups by the strongest reported intervention here. A silent entry does not
 | Still able to clone children through a bargain | 1 | Dabi |
 | Site of the countermeasure | 1 | Mercy |
 | Shutdown or end of military production | 12 | Aide, Naberrie, Mandalore, Rescue, Interrupted, Escape, Confession, Crash, Strike, Silence, Purge, Defeat |
-| Closure not established here | 23 | Conspiracy, King, Healing, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Ossus, Solidarity, Usurper, Dreamless, Discharge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Reversal, Prosthetics, Coma |
 | Bombardment ordered, Padmé objects and Anakin turns against Sidious | 1 | Empress |
 | Empire shuts down Tipoca City | 1 | Canon |
 
@@ -544,69 +445,12 @@ A chip treatment program alone does not imply closure.
 | Answer | Count | Timelines |
 |---|---:|---|
 | Shutdown of military foundries | 4 | Dabi, Strike, Silence, Purge |
-| No separate industrial outcome identified | 23 | Mercy, Aide, Conspiracy, Mandalore, King, Healing, Grandmother, Gunship, Oversight, Broadcast, Script, Ossus, Solidarity, Dreamless, Foresight, Arrest, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma |
 | Reduced production or civilian conversion | 9 | Naberrie, Rescue, Interrupted, Escape, Confession, Crash, Discharge, Survivor, Defeat |
 | Abandoned factories exploited by Jabba | 1 | Wiretap |
 | CIS expands production, Republic fields its own droids | 1 | Usurper |
 | Droid armies shut down | 1 | Canon |
 
 See the text index for wording about factories and civilian droids.
-
-### Does the Senate replace Palpatine before he gives Order 66?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 37 | Dabi, Mercy, Aide, Conspiracy, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 2 | Naberrie, Interrupted |
-
-### Do Republic and CIS forces cooperate against Maul after peace?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Purge |
-
-### Does a treaty force an immediate democratic election in the CIS?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| Yes | 1 | Dabi |
-| No such outcome established | 38 | Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-
-### Does the Republic formally create a non-Jedi generalship for Anakin?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Rescue |
-
-### Are senators permanently paired with Jedi generals?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Oversight |
-
-### Does the war end with the Separatist Council under arrest rather than massacred?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 37 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 2 | Script, Discharge |
-
-### Does Padmé take the Imperial throne to dismantle it?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 37 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Prosthetics, Coma, Canon |
-| Yes | 2 | Empress, Reversal |
-
-### Does Padmé challenge Mon Mothma over demilitarization and win?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Canon |
-| Yes | 1 | Coma |
 
 
 ## Characters and weapons
@@ -673,7 +517,6 @@ The early split stories are left open when the text never resolves his fate. Bro
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No individual fate established | 23 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Gunship, Wiretap, Interrupted, Broadcast, Solidarity, Confession, Crash, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat |
 | Treaty signatory in both endings | 1 | Rescue |
 | Killed in Vader’s Mustafar massacre, shown or inherited | 9 | Grandmother, Ossus, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Killed by Sidious or under his personal attack on Mustafar | 2 | Oversight, Dreamless |
@@ -713,7 +556,6 @@ The named capture, trial and imprisonment cases are not all convictions. No conf
 | Answer | Count | Timelines |
 |---|---:|---|
 | Ahsoka defeats Pre Vizsla in her wedding dress | 1 | Dabi |
-| No transfer narrated | 32 | Mercy, Aide, Conspiracy, Naberrie, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma |
 | Anakin defeats Maul | 1 | Mandalore |
 | Obi-Wan defeats Maul and keeps it | 1 | Healing |
 | Obi-Wan defeats Maul, later gives it to Bo-Katan | 1 | Ossus |
@@ -748,7 +590,6 @@ Arrest ends with Mace back on the Council.
 | Answer | Count | Timelines |
 |---|---:|---|
 | Mandalore or Satine central to his continuing life | 7 | Dabi, Mercy, Aide, Conspiracy, Mandalore, Healing, Escape |
-| No further death or exceptional endpoint classified | 20 | Naberrie, King, Rescue, Gunship, Wiretap, Interrupted, Broadcast, Script, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat |
 | Vader kills him in Imperial era | 3 | Grandmother, Coma, Canon |
 | Virex kills him on first Death Star | 1 | Oversight |
 | Survives into Luke’s adult years with Satine | 1 | Ossus |
@@ -766,7 +607,6 @@ Other stories generally end earlier. No projected lifespan is assigned.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| Other or unstated | 22 | Dabi, Aide, Naberrie, Mandalore, King, Rescue, Gunship, Wiretap, Script, Escape, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Arrest, Survivor, Refusal, Empress, Prosthetics |
 | Defeats Sidious with Mace | 1 | Mercy |
 | One of the four attackers against the Emperor | 1 | Conspiracy |
 | Supports decentralized enclaves | 1 | Healing |
@@ -786,7 +626,6 @@ Selected last action or outcome, not a claim that every other Yoda is alive fore
 | Answer | Count | Timelines |
 |---|---:|---|
 | Dabi, Lux, Darksaber, Kamino and Hutt missions | 1 | Dabi |
-| Other role or no final career given | 21 | Mercy, Aide, Conspiracy, Mandalore, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Script, Escape, Ossus, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Coma |
 | Knighted after fighting with Anakin and Obi-Wan | 1 | Naberrie |
 | Moves to Raxus with Lux and adopts children | 1 | Healing |
 | Alliance covert work | 2 | Oversight, Broadcast |
@@ -808,7 +647,6 @@ Selected last action or outcome, not a claim that every other Yoda is alive fore
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No separate endpoint assigned | 30 | Dabi, Mercy, Aide, Conspiracy, Mandalore, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Solidarity, Crash, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma |
 | Apologizes with Cody | 1 | Naberrie |
 | Testimony against Imperial account | 1 | Healing |
 | Covert allies, lives to see family reunion era | 1 | Oversight |
@@ -825,7 +663,6 @@ Selected last action or outcome, not a claim that every other Yoda is alive fore
 | Helps found a new home for the Dabi | 1 | Dabi |
 | Lingering weakness, governs and has Stella | 1 | Mercy |
 | Rules beside Obi-Wan | 2 | Aide, Conspiracy |
-| No alternative endpoint assigned | 30 | Naberrie, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma |
 | Adopts Anakin with Obi-Wan | 1 | Mandalore |
 | Hoverchair, then healed by Obi-Wan | 1 | Healing |
 | Marriage exception and Obi-Wan’s Mandalore posting | 1 | Escape |
@@ -836,7 +673,6 @@ Selected last action or outcome, not a claim that every other Yoda is alive fore
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No comparable named successor assigned | 24 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Script, Escape, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor |
 | Anakin accepts Vader identity, however briefly | 10 | Grandmother, Ossus, Refusal, Defeat, Skiff, Empress, Reversal, Prosthetics, Coma, Canon |
 | Darth Virex | 2 | Oversight, Dreamless |
 | Dooku and Grievous serve openly | 1 | Broadcast |
@@ -847,7 +683,6 @@ Selected last action or outcome, not a claim that every other Yoda is alive fore
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No Virex plot | 36 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Prosthetics, Coma, Canon |
 | Kills Obi-Wan, later reported dead | 1 | Oversight |
 | Killed in the Cloud City trap | 1 | Dreamless |
 | Kills Obi-Wan, later disarmed by Luke and killed by Anakin | 1 | Refuge |
@@ -858,7 +693,6 @@ Selected last action or outcome, not a claim that every other Yoda is alive fore
 |---|---:|---|
 | Lives to the purge and dies shielding civilians | 1 | Dabi |
 | Killed by Maul on Mandalore | 1 | Mercy |
-| No such Dabi founding split | 37 | Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 
 ### Which outcome does Padmé reach in government?
 
@@ -897,7 +731,6 @@ Includes the inherited purge in late divergences.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No separate authority test | 34 | Dabi, Aide, Conspiracy, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Scientist activates competing command | 1 | Mercy |
 | Former Chancellor succeeds after removal | 2 | Naberrie, Interrupted |
 | Enemy with comlink refused | 1 | Usurper |
@@ -911,7 +744,6 @@ These are observed cases. They do not prove that Bail can activate a chip in Usu
 |---|---:|---|
 | Mass neutralization, removal or medical program | 11 | Dabi, Aide, Naberrie, Mandalore, Interrupted, Escape, Confession, Purge, Discharge, Defeat, Skiff |
 | Countercommand blocks hostility | 1 | Mercy |
-| No general remedy established here | 23 | Conspiracy, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Broadcast, Script, Ossus, Solidarity, Crash, Strike, Silence, Foresight, Arrest, Survivor, Refusal, Refuge, Empress, Reversal, Prosthetics, Coma |
 | Rex individually freed in escape | 3 | Oversight, Dreamless, Canon |
 | Rejected command, no general removal documented | 1 | Usurper |
 
@@ -951,7 +783,6 @@ These are observed cases. They do not prove that Bail can activate a chip in Usu
 |---|---:|---|
 | Persists separately | 1 | Dabi |
 | Rejoins as a branch of the Jedi | 1 | Mercy |
-| No Dabi Order storyline | 36 | Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Founded after purge as a loose movement, dissolves after influencing Jedi reforms | 1 | Healing |
 
 ### How does Jedi marriage policy change?
@@ -959,7 +790,6 @@ These are observed cases. They do not prove that Bail can activate a chip in Usu
 | Answer | Count | Timelines |
 |---|---:|---|
 | Dabi alternative or integration | 2 | Dabi, Mercy |
-| No comparable explicit ruling classified | 27 | Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Grandmother, Gunship, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Silence, Discharge, Foresight, Arrest, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | General change | 1 | Healing |
 | Marriage forces departure or expulsion | 4 | Wiretap, Interrupted, Oversight, Broadcast |
 | Specific marriage permitted or openly retained | 4 | Script, Escape, Purge, Survivor |
@@ -1008,7 +838,6 @@ Shared film events are used only for branches preserving Knightfall. In Defeat, 
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No comparable scene classified | 25 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Solidarity, Usurper, Crash, Dreamless, Strike, Silence, Discharge, Foresight, Arrest, Survivor |
 | Guards rally around the children and Shaak Ti coordinates evacuation | 1 | Healing |
 | Vader reaches victims | 9 | Grandmother, Ossus, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Younglings evacuated before second assault | 1 | Confession |
@@ -1021,7 +850,6 @@ Shared film events are used only for branches preserving Knightfall. In Defeat, 
 | Answer | Count | Timelines |
 |---|---:|---|
 | Dabi center on Mandalore | 2 | Dabi, Mercy |
-| No separate new center identified | 28 | Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Usurper, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Empress, Reversal, Coma, Canon |
 | Dagobah refuge, then decentralized enclaves with Coruscant reopened | 1 | Healing |
 | Ossus | 1 | Ossus |
 | Varykino household trains next generation | 1 | Solidarity |
@@ -1035,7 +863,6 @@ Shared film events are used only for branches preserving Knightfall. In Defeat, 
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No 479th command plot | 37 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Anakin through Senate authorization outside the Jedi | 1 | Rescue |
 | Anakin fills a vacancy after Order 66 | 1 | Interrupted |
 
@@ -1043,7 +870,6 @@ Shared film events are used only for branches preserving Knightfall. In Defeat, 
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such command change classified | 27 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Solidarity, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal |
 | Vader leads the assault instead | 10 | Grandmother, Ossus, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Anakin and Ahsoka share command | 1 | Usurper |
 | Ahsoka succeeds him as general | 1 | Discharge |
@@ -1052,126 +878,11 @@ Shared film events are used only for branches preserving Knightfall. In Defeat, 
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No separate rescue variant assigned | 34 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Ossus, Solidarity, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Anakin kills both Sith, Grievous dies with ship | 1 | Script |
 | Recording catches Palpatine executing Dooku | 1 | Escape |
 | Dooku kills captive Sidious, fails to order the purge and takes control of the war | 1 | Usurper |
 | Dooku reveals the truth, loses lightning exchange | 1 | Confession |
 | Crash kills Palpatine and puts both Jedi into comas | 1 | Crash |
-
-### Does a second CIS offensive reach Coruscant after the Invisible Hand battle?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Usurper |
-
-Interrupted also depicts a Separatist invasion, without identifying it as a repeat of the film rescue.
-
-### Does the Republic deploy its own mass-produced battle droids?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Usurper |
-
-### Do anti-Dooku Separatists fight beside Republic forces?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Interrupted |
-
-### Is the Separatist Council captured alive on Mustafar?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Discharge |
-
-### Does Anakin or another protagonist edit the future via a screenplay?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Script |
-
-### Is there a formal Jedi splinter order founded before the Naboo crisis?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| Yes | 2 | Dabi, Mercy |
-| No such outcome established | 37 | Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-
-### Do discharged clones return as paid volunteers?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Discharge |
-
-### Do Luke and Leia jointly fight Maul with Ahsoka?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Solidarity |
-
-### Are the children trained at home by both Anakin and Yoda?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Foresight |
-
-### Does Obi-Wan fight Maul on Ossus?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Ossus |
-
-### Does a Gungan intervention help save Sundari?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Mandalore |
-
-### Is Tatooine liberated from the Hutts by a teenage monarch?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | King |
-
-### Does a criminal inherit or exploit abandoned droid foundries?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Wiretap |
-
-### Does indisputable footage show Palpatine executing Dooku?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Escape |
-
-### Is the Temple bombing the immediate reason for Anakin and Ahsoka’s joint departure?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Solidarity |
-
-### Does a recorded arrest or confrontation help prove the case against Sidious?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 36 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 3 | Healing, Rescue, Escape |
 
 
 ## Decisive fights and named fronts
@@ -1266,7 +977,6 @@ Named fronts and military actions in the story, including the divergence scene, 
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No additional conventional campaign singled out | 28 | Dabi, Aide, Conspiracy, King, Healing, Grandmother, Gunship, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Crash, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Mandalore liberation, then Maul attacks Polis Massa | 1 | Mercy |
 | Saleucami air support and Lola Sayu betrayal | 1 | Naberrie |
 | Sundari with Gungan intervention | 1 | Mandalore |
@@ -1285,7 +995,6 @@ Additional means a different operation or role, not necessarily the world’s fi
 | Answer | Count | Timelines |
 |---|---:|---|
 | Alderaan ballroom before Geonosis, Hutt operations later | 1 | Dabi |
-| No specific exclusion highlighted | 26 | Mercy, Aide, Naberrie, Mandalore, Healing, Rescue, Gunship, Wiretap, Interrupted, Oversight, Script, Usurper, Confession, Crash, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Coma, Canon |
 | Mandalore battle with Dooku after Empire declared | 1 | Conspiracy |
 | Tatooine liberation before the war | 1 | King |
 | Tatooine farm confrontation in Imperial era | 1 | Grandmother |
@@ -1303,7 +1012,6 @@ Additional means a different operation or role, not necessarily the world’s fi
 | Answer | Count | Timelines |
 |---|---:|---|
 | Satine governs | 7 | Dabi, Mercy, Aide, Conspiracy, Mandalore, Healing, Escape |
-| Control not classified | 28 | Naberrie, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Solidarity, Confession, Crash, Dreamless, Strike, Purge, Discharge, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Bo-Katan | 3 | Ossus, Usurper, Foresight |
 | Bo-Katan among leaders | 1 | Silence |
 
@@ -1311,98 +1019,11 @@ Additional means a different operation or role, not necessarily the world’s fi
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No Mustafar disposition confirmed | 27 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Solidarity, Usurper, Confession, Crash, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat |
 | Killed by Vader before or during the divergence | 9 | Grandmother, Ossus, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Killed by Palpatine | 2 | Oversight, Dreamless |
 | Captured by Republic | 1 | Discharge |
 
 Script also sends the leaders to prison, but does not specify a Mustafar raid.
-
-### Does Sidious personally lead a second assault on the Temple?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 37 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 2 | Confession, Defeat |
-
-### Is the Temple empty by the time Sidious’s fresh legions arrive?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Defeat |
-
-### Do Luke and Leia train on Ossus and help liberate Mandalore?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Ossus |
-
-### Does the Empire fight for another two years under Mas Amedda?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Broadcast |
-
-### Is a nonviolent order imposed on the clones through an engineered countercommand?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Mercy |
-
-### Does the Jedi Council hear testimony about several members’ attachments?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Strike |
-
-Reform ending. Ahsoka and Lux have separated. Ventress is dead when Quinlan speaks.
-
-### Does the losing Temple attacker become part of the team that ultimately kills Sidious?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Defeat |
-
-### Does Anakin serve as Emperor before Padmé takes over?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 37 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Prosthetics, Coma, Canon |
-| Yes | 2 | Empress, Reversal |
-
-### Is there a Galactic Council with no Chancellor?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Refuge |
-
-### Does Padmé challenge an order to destroy Tipoca City?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Empress |
-
-### Does Maul’s disclosure follow Obi-Wan sparing him?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Mercy |
-
-### Do Amedda and Tarkin die in the Senate succession confrontation?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Prosthetics, Coma, Canon |
-| Yes | 1 | Reversal |
 
 
 ## Further character and event queries
@@ -1426,7 +1047,6 @@ In Solidarity Mace escapes the office but dies later inside the Temple.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No particular vacancy highlighted | 33 | Dabi, Mercy, Aide, Conspiracy, Naberrie, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Silence, Discharge, Foresight, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Temporarily six seats | 1 | Mandalore |
 | Depa takes Anakin’s place in resignation ending | 1 | Strike |
 | Three seats still empty after the emergency appointments | 1 | Purge |
@@ -1440,7 +1060,6 @@ Snapshots at specific points in reconstruction.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No comparable proceeding selected | 31 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Silence, Purge, Discharge, Defeat, Refuge, Empress, Prosthetics, Coma, Canon |
 | Amedda demands surrender after killing Emperor | 1 | Broadcast |
 | Senate investigation of Chancellor killing, corroboration | 2 | Strike, Survivor |
 | Arrested by Mace, expelled | 1 | Foresight |
@@ -1453,7 +1072,6 @@ Snapshots at specific points in reconstruction.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No injury from this set | 28 | Dabi, Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Grandmother, Wiretap, Oversight, Broadcast, Script, Escape, Ossus, Usurper, Dreamless, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Refuge, Empress, Reversal, Canon |
 | Satine left with lasting weakness | 1 | Mercy |
 | Satine in hoverchair until healing | 1 | Healing |
 | Padmé nearly killed in gunship fall | 1 | Gunship |
@@ -1472,7 +1090,6 @@ Selected plot-changing injuries, not a complete casualty list.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| Not classified or no twins | 30 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Usurper, Confession, Crash, Strike, Purge, Discharge, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Coma |
 | Family and Jedi discuss nontraditional training | 1 | Healing |
 | Obi-Wan trains Luke, Luke takes Leia as student | 1 | Ossus |
 | Ahsoka reaches Knight level with both | 1 | Solidarity |
@@ -1489,7 +1106,6 @@ Confirmed instruction is separated from proposals.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No matching testimony identified | 35 | Dabi, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Confession, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Dying confession identifies Sidious | 1 | Mercy |
 | Renounces Sith during hearings | 1 | Wiretap |
 | Senate testimony names Palpatine | 1 | Usurper |
@@ -1500,7 +1116,6 @@ Confirmed instruction is separated from proposals.
 | Answer | Count | Timelines |
 |---|---:|---|
 | Mina and Padmé negotiate, moderate replaces hardliner | 1 | Dabi |
-| Individual CIS leadership left open | 31 | Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Ossus, Solidarity, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Gunray and Grievous sign | 1 | Rescue |
 | Anti-Dooku Raxus faction | 1 | Interrupted |
 | Gunray advocates peace after Grievous falls | 1 | Escape |
@@ -1515,7 +1130,6 @@ CIS side only.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such definition | 37 | Dabi, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Freezes aggressive action in affected clones | 1 | Mercy |
 | Dance and clean armor in the contingency list | 1 | Discharge |
 
@@ -1525,7 +1139,6 @@ Different definitions. In Discharge the list also covers destruction of nearby s
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| Other formation or no distinctive deployment selected | 32 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Broadcast, Script, Escape, Ossus, Solidarity, Confession, Crash, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | 479th serves under Anakin | 2 | Rescue, Interrupted |
 | 332nd deploys with Ahsoka, Rex, Anakin and Padmé | 1 | Oversight |
 | 501st redirected to save the Temple | 1 | Usurper |
@@ -1540,7 +1153,6 @@ Selected alternative deployments.
 | Answer | Count | Timelines |
 |---|---:|---|
 | Lux and cloned children | 1 | Dabi |
-| Other or no endpoint supplied | 29 | Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Crash, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Lux and adopted children | 1 | Healing |
 | Rex and other covert allies | 2 | Oversight, Dreamless |
 | Anakin and twins in exile | 1 | Solidarity |
@@ -1552,7 +1164,6 @@ Selected alternative deployments.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| Other or not classified | 29 | Dabi, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Solidarity, Confession, Crash, Dreamless, Strike, Silence, Purge, Arrest, Survivor, Refusal, Defeat, Refuge, Prosthetics, Coma |
 | Bail precedes Padmé as Chancellor | 1 | Mercy |
 | Bail helps restore Republic, Padmé resigns later | 3 | Rescue, Foresight, Skiff |
 | Bail and Breha raise Leia and die on Alderaan | 2 | Oversight, Canon |
@@ -1565,7 +1176,6 @@ Selected alternative deployments.
 | Answer | Count | Timelines |
 |---|---:|---|
 | Ahsoka kills five Hutt leaders for Kamino | 1 | Dabi |
-| No such outcome | 34 | Mercy, Aide, Conspiracy, Naberrie, Mandalore, Healing, Rescue, Grandmother, Gunship, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Reversal, Prosthetics, Coma, Canon |
 | Anakin helps liberate Tatooine | 1 | King |
 | Anakin and Padmé bring Jabba to justice after meeting Han and Chewie | 1 | Wiretap |
 | Hutts cooperate on chip solution | 1 | Discharge |
@@ -1593,7 +1203,6 @@ Selected alternative deployments.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| Other or no permanent home established | 21 | Dabi, Mercy, Aide, King, Healing, Gunship, Interrupted, Oversight, Script, Escape, Usurper, Strike, Silence, Purge, Discharge, Arrest, Survivor, Refusal, Defeat, Coma, Canon |
 | Mandalorian palace | 2 | Conspiracy, Mandalore |
 | Theed with extended family | 2 | Naberrie, Wiretap |
 | Varykino family retirement or recovery | 9 | Rescue, Broadcast, Confession, Crash, Foresight, Skiff, Empress, Reversal, Prosthetics |
@@ -1605,123 +1214,10 @@ Selected alternative deployments.
 
 Selected settings.
 
-### Are Luke and Leia formally described as reaching Knight level under Ahsoka?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Solidarity |
-
-### Is Anakin knighted immediately before his resignation?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Rescue |
-
-### Does Ahsoka infiltrate Temple archives looking for forbidden knowledge about creating life?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| Yes | 1 | Dabi |
-| No such outcome established | 38 | Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-
-### Is ownership of the Darksaber resolved by a card game?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Purge |
-
-### Does Luke bring Vader’s body back to be buried with family?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Grandmother |
-
-### Does a Maul attack take place at Breha’s Alderaan celebration?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| Yes | 1 | Dabi |
-| No such outcome established | 38 | Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-
-### Does the Naboo insurgency turn its hidden home into a museum?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Refuge |
-
-### Is Obi-Wan killed by Dooku after Dooku was publicly declared dead?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Solidarity |
-
-### Does Grievous personally help kill the Emperor?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Confession |
-
-### Do Anakin and Padmé face Grievous on Malastare before leaving together?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Wiretap |
-
-### Does a recording of Mace’s confrontation with Palpatine become evidence?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 36 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 3 | Healing, Rescue, Escape |
-
-### Does Padmé become Chancellor while Anakin takes primary responsibility for the infants during the war?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Discharge |
-
-### Does former Emperor Anakin take field assignments while Padmé governs?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Empress |
-
-### Does the Emperor personally try recruiting Anakin at Varykino and die there?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Broadcast |
-
-### Do negotiations produce a mutual defense arrangement with the CIS?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Escape |
-
-### Are Anakin and Padmé together in the Alliance under the aliases Skyguy and Angel?
-
-| Answer | Count | Timelines |
-|---|---:|---|
-| No such outcome established | 38 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
-| Yes | 1 | Oversight |
-
 ### What happens to Mas Amedda personally?
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such episode established | 29 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Script, Escape, Ossus, Solidarity, Usurper, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Survivor, Refuge, Empress, Coma |
 | Emperor, signs surrender | 1 | Broadcast |
 | Accepts unconditional surrender with Tarkin present | 1 | Confession |
 | Stops obstructing Bail’s election under threat of arrest | 1 | Crash |
@@ -1736,7 +1232,6 @@ Selected settings.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such episode established | 31 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refuge, Empress, Coma |
 | Capitulates alongside Amedda | 1 | Confession |
 | Stops contesting the vote after a warning | 1 | Crash |
 | Helps prosecute Anakin | 1 | Refusal |
@@ -1749,7 +1244,6 @@ Selected settings.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No separate casualty group indexed | 32 | Dabi, Mercy, Conspiracy, Naberrie, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Escape, Ossus, Usurper, Confession, Crash, Strike, Silence, Discharge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Across the galaxy, roughly a third of the Order | 1 | Aide |
 | Ki-Adi-Mundi and Plo among the dead, Council temporarily reduced to six | 1 | Mandalore |
 | Field commanders during purge and Kit on Serenno | 1 | Interrupted |
@@ -1762,7 +1256,6 @@ Selected settings.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such episode established | 34 | Dabi, Mercy, Aide, Conspiracy, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Oversight, Broadcast, Script, Ossus, Solidarity, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Fisto, Kolar and Tiin kill Grievous in parallel with Anakin’s fight | 1 | Naberrie |
 | Padmé covers his escape on Malastare | 1 | Wiretap |
 | Padmé evacuates him from Serenno, four Masters and clones later kill Grievous | 1 | Interrupted |
@@ -1773,7 +1266,6 @@ Selected settings.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| Timing not counted here | 24 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Gunship, Interrupted, Broadcast, Script, Escape, Solidarity, Crash, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Empress, Reversal |
 | Scipio ending only. Twins are three before Dooku dies | 1 | Rescue |
 | Later war against the Empire takes place during their lives | 8 | Grandmother, Oversight, Ossus, Dreamless, Refuge, Prosthetics, Coma, Canon |
 | Twins born during the final war period or its last year | 3 | Wiretap, Usurper, Discharge |
@@ -1786,7 +1278,6 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No corresponding reversal indexed | 36 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Still on the same side as the 501st, but defending the Temple | 1 | Usurper |
 | Appo’s force turns on Anakin on Travyx Prime | 1 | Dreamless |
 | He first leads the attacking legion and then turns against Sidious | 1 | Defeat |
@@ -1795,7 +1286,6 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No distinct voluntary-service arrangement indexed | 33 | Dabi, Mercy, Conspiracy, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Oversight, Broadcast, Script, Ossus, Solidarity, Confession, Crash, Dreamless, Strike, Silence, Purge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Compensation, legal protection and self-determination | 1 | Aide |
 | Choice of continued military service or civilian life | 3 | Naberrie, Interrupted, Escape |
 | Intact army continues war after rejecting Dooku | 1 | Usurper |
@@ -1805,7 +1295,6 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such episode established | 37 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Anakin heals Shmi. Obi-Wan later restores Satine’s mobility | 1 | Healing |
 | Anakin senses the infant’s position and assists the delivery after the droids leave | 1 | Dreamless |
 
@@ -1813,7 +1302,6 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No comparable joint fight selected | 36 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Bo-Katan recruits them for Mandalore | 1 | Ossus |
 | Ahsoka and twins confront Maul | 1 | Solidarity |
 | Virex on Cloud City, then Sidious with Anakin | 1 | Dreamless |
@@ -1822,7 +1310,6 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such follow-up selected | 33 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Wiretap, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Purge, Discharge, Arrest, Survivor, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Yoda permits a new lightsaber and the Council asks Anakin to observe Palpatine | 1 | Gunship |
 | Former Jedi returns to military command after Temple losses | 1 | Interrupted |
 | Limited archives access for visions and healing | 1 | Oversight |
@@ -1834,7 +1321,6 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No comparable Shmi survival path documented | 36 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Empress, Reversal, Prosthetics, Coma, Canon |
 | Shmi survives through healing | 1 | Healing |
 | Surviving Shmi joins the family after the war | 1 | Rescue |
 | Shmi helps raise Luke and later meets Leia at the homestead | 1 | Grandmother |
@@ -1843,7 +1329,6 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No such Imperial succession | 37 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Grandmother, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Ossus, Solidarity, Usurper, Confession, Crash, Dreamless, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Refuge, Prosthetics, Coma, Canon |
 | Anakin transfers the office of Emperor to her | 1 | Empress |
 | Padmé explicitly becomes Empress | 1 | Reversal |
 
@@ -1851,12 +1336,74 @@ Distinguishes later fighting against the Empire from the Clone Wars.
 
 | Answer | Count | Timelines |
 |---|---:|---|
-| No corresponding rescue or showdown | 33 | Dabi, Mercy, Aide, Conspiracy, Naberrie, Mandalore, King, Healing, Rescue, Gunship, Wiretap, Interrupted, Oversight, Broadcast, Script, Escape, Solidarity, Usurper, Confession, Crash, Strike, Silence, Purge, Discharge, Foresight, Arrest, Survivor, Refusal, Defeat, Skiff, Empress, Reversal, Prosthetics |
 | Anakin dies after saving Luke | 3 | Grandmother, Ossus, Canon |
 | Anakin and both twins survive their coordinated victory | 1 | Dreamless |
 | Anakin survives pushing Sidious into the shaft | 1 | Refuge |
 | Anakin survives the Endor lightning | 1 | Coma |
 
+
+## Shared events
+
+| In which timelines… | Count | Stories and source lines |
+|---|---:|---|
+| In which timelines does Obi-Wan take Ahsoka as his Padawan? | 3 | Naberrie 27,034, Rescue 122,833, Interrupted 108,996 |
+| In which timelines does Padmé employ Anakin as an aide or staff member? | 3 | Aide 30,056, Conspiracy 37,872, Interrupted 108,468 |
+| In which timelines does Anakin leave or lose his Jedi post before the main purge crisis? | 8 | Healing 116,750, Rescue 118,737, Gunship 112,615, Wiretap 104,279, Interrupted 107,926, Oversight 129,452, Broadcast 22,225, Solidarity 12,796 |
+| In which timelines does R2’s recording expose Anakin and Padmé’s wedding? | 2 | Wiretap 104,233, Broadcast 21,839 |
+| In which timelines does Anakin explicitly attain the rank of Jedi Master? | 5 | Script 19,699, Escape 21,476, Strike 56,185, Purge 65,293, Survivor 55,158 |
+| In which timelines does Depa Billaba fill a Council vacancy during reconstruction? | 2 | Strike 58,049, Survivor 54,920 |
+| In which timelines do the Jedi lift the general ban on marriage in at least one ending? | 2 | Healing 117,798, Strike 58,531 |
+| In which timelines do Anakin and Ahsoka become recurring freelance partners, including Strike’s resignation ending? | 3 | Usurper 78,224, Strike 57,389, Silence 62,022 |
+| In which timelines do Ahsoka and Lux raise children together? | 2 | Dabi 50,376, Healing 117,900 |
+| In which timelines does Ahsoka work for the rebellion under the name Fulcrum? | 2 | Oversight 131,436, Solidarity 17,356 |
+| In which timelines does Anakin command the 479th Division after leaving the Jedi? | 2 | Rescue 119,235, Interrupted 110,556 |
+| In which timelines does Padmé rescue Anakin from Grievous? | 2 | Wiretap 104,789, Interrupted 111,386 |
+| In which timelines does a spinal injury leave Anakin unable to walk, even temporarily? | 2 | Solidarity 16,984, Confession 79,451 |
+| In which timelines is Anakin placed under house arrest after helping bring down Palpatine? | 3 | Strike 55,805, Refusal 91,598, Skiff 102,596 |
+| In which timelines does Shmi survive the Tusken camp? | 3 | Healing 116,410, Rescue 126,683, Grandmother 138,288 |
+| In which timelines are Luke and Leia raised apart while both biological parents live? | 2 | Oversight 129,714, Coma 151,639 |
+| In which timelines do the adult twins reunite with both living biological parents? | 4 | Oversight 131,416, Dreamless 151,080, Refuge 140,474, Coma 154,745 |
+| In which timelines does Luke help establish a new Jedi school or Order away from Coruscant? | 3 | Ossus 136,269, Dreamless 150,786, Refuge 140,210 |
+| In which timelines do the twins fight together against Maul or another dark-side opponent? | 2 | Solidarity 17,422, Dreamless 148,776 |
+| In which timelines does Satine survive severe injuries that require prolonged recovery? | 2 | Mercy 42,126, Healing 116,688 |
+| In which timelines does Obi-Wan take the Darksaber from Maul? | 2 | Healing 117,826, Ossus 133,221 |
+| In which timelines does Ahsoka become the owner of the Darksaber? | 3 | Dabi 47,969, Silence 62,004, Purge 66,385 |
+| In which timelines does Maul explicitly identify Palpatine as Sidious in a confession or Senate testimony? | 2 | Mercy 42,348, Usurper 76,350 |
+| In which timelines does Maul escape custody and die in a later confrontation? | 3 | Healing 116,950, Strike 56,523, Silence 61,768 |
+| In which timelines does Ahsoka fight in the encounter that kills Maul? | 4 | Solidarity 17,430, Strike 56,853, Silence 61,798, Purge 66,233 |
+| In which timelines does Anakin personally kill Maul? | 2 | Mandalore 36,553, Empress 94,353 |
+| In which timelines does the Senate replace Palpatine before he unleashes Order 66? | 2 | Naberrie 27,646, Interrupted 110,068 |
+| In which timelines does a recorded arrest or confrontation help prove the case against Sidious? | 3 | Healing 117,252, Rescue 122,199, Escape 21,196 |
+| In which timelines does a recording of Mace’s confrontation with Palpatine become evidence? | 3 | Healing 117,232, Rescue 122,207, Escape 21,172 |
+| In which timelines does Palpatine kill Dooku himself after Anakin leaves him alive? | 2 | Escape 20,902, Confession 78,417 |
+| In which timelines do Dooku and Grievous attack the Jedi Temple together? | 3 | Naberrie 27,890, Broadcast 23,383, Usurper 77,500 |
+| In which timelines do Anakin and Ahsoka fight Dooku together inside the Temple? | 2 | Naberrie 27,910, Usurper 77,780 |
+| In which timelines does Sidious personally lead a second assault on the Temple? | 2 | Confession 79,889, Defeat 85,535 |
+| In which timelines do the Jedi evacuate as a community to hide on Dagobah? | 3 | Healing 117,100, Confession 78,977, Defeat 84,905 |
+| In which timelines do Yoda and Obi-Wan return from a joint exile on Dagobah to rebuild? | 2 | Skiff 103,702, Prosthetics 100,153 |
+| In which timelines does Sidious personally eliminate the Separatist Council on Mustafar? | 2 | Oversight 129,614, Dreamless 142,182 |
+| In which timelines does the war end with the Separatist Council under arrest? | 2 | Script 19,659, Discharge 74,771 |
+| In which timelines does Nute Gunray sign a peace agreement with the Republic? | 2 | Rescue 126,367, Usurper 78,140 |
+| In which timelines does Grievous survive to represent the CIS in a settlement with the Republic? | 2 | Rescue 126,367, Confession 81,213 |
+| In which timelines does Ahsoka help Anakin deliver the killing blow against Sidious? | 2 | Confession 81,091, Prosthetics 99,877 |
+| In which timelines does Anakin kill the Emperor at Varykino? | 2 | Broadcast 23,797, Prosthetics 99,895 |
+| In which timelines does Darth Virex serve the Emperor as a Sith apprentice? | 3 | Oversight 129,542, Dreamless 146,074, Refuge 138,866 |
+| In which timelines does Darth Virex kill Obi-Wan while he protects others? | 2 | Oversight 129,826, Refuge 139,384 |
+| In which timelines does Anakin survive throwing Sidious into a shaft? | 2 | Refuge 139,932, Coma 153,141 |
+| In which timelines do Amedda and Tarkin both contest the transfer of power after Palpatine’s death? | 5 | Crash 83,162, Defeat 88,005, Skiff 103,448, Reversal 96,548, Prosthetics 100,069 |
+| In which timelines does Anakin serve as Emperor before Padmé takes over? | 2 | Empress 93,723, Reversal 96,628 |
+| In which timelines does Padmé take the Imperial throne to dismantle the Empire? | 2 | Empress 94,047, Reversal 96,874 |
+| In which timelines does Padmé become Chancellor of either Republic? | 5 | Dabi 50,746, Mercy 42,784, Dreamless 150,980, Discharge 75,313, Coma 157,569 |
+| In which timelines does Padmé succeed Bail Organa or Mon Mothma as Chancellor? | 2 | Mercy 42,784, Coma 157,563 |
+| In which timelines does Anakin duel Mace after Mace kills Palpatine? | 2 | Silence 59,186, Arrest 51,085 |
+| In which timelines do the Jedi return to Coruscant after a mass evacuation to Dagobah? | 3 | Healing 117,798, Confession 81,347, Defeat 88,535 |
+| In which timelines does Bail become Chancellor of the Republic that Padmé restores from the Imperial throne? | 2 | Empress 94,085, Reversal 96,946 |
+| In which timelines does Mas Amedda formally concede defeat on behalf of the Empire? | 2 | Broadcast 24,173, Confession 81,163 |
+| In which timelines do Ahsoka and Rex survive the loss of their cruiser during Order 66? | 3 | Solidarity 15,350, Dreamless 144,340, Defeat 87,509 |
+| In which timelines is Maul deliberately released during the clone attack on Ahsoka and Rex? | 3 | Solidarity 14,950, Dreamless 144,330, Defeat 87,483 |
+| In which timelines does the story explicitly credit Ahsoka with removing Rex’s inhibitor chip? | 4 | Solidarity 14,896, Confession 80,435, Dreamless 144,322, Defeat 87,501 |
+| In which timelines does Anakin fight alongside Luke in a joint lightsaber attack on Virex or Sidious? | 2 | Dreamless 150,464, Refuge 139,872 |
+| In which timelines does one twin disarm an opponent and the other help set up the fatal strike? | 2 | Solidarity 17,424, Dreamless 150,464 |
 
 ## People and droids
 
